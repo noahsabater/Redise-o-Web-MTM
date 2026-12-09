@@ -246,7 +246,9 @@
     ],
     "image": "/products/scalp-aqua-05.webp",
     "imageAlt": "Scalp-aqua-05",
-    "datasheet": "/fichas/scalp-aqua-05.pdf"
+    "datasheet": "/fichas/scalp-aqua-05.pdf",
+    "seoTitle": "Scalp Aqua 05: desengrasante extra concentrado",
+    "seoDesc": "Limpiador desengrasante muy concentrado y de acción rápida para fachadas, construcción e industria. Apto para aplicar con dron en grandes superficies."
   },
   {
     "id": 8276,
@@ -276,7 +278,9 @@
     ],
     "image": "/products/scalp-aqua-08.webp",
     "imageAlt": "Scalp-Aqua-08",
-    "datasheet": "/fichas/scalp-aqua-08.pdf"
+    "datasheet": "/fichas/scalp-aqua-08.pdf",
+    "seoTitle": "Scalp Aquanet 08: desengrasante para suelos y baldosas",
+    "seoDesc": "Detergente desengrasante concentrado para suelos de baldosa, gres y superficies minerales o sintéticas. Sin olor y sin aclarado. Construcción e industria."
   },
   {
     "id": 2154,
@@ -304,7 +308,9 @@
     ],
     "image": "/products/aquafuge-18.webp",
     "imageAlt": "Scalp aquafuge 18",
-    "datasheet": "/fichas/aquafuge-18.pdf"
+    "datasheet": "/fichas/aquafuge-18.pdf",
+    "seoTitle": "Scalp Aquafuge 18: hidrofugante para piedra y fachadas",
+    "seoDesc": "Hidrofugante de silicona al agua para fachadas, tejados y piedra (ideal para piedra azul). Efecto perlante, incoloro y sin olor: no cambia el aspecto."
   },
   {
     "id": 6939,
@@ -339,7 +345,9 @@
     ],
     "image": "/products/scalp-aquafuge-pro.webp",
     "imageAlt": "Scalp Aquafuge pro",
-    "datasheet": "/fichas/scalp-aquafuge-pro.pdf"
+    "datasheet": "/fichas/scalp-aquafuge-pro.pdf",
+    "seoTitle": "Scalp Aquafuge Pro: hidrofugante multisuperficie",
+    "seoDesc": "Hidrofugante al agua incoloro con fuerte efecto perlante para fachadas y materiales porosos. No cambia el aspecto, sin disolventes y pulverizable."
   },
   {
     "id": 8429,
@@ -367,7 +375,9 @@
     ],
     "image": "/products/scalp-batinet-3100.webp",
     "imageAlt": "Scalp batinet-m-3100",
-    "datasheet": "/fichas/scalp-batinet-3100.pdf"
+    "datasheet": "/fichas/scalp-batinet-3100.pdf",
+    "seoTitle": "Scalp Batinet 3100: limpiador e hidrófugo para tejados",
+    "seoDesc": "Producto 2 en 1 concentrado para tejados y fachadas: limpia la suciedad grasa, las manchas negras y la contaminación, y deja un tratamiento hidrófugo."
   },
   {
     "id": 2413,
@@ -419,7 +429,9 @@
     ],
     "image": "/products/decapantes-scalpex-ae-nw.webp",
     "imageAlt": "Scalp Decapantes Scalpex Ae Nw",
-    "datasheet": "/fichas/decapantes-scalpex-ae-nw.pdf"
+    "datasheet": "/fichas/decapantes-scalpex-ae-nw.pdf",
+    "seoTitle": "Scalpex AE NW: decapante de pintura en aerosol",
+    "seoDesc": "Decapante en aerosol de espuma compacta para quitar pintura de metal, madera y hormigón, y grafitis en superficies brutas. Ideal en sitios difíciles."
   },
   {
     "id": 2198,
@@ -504,7 +516,9 @@
     ],
     "image": "/products/scalp-despega-papel.webp",
     "imageAlt": "Scalp Despega papel",
-    "datasheet": "/fichas/scalp-despega-papel.pdf"
+    "datasheet": "/fichas/scalp-despega-papel.pdf",
+    "seoTitle": "Scalp Despega Papel: quitar papel pintado fácilmente",
+    "seoDesc": "Producto concentrado para despegar papel pintado normal o vinílico: se diluye en agua, se aplica y en 10-30 minutos el papel sale con espátula."
   },
   {
     "id": 2341,
@@ -560,7 +574,9 @@
     ],
     "image": "/products/scalp-ep-protect.webp",
     "imageAlt": "Scalp EP Protect",
-    "datasheet": "/fichas/scalp-ep-protect.pdf"
+    "datasheet": "/fichas/scalp-ep-protect.pdf",
+    "seoTitle": "Scalp EP Protect: barniz antigrafiti permanente",
+    "seoDesc": "Barniz monocomponente permanente que protege fachadas y superficies pintadas de los grafitis y la suciedad. No da brillo: deja el soporte natural."
   },
   {
     "id": 7900,
@@ -588,7 +604,9 @@
     ],
     "image": "/products/scalp-facanet-pae.webp",
     "imageAlt": "scalp-facanet-pae",
-    "datasheet": "/fichas/scalp-facanet-pae.pdf"
+    "datasheet": "/fichas/scalp-facanet-pae.pdf",
+    "seoTitle": "Scalp Facanet PAE: limpiador desincrustante de fachadas",
+    "seoDesc": "Limpiador desincrustante sin cloro y sin aclarado para fachadas, tejados, paredes y suelos exteriores. Quita la contaminación y la suciedad. Apto con dron."
   },
   {
     "id": 8292,
@@ -616,7 +634,9 @@
     ],
     "image": "/products/scalp-limpiador-fachadas-2.webp",
     "imageAlt": "Scalp Limpiador Fachadas 2",
-    "datasheet": "/fichas/scalp-limpiador-fachadas-2.pdf"
+    "datasheet": "/fichas/scalp-limpiador-fachadas-2.pdf",
+    "seoTitle": "Scalp Limpiador Fachadas 2: para materiales con sílice",
+    "seoDesc": "Limpiador de fachadas muy potente y rápido, especial para materiales con alto contenido de sílice como granito o arenisca. Se aclara con agua a presión."
   },
   {
     "id": 8314,
@@ -643,7 +663,9 @@
     ],
     "image": "/products/scalp-mineralizante-2016.webp",
     "imageAlt": "Scalp Mineralizante 2016",
-    "datasheet": "/fichas/scalp-mineralizante-2016.pdf"
+    "datasheet": "/fichas/scalp-mineralizante-2016.pdf",
+    "seoTitle": "Scalp Mineralizante 2016: consolidante de piedra",
+    "seoDesc": "Consolidante mineralizante con silicato de etilo para piedras y enlucidos minerales degradados. No cambia su aspecto ni su transpirabilidad. Pulverizable."
   },
   {
     "id": 8311,
@@ -670,7 +692,9 @@
     ],
     "image": "/products/scalp-mineralizante-94.webp",
     "imageAlt": "Scalp Mineralizante 94",
-    "datasheet": "/fichas/scalp-mineralizante-94.pdf"
+    "datasheet": "/fichas/scalp-mineralizante-94.pdf",
+    "seoTitle": "Scalp Mineralizante 94: consolidante silicato de etilo",
+    "seoDesc": "Consolidante con silicato de etilo para piedras y enlucidos minerales que se disgregan. No cambia el aspecto ni la transpirabilidad."
   },
   {
     "id": 2425,
@@ -810,7 +834,9 @@
     ],
     "image": "/products/scalp-peel-off.webp",
     "imageAlt": "Scalp Peel Off",
-    "datasheet": "/fichas/scalp-peel-off.pdf"
+    "datasheet": "/fichas/scalp-peel-off.pdf",
+    "seoTitle": "Scalp Peel-Off: protección temporal pulverizable",
+    "seoDesc": "Película pelable en spray que protege paredes, suelos y objetos durante la obra; luego se retira de una pieza. Más rápida que tapar con plástico. Al agua."
   },
   {
     "id": 2359,
@@ -924,7 +950,9 @@
     ],
     "image": "/products/scalp-primer-magic.webp",
     "imageAlt": "Scalp Primer Magic",
-    "datasheet": "/fichas/scalp-primer-magic.pdf"
+    "datasheet": "/fichas/scalp-primer-magic.pdf",
+    "seoTitle": "Scalp Primer Magic: imprimación para antigrafiti",
+    "seoDesc": "Imprimación al agua incolora que sella soportes porosos antes de Scalp Protec Magic y evita el aspecto mojado. Secado rápido, inodora y microporosa."
   },
   {
     "id": 8443,
@@ -952,7 +980,9 @@
     ],
     "image": "/products/scalp-pronet.webp",
     "imageAlt": "Scalp Pronet",
-    "datasheet": "/fichas/scalp-pronet.pdf"
+    "datasheet": "/fichas/scalp-pronet.pdf",
+    "seoTitle": "Scalp Pronet: limpiador desengrasante polivalente",
+    "seoDesc": "Limpiador desengrasante concentrado para exterior, rápido y polivalente: fachadas, suelos y superficies de obra. Olor ligero y bajo contenido en COV."
   },
   {
     "id": 7004,
@@ -979,7 +1009,9 @@
     ],
     "image": "/products/scalp-protect-magic.webp",
     "imageAlt": "Scalp Protect Magic",
-    "datasheet": "/fichas/scalp-protect-magic.pdf"
+    "datasheet": "/fichas/scalp-protect-magic.pdf",
+    "seoTitle": "Scalp Protec Magic: antigrafiti permanente transparente",
+    "seoDesc": "Protección antigrafiti permanente monocomponente que permite quitar más de 100 grafitis del mismo soporte. Transparente, no amarillea y resiste los UV."
   },
   {
     "id": 8317,
@@ -1007,7 +1039,9 @@
     ],
     "image": "/products/scalp-protect-wa67.webp",
     "imageAlt": "Scalp Protect WA67",
-    "datasheet": "/fichas/scalp-protect-wa67.pdf"
+    "datasheet": "/fichas/scalp-protect-wa67.pdf",
+    "seoTitle": "Scalp Protect WA67: antigrafiti de cera vegetal",
+    "seoDesc": "Protección antigrafiti incolora y mate de cera vegetal, renovable: el grafiti se va con la cera y se vuelve a aplicar. Sin disolventes."
   },
   {
     "id": 2289,
@@ -1122,7 +1156,9 @@
     ],
     "image": "/products/scalp-scalpex-sd.webp",
     "imageAlt": "scalpex-sd+",
-    "datasheet": "/fichas/scalp-scalpex-sd.pdf"
+    "datasheet": "/fichas/scalp-scalpex-sd.pdf",
+    "seoTitle": "Scalpex SD+: decapante rápido para fachadas",
+    "seoDesc": "Decapante sin cloruro de metileno para quitar pinturas, impermeabilizantes, revestimientos plásticos y grafitis de fachadas. No gotea: ideal en vertical."
   },
   {
     "id": 2333,
@@ -1145,7 +1181,9 @@
     ],
     "image": "/products/scalpfuge-32.webp",
     "imageAlt": "Scalp Scalpfuge 32",
-    "datasheet": "/fichas/scalpfuge-32.pdf"
+    "datasheet": "/fichas/scalpfuge-32.pdf",
+    "seoTitle": "Scalpfuge 32: inyección contra humedad por capilaridad",
+    "seoDesc": "Producto de inyección al agua contra la humedad que sube por capilaridad en muros: se inyecta en taladros en la base del muro. Correctivo y preventivo."
   },
   {
     "id": 2363,
@@ -1207,7 +1245,9 @@
     ],
     "image": "/products/scalp-scalpfuge-antimousse.webp",
     "imageAlt": "Scalp Scalpfuge Antimousse",
-    "datasheet": "/fichas/scalp-scalpfuge-antimousse.pdf"
+    "datasheet": "/fichas/scalp-scalpfuge-antimousse.pdf",
+    "seoTitle": "Scalpfuge Antimousse: hidrofugante para tejados",
+    "seoDesc": "Hidrofugante al agua de nueva generación para el tratamiento preventivo de fachadas y tejados, que se aplica después de limpiar bien el soporte."
   },
   {
     "id": 2220,
@@ -1234,7 +1274,9 @@
     ],
     "image": "/products/scalpfuge-color.webp",
     "imageAlt": "Scalp Scalpfuge Color",
-    "datasheet": "/fichas/scalpfuge-color.pdf"
+    "datasheet": "/fichas/scalpfuge-color.pdf",
+    "seoTitle": "Scalpfuge Color: hidrófugo con color para hormigón",
+    "seoDesc": "Renovador hidrofugante teñido para tejados, fachadas, paredes y suelos de hormigón: protege del agua y las manchas y renueva el color. En 11 colores."
   },
   {
     "id": 6945,
@@ -1271,7 +1313,9 @@
     ],
     "image": "/products/scalp-scalpfuge-pro.webp",
     "imageAlt": "Scalp Scalpfuge Pro",
-    "datasheet": "/fichas/scalp-scalpfuge-pro.pdf"
+    "datasheet": "/fichas/scalp-scalpfuge-pro.pdf",
+    "seoTitle": "Scalpfuge Pro: hidrofugante siloxano para fachadas",
+    "seoDesc": "Hidrofugante al agua de polisiloxano y silano, no filmógeno, para revestimientos plásticos, fachadas y tejados. Fuerte efecto perlante, limita la suciedad."
   },
   {
     "id": 8301,
@@ -1295,7 +1339,9 @@
     ],
     "image": "/products/scalp-scalpik-decapsec-nw.webp",
     "imageAlt": "Scalp Scalpik Décap’Sec NW",
-    "datasheet": "/fichas/scalp-scalpik-decapsec-nw.pdf"
+    "datasheet": "/fichas/scalp-scalpik-decapsec-nw.pdf",
+    "seoTitle": "Scalpik Décap'Sec NW: decapante de barniz para madera",
+    "seoDesc": "Decapante líquido sin cloruro de metileno para quitar pinturas, lasures y barnices de la madera. Sin aclarado y sin ennegrecerla: se repinta enseguida."
   },
   {
     "id": 2158,
@@ -1380,7 +1426,9 @@
     ],
     "image": "/products/scalp-scalpnet-edj28.webp",
     "imageAlt": "Scalp Scalpnet EDJ28",
-    "datasheet": "/fichas/scalp-scalpnet-edj28.pdf"
+    "datasheet": "/fichas/scalp-scalpnet-edj28.pdf",
+    "seoTitle": "Scalpnet EDJ28: quitar sombras de grafiti",
+    "seoDesc": "Decolorante para eliminar los restos o «sombras» persistentes que deja un grafiti tras la limpieza. Adaptado a superficies verticales como fachadas."
   },
   {
     "id": 2346,
@@ -1403,7 +1451,9 @@
     ],
     "image": "/products/scalpox-as-2.webp",
     "imageAlt": "Scalp Scalpox AS 2",
-    "datasheet": "/fichas/scalpox-as-2.pdf"
+    "datasheet": "/fichas/scalpox-as-2.pdf",
+    "seoTitle": "Scalpox AS 2: barrera epoxi antihumedad y antisalitre",
+    "seoDesc": "Barrera epoxi bicomponente que bloquea la humedad, las eflorescencias y el salitre en paredes y techos. Adhiere en soporte húmedo, sin disolventes."
   },
   {
     "id": 6992,
@@ -1430,7 +1480,9 @@
     ],
     "image": "/products/scalp-sensitive-limpiador-antigrafiti.webp",
     "imageAlt": "Scalp Sensitive Limpiador Antigrafiti",
-    "datasheet": "/fichas/scalp-sensitive-limpiador-antigrafiti.pdf"
+    "datasheet": "/fichas/scalp-sensitive-limpiador-antigrafiti.pdf",
+    "seoTitle": "Scalp Sensitive: limpiador de grafitis delicado",
+    "seoDesc": "Limpiador líquido para quitar grafitis de superficies protegidas con antigrafiti y de soportes delicados sin dañar el fondo. Rápido y apto en vertical."
   },
   {
     "id": 8438,
@@ -1461,7 +1513,9 @@
     ],
     "image": "/products/solnet.webp",
     "imageAlt": "Scalp Solnet",
-    "datasheet": "/fichas/solnet.pdf"
+    "datasheet": "/fichas/solnet.pdf",
+    "seoTitle": "Scalp Sol'Net: limpiador ácido de restos de cemento",
+    "seoDesc": "Limpiador profesional ácido para eliminar velos de cemento y lechadas en baldosas y suelos tras la obra. Rápido, concentrado, olor suave y bajo en COV."
   },
   {
     "id": 6973,
@@ -1518,7 +1572,9 @@
     ],
     "image": "/products/scalp-teja-clean.webp",
     "imageAlt": "Scalp-Teja-Clean",
-    "datasheet": "/fichas/scalp-teja-clean.pdf"
+    "datasheet": "/fichas/scalp-teja-clean.pdf",
+    "seoTitle": "Scalp Teja Clean: limpiador para tejas y tejados",
+    "seoDesc": "Limpiador desincrustante potente para tejas y materiales de construcción: elimina la suciedad y la contaminación y alarga la vida útil del tejado."
   },
   {
     "id": 2412,
@@ -1574,7 +1630,9 @@
     ],
     "image": "/products/scalp-vernasol-pu31.webp",
     "imageAlt": "Scalp Vernasol Pu31",
-    "datasheet": "/fichas/scalp-vernasol-pu31.pdf"
+    "datasheet": "/fichas/scalp-vernasol-pu31.pdf",
+    "seoTitle": "Scalp Vernasolv PU31: antigrafiti permanente poliuretano",
+    "seoDesc": "Protección antigrafiti permanente de poliuretano al disolvente, satinada o brillante. Impide que la pintada se agarre y permite limpiarla con facilidad."
   },
   {
     "id": 2395,
@@ -1601,7 +1659,9 @@
     ],
     "image": "/products/verneau-pu16.webp",
     "imageAlt": "Scalp Verneau PU16",
-    "datasheet": "/fichas/verneau-pu16.pdf"
+    "datasheet": "/fichas/verneau-pu16.pdf",
+    "seoTitle": "Scalp Vernaeau PU16: antigrafiti de poliuretano al agua",
+    "seoDesc": "Barniz antigrafiti permanente de poliuretano al agua, incoloro, mate o brillante. Admite unas 50 limpiezas, no cambia el aspecto y deja transpirar."
   },
   {
     "id": 7545,
@@ -1624,7 +1684,9 @@
     ],
     "image": "/products/scalp-waterproof-barrier.webp",
     "imageAlt": "Scalp WaterProof Barrier",
-    "datasheet": "/fichas/scalp-waterproof-barrier.pdf"
+    "datasheet": "/fichas/scalp-waterproof-barrier.pdf",
+    "seoTitle": "Scalp WaterProof Barrier: membrana para goteras",
+    "seoDesc": "Membrana híbrida con fibras, lista al uso, para reparar goteras y reforzar juntas y grietas de hasta 3 mm en tejados y terrazas. Elástica."
   },
   {
     "id": 2173,
@@ -1698,7 +1760,9 @@
       "SupertapeBox Palet es un papel de protección adhesivo ecológico de 100 gramos con dos bandas adhesivas: una banda central y otra lateral. Este producto aporta la máxima protección a tus trabajos."
     ],
     "image": "/products/box-palet.webp",
-    "imageAlt": "Box Palet"
+    "imageAlt": "Box Palet",
+    "seoTitle": "Supertape Box Palet: protecciones adhesivas Plus",
+    "seoDesc": "Presentación en box palet de las protecciones adhesivas Supertape gama Plus, para obra y pintura profesional. Consulta disponibilidad."
   },
   {
     "id": 1744,
@@ -1720,7 +1784,9 @@
       "La cinta Krepp de Supertape es una cinta adhesiva de calidad profesional que se utiliza para proteger superficies durante trabajos de bricolaje, pintura o decoración. Esta cinta es fácil de aplicar y se adhiere bien a la superficie. Además, la cinta Krepp de Supertape es resistente al agua y a la humedad."
     ],
     "image": "/products/cinta-krepp.webp",
-    "imageAlt": "Cinta Krepp"
+    "imageAlt": "Cinta Krepp",
+    "seoTitle": "Cinta Krepp Supertape: cinta de carrocero para pintar",
+    "seoDesc": "Cinta de papel Krepp Supertape de 60 °C para enmascarar al pintar paredes, marcos y rodapiés. Para obra, decoración y pintura profesional."
   },
   {
     "id": 1738,
@@ -1742,7 +1808,9 @@
       "La cinta adhesiva Supertape es un producto que se utiliza para proteger las paredes durante la construcción o renovación de un espacio. Esta cinta es fácil de aplicar y se adhiere bien a la superficie"
     ],
     "image": "/products/papel-cinta-adhesiva.webp",
-    "imageAlt": "Papel + Cinta Adhesiva"
+    "imageAlt": "Papel + Cinta Adhesiva",
+    "seoTitle": "Supertape Papel + Cinta Adhesiva para enmascarar",
+    "seoDesc": "Papel con cinta adhesiva incorporada para tapar al pintar: más rápido de colocar y ahorra cinta. Resistente y hecho con papel reciclado y reciclable."
   },
   {
     "id": 1741,
@@ -1788,7 +1856,9 @@
       "El plástico protector con Cinta es un producto que se utiliza para proteger las paredes o el suelo al pintar o reformar algún espacio. Se caracteriza por su composición y textura muy mate, retiene las salpicaduras de pintura y seca antes que otros plásticos protectores"
     ],
     "image": "/products/plastico-con-cinta.webp",
-    "imageAlt": "Plástico con Cinta"
+    "imageAlt": "Plástico con Cinta",
+    "seoTitle": "Supertape Plástico con Cinta: protección al pintar",
+    "seoDesc": "Plástico de protección con cinta Krepp de 80 °C incorporada para cubrir suelos, muebles y paredes al pintar. Con carga electrostática y corte manual recto."
   },
   {
     "id": 5625,
@@ -1810,7 +1880,9 @@
       "Protección con adhesivo es una solución de protección temporal que se utiliza para proteger superficies delicadas durante el transporte, almacenamiento o instalación. El adhesivo es fácil de aplicar y retirar sin dejar residuos."
     ],
     "image": "/products/proteccion-con-adhesivo.webp",
-    "imageAlt": "Protección con Adhesivo"
+    "imageAlt": "Protección con Adhesivo",
+    "seoTitle": "Supertape Protección con Adhesivo para obra",
+    "seoDesc": "Protección adhesiva Supertape gama Plus para cubrir superficies en obra, con banda adhesiva central, lateral o central y lateral. Tres referencias."
   },
   {
     "id": 1732,
@@ -1883,7 +1955,9 @@
     ],
     "image": "/products/proteccion-especial-mas-plastico-antideslizante-2-capas.webp",
     "imageAlt": "Supertape Proteccion Especial más Plástico Antideslizante 2 capas",
-    "datasheet": "/fichas/proteccion-especial-mas-plastico-antideslizante-2-capas.pdf"
+    "datasheet": "/fichas/proteccion-especial-mas-plastico-antideslizante-2-capas.pdf",
+    "seoTitle": "Supertape papel antideslizante 2 capas para suelos",
+    "seoDesc": "Papel de protección de suelos con plástico antideslizante: absorbe sin traspasar y no resbala. Hecho con papel reciclado. En gama Basic y Plus."
   },
   {
     "id": 1707,
@@ -1905,7 +1979,9 @@
       "Protección Especial + Plástico Antideslizante 3 Capas es un producto que se utiliza para proteger superficies de diferentes tipos de daños. La capa superior es antideslizante y evita que las personas se resbalen en superficies mojadas o resbaladizas. La capa intermedia es una capa de protección que protege la superficie de los arañazos y otros daños. La capa inferior es una capa adhesiva que se adhiere a la superficie y evita que el producto se deslice o se mueva"
     ],
     "image": "/products/proteccion-especial-mas-plastico-antideslizante-3-capas.webp",
-    "imageAlt": "Supertape Protección Especial más Plástico Antideslizante 3 capas"
+    "imageAlt": "Supertape Protección Especial más Plástico Antideslizante 3 capas",
+    "seoTitle": "Supertape protección acolchada 3 capas para suelos",
+    "seoDesc": "Protección de suelos acolchada de 3 capas con film antideslizante para albañilería y suelos delicados: absorbe sin romperse y amortigua los golpes."
   },
   {
     "id": 6448,
@@ -1982,7 +2058,9 @@
     ],
     "image": "/products/aceite-de-acabado-oil-2.webp",
     "imageAlt": "Tixol Aceite de Acabado Oil 2",
-    "datasheet": "/fichas/aceite-de-acabado-oil-2.pdf"
+    "datasheet": "/fichas/aceite-de-acabado-oil-2.pdf",
+    "seoTitle": "Tixol Oil 2: aceite de acabado brillo para madera marina",
+    "seoDesc": "Aceite de terminación brillo de resinas alquídicas uretanadas para maderas en ambiente marino. Flexible: no se agrieta ni se pela. Para maderas duras."
   },
   {
     "id": 6536,
@@ -2031,7 +2109,9 @@
     ],
     "image": "/products/aceite-saturador-oil-1.webp",
     "imageAlt": "Tixol Aceite Saturador Oil 1",
-    "datasheet": "/fichas/aceite-saturador-oil-1.pdf"
+    "datasheet": "/fichas/aceite-saturador-oil-1.pdf",
+    "seoTitle": "Tixol Oil 1: aceite saturador para madera en barcos",
+    "seoDesc": "Aceite saturador alquídico uretanado que hidrata en profundidad las maderas secas en ambiente marino y las protege de la humedad sin formar película."
   },
   {
     "id": 6512,
@@ -2059,7 +2139,9 @@
     ],
     "image": "/products/tixol-acryflex-acrilico.webp",
     "imageAlt": "Tixol Acryflex acrílico",
-    "datasheet": "/fichas/tixol-acryflex-acrilico.pdf"
+    "datasheet": "/fichas/tixol-acryflex-acrilico.pdf",
+    "seoTitle": "Tixol Acryflex: impermeabilizante acrílico de cubiertas",
+    "seoDesc": "Revestimiento acrílico impermeable de capa gruesa, sin asfaltos, para cubiertas y terrazas. Flexible y continuo, se adapta a las irregularidades."
   },
   {
     "id": 1431,
@@ -2115,7 +2197,9 @@
     ],
     "image": "/products/acryflex-pu-rugoso.webp",
     "imageAlt": "Tixol acryflex PU rugoso",
-    "datasheet": "/fichas/acryflex-pu-rugoso.pdf"
+    "datasheet": "/fichas/acryflex-pu-rugoso.pdf",
+    "seoTitle": "Tixol Acryflex PU Rugoso: impermeabilizar bajo baldosa",
+    "seoDesc": "Membrana de poliuretano de textura rugosa para impermeabilizar antes de embaldosar: da agarre al mortero de las baldosas. También como acabado transitable."
   },
   {
     "id": 8361,
@@ -2144,7 +2228,9 @@
     ],
     "image": "/products/tixol-aditivo-x-arcilla-exterior.webp",
     "imageAlt": "Tixol Nature Arcilla",
-    "datasheet": "/fichas/tixol-aditivo-x-arcilla-exterior.pdf"
+    "datasheet": "/fichas/tixol-aditivo-x-arcilla-exterior.pdf",
+    "seoTitle": "Tixol Aditivo X: Nature Arcilla para exterior",
+    "seoDesc": "Aditivo que refuerza la resistencia a la humedad y al frote de Tixol Nature Arcilla para usarla en exterior o zonas húmedas sin cambiar su aspecto."
   },
   {
     "id": 989,
@@ -2175,7 +2261,9 @@
     ],
     "image": "/products/agua-mate-3f.webp",
     "imageAlt": "Tixol Agua Mate 3F",
-    "datasheet": "/fichas/agua-mate-3f.pdf"
+    "datasheet": "/fichas/agua-mate-3f.pdf",
+    "seoTitle": "Tixol Agua Mate 3F: pintura antimanchas al agua",
+    "seoDesc": "Pintura antimanchas al agua 3 en 1 para interior: aísla manchas, hace de fondo de adherencia y da el acabado mate. Tecnología catiónica."
   },
   {
     "id": 992,
@@ -2206,7 +2294,9 @@
     ],
     "image": "/products/agua-satinado-3f.webp",
     "imageAlt": "producto de materiales modernos tixl agua satinado",
-    "datasheet": "/fichas/agua-satinado-3f.pdf"
+    "datasheet": "/fichas/agua-satinado-3f.pdf",
+    "seoTitle": "Tixol Agua Satinado 3F: antimanchas al agua satinado",
+    "seoDesc": "Pintura antimanchas al agua 3 en 1: aísla manchas, hace de fondo de adherencia y da un acabado satinado suave. Muy resistente, para interior y exterior."
   },
   {
     "id": 996,
@@ -2237,7 +2327,9 @@
     ],
     "image": "/products/aislaqua-2f.webp",
     "imageAlt": "Producto de mtm pintura ailante de manchas en 2 funcionalidades tixol",
-    "datasheet": "/fichas/aislaqua-2f.pdf"
+    "datasheet": "/fichas/aislaqua-2f.pdf",
+    "seoTitle": "Tixol Aislaqua 2F: pintura antimanchas mate al agua",
+    "seoDesc": "Pintura al agua que aísla manchas y da el acabado mate en una misma pintura. Resinas acrílicas de tecnología catiónica, para paredes y techos de interior."
   },
   {
     "id": 1544,
@@ -2301,7 +2393,9 @@
     ],
     "image": "/products/economic.webp",
     "imageAlt": "producto tixol soluciones antimanchas economic",
-    "datasheet": "/fichas/economic.pdf"
+    "datasheet": "/fichas/economic.pdf",
+    "seoTitle": "Tixol Antimanchas Economic: aislante de manchas rápido",
+    "seoDesc": "Pintura antimanchas al disolvente de secado rápido: aísla las manchas y sirve a la vez de acabado. Resinas acrílicas, muy resistente en interior."
   },
   {
     "id": 1405,
@@ -2361,7 +2455,9 @@
     ],
     "image": "/products/barniz-acrilico-pu-finish-antirayado.webp",
     "imageAlt": "Tixol Barniz Acrílico PU Finish Antirayado",
-    "datasheet": "/fichas/barniz-acrilico-pu-finish-antirayado.pdf"
+    "datasheet": "/fichas/barniz-acrilico-pu-finish-antirayado.pdf",
+    "seoTitle": "Tixol PU Finish Antirayado: barniz 2K alto brillo",
+    "seoDesc": "Barniz acrílico alifático bicomponente de alto brillo con gran resistencia al rayado, para epoxi 3D, pavimentos decorativos continuos, mobiliario y barras."
   },
   {
     "id": 1580,
@@ -2388,7 +2484,9 @@
     ],
     "image": "/products/barniz-exterior.webp",
     "imageAlt": "Tixol Barniz Exterior",
-    "datasheet": "/fichas/barniz-exterior.pdf"
+    "datasheet": "/fichas/barniz-exterior.pdf",
+    "seoTitle": "Tixol Barniz Exterior: barniz al agua para madera",
+    "seoDesc": "Barniz acrílico al agua para proteger y decorar madera de exterior e interior. Alta resistencia a la intemperie, gran transparencia y elasticidad."
   },
   {
     "id": 1628,
@@ -2411,7 +2509,9 @@
     ],
     "image": "/products/barniz-marino.webp",
     "imageAlt": "Tixol Barniz Marino",
-    "datasheet": "/fichas/barniz-marino.pdf"
+    "datasheet": "/fichas/barniz-marino.pdf",
+    "seoTitle": "Tixol Barniz Marino: barniz brillo para madera de barco",
+    "seoDesc": "Barniz brillo de resinas alquídicas uretanadas que protege las maderas expuestas en ambiente marino. Flexible: no se agrieta ni se pela."
   },
   {
     "id": 1586,
@@ -2496,7 +2596,9 @@
     ],
     "image": "/products/tixol-barniz-terrazas-anti-slip.webp",
     "imageAlt": "Tixol-Barniz-Terrazas-AntiSlip",
-    "datasheet": "/fichas/tixol-barniz-terrazas-anti-slip.pdf"
+    "datasheet": "/fichas/tixol-barniz-terrazas-anti-slip.pdf",
+    "seoTitle": "Tixol Terrazas Anti Slip: barniz antideslizante madera",
+    "seoDesc": "Barniz de poliuretano al agua antideslizante para suelos de madera de exterior e interior: terrazas, tarimas y porches. Resiste la intemperie."
   },
   {
     "id": 1573,
@@ -2523,7 +2625,9 @@
     ],
     "image": "/products/barniz-terrazas-satinado.webp",
     "imageAlt": "Tixol Barniz Terrazas Satinado",
-    "datasheet": "/fichas/barniz-terrazas-satinado.pdf"
+    "datasheet": "/fichas/barniz-terrazas-satinado.pdf",
+    "seoTitle": "Tixol Barniz Terrazas: barniz para suelos de madera",
+    "seoDesc": "Barniz de poliuretano al agua satinado para suelos de madera de exterior e interior: terrazas, tarimas y porches. Resiste bien la intemperie."
   },
   {
     "id": 1603,
@@ -2638,7 +2742,9 @@
     ],
     "image": "/products/tixol-cera-desmoldeante.webp",
     "imageAlt": "tixol-cera-desmoldante",
-    "datasheet": "/fichas/tixol-cera-desmoldeante.pdf"
+    "datasheet": "/fichas/tixol-cera-desmoldeante.pdf",
+    "seoTitle": "Tixol Cera Desmoldeante para resina epoxi",
+    "seoDesc": "Cera al agua para desmoldear piezas en coladas de epoxi 100 % sólidos y Epoxi 3D. Gran poder antiadherente sobre madera, formica, metal y PVC."
   },
   {
     "id": 1620,
@@ -2711,7 +2817,9 @@
     ],
     "image": "/products/tixol-crema-de-poliuretano-floor-tex.webp",
     "imageAlt": "Tixol Crema de Poliuretano Floor Tex",
-    "datasheet": "/fichas/tixol-crema-de-poliuretano-floor-tex.pdf"
+    "datasheet": "/fichas/tixol-crema-de-poliuretano-floor-tex.pdf",
+    "seoTitle": "Tixol Crema PU Floor Tex: acabado microcemento texturado",
+    "seoDesc": "Crema de poliuretano al agua de aplicación a llana con acabado texturado tipo microcemento de grano medio. Del sistema Cement Floor, para suelos y paredes."
   },
   {
     "id": 1367,
@@ -2742,7 +2850,9 @@
     ],
     "image": "/products/disolvente.webp",
     "imageAlt": "Tixol Disolvente",
-    "datasheet": "/fichas/disolvente.pdf"
+    "datasheet": "/fichas/disolvente.pdf",
+    "seoTitle": "Tixol Disolvente: diluyente sin olor para pinturas",
+    "seoDesc": "Disolvente de hidrocarburos desaromatizado de bajo olor para diluir los productos Tixol al disolvente que lo indiquen y para limpiar las herramientas."
   },
   {
     "id": 8253,
@@ -2906,7 +3016,9 @@
     ],
     "image": "/products/tixol-endurecedor-parquet.webp",
     "imageAlt": "Tixol-wood-endurecedor-de-parquet",
-    "datasheet": "/fichas/tixol-endurecedor-parquet.pdf"
+    "datasheet": "/fichas/tixol-endurecedor-parquet.pdf",
+    "seoTitle": "Tixol Endurecedor Parquet: reticulante para barniz",
+    "seoDesc": "Endurecedor para Tixol Barniz Parquet: añadido al barniz, aumenta su resistencia al roce y al impacto en suelos de madera de alto tránsito."
   },
   {
     "id": 1760,
@@ -2964,7 +3076,9 @@
     ],
     "image": "/products/tixol-epo-roc-finish.webp",
     "imageAlt": "Tixol-EpoRoc-Finish",
-    "datasheet": "/fichas/tixol-epo-roc-finish.pdf"
+    "datasheet": "/fichas/tixol-epo-roc-finish.pdf",
+    "seoTitle": "Tixol Epo Roc Finish: mortero epoxi para reparar suelos",
+    "seoDesc": "Mortero epoxi bicomponente de cuarzo micronizado para reparar agujeros y desconchados en pavimentos, rellenos de hasta 1 cm. Sin retracción y muy duro."
   },
   {
     "id": 1508,
@@ -3024,7 +3138,9 @@
     ],
     "image": "/products/tixol-epoxi-3d-uv-protect.webp",
     "imageAlt": "Tixol-epoxi-3d-+-uv-protect",
-    "datasheet": "/fichas/tixol-epoxi-3d-uv-protect.pdf"
+    "datasheet": "/fichas/tixol-epoxi-3d-uv-protect.pdf",
+    "seoTitle": "Tixol Epoxi 3D UV Protect: resina epoxi con filtro UV",
+    "seoDesc": "Resina epoxi bicomponente 100 % sólidos con protección UV, transparente o pigmentada, para pavimentos decorativos 3D y acabados continuos de alto brillo."
   },
   {
     "id": 1520,
@@ -3087,7 +3203,9 @@
     ],
     "image": "/products/tixol-epoxi-floor-primer.webp",
     "imageAlt": "Tixol Epoxi Floor Primer",
-    "datasheet": "/fichas/tixol-epoxi-floor-primer.pdf"
+    "datasheet": "/fichas/tixol-epoxi-floor-primer.pdf",
+    "seoTitle": "Tixol Epoxi Floor Primer: puente de unión sobre cerámica",
+    "seoDesc": "Resina epoxi 100 % sólidos muy fluida que hace de puente de unión sobre azulejo y cerámica sin poro, para cubrir después con epoxi o poliuretano."
   },
   {
     "id": 1533,
@@ -3151,7 +3269,9 @@
     ],
     "image": "/products/epoxi-standard-colors.webp",
     "imageAlt": "Tixol Epoxi Standard Colors",
-    "datasheet": "/fichas/epoxi-standard-colors.pdf"
+    "datasheet": "/fichas/epoxi-standard-colors.pdf",
+    "seoTitle": "Tixol Epoxi Standard Colors: suelo epoxi autonivelante",
+    "seoDesc": "Resina epoxi bicomponente 100 % sólidos autonivelante en colores estándar, para pavimentos continuos de garajes, naves, locales y suelos decorativos."
   },
   {
     "id": 6506,
@@ -3208,7 +3328,9 @@
     ],
     "image": "/products/tixol-esmalte-epoxi-agua.webp",
     "imageAlt": "Tixol-esmalte-epoxi-base-agua",
-    "datasheet": "/fichas/tixol-esmalte-epoxi-agua.pdf"
+    "datasheet": "/fichas/tixol-esmalte-epoxi-agua.pdf",
+    "seoTitle": "Tixol Esmalte Epoxi Agua: pintura epoxi para suelos",
+    "seoDesc": "Esmalte epoxi bicomponente en base agua para pintar pavimentos en capa fina: garajes, almacenes, talleres y locales interiores."
   },
   {
     "id": 6443,
@@ -3239,7 +3361,9 @@
     ],
     "image": "/products/tixol-esmalte-pu-finish.webp",
     "imageAlt": "tixol esmalte pu finish",
-    "datasheet": "/fichas/tixol-esmalte-pu-finish.pdf"
+    "datasheet": "/fichas/tixol-esmalte-pu-finish.pdf",
+    "seoTitle": "Tixol Esmalte PU Finish: esmalte poliuretano 2K RAL",
+    "seoDesc": "Esmalte de poliuretano alifático bicomponente en carta RAL, de acabado inalterable, para suelos y superficies que necesitan color y alta resistencia."
   },
   {
     "id": 1001,
@@ -3325,7 +3449,9 @@
     ],
     "image": "/products/tixol-fibra-elastic.webp",
     "imageAlt": "Tixol-Fibra-Elastic",
-    "datasheet": "/fichas/tixol-fibra-elastic.pdf"
+    "datasheet": "/fichas/tixol-fibra-elastic.pdf",
+    "seoTitle": "Tixol Fibra Elastic: membrana con fibra para grietas",
+    "seoDesc": "Membrana acrílica elástica con fibra de vidrio para reparar juntas de dilatación, medias cañas y grietas de hasta 5 mm antes de impermeabilizar."
   },
   {
     "id": 1423,
@@ -3585,7 +3711,9 @@
     ],
     "image": "/products/tixol-hidromat-p900.webp",
     "imageAlt": "Tixol hidromat p900",
-    "datasheet": "/fichas/tixol-hidromat-p900.pdf"
+    "datasheet": "/fichas/tixol-hidromat-p900.pdf",
+    "seoTitle": "Tixol HidroMat P900: pintura plástica mate interior",
+    "seoDesc": "Pintura acrílica mate al agua para paredes y techos de interior. Fácil de aplicar, buena cubrición y acabado uniforme para viviendas, oficinas y locales."
   },
   {
     "id": 6528,
@@ -3643,7 +3771,9 @@
     ],
     "image": "/products/tixol-impermeabilizante-termico-reflexivo.webp",
     "imageAlt": "Tixol Pintura Térmica y Anticondensación",
-    "datasheet": "/fichas/tixol-impermeabilizante-termico-reflexivo.pdf"
+    "datasheet": "/fichas/tixol-impermeabilizante-termico-reflexivo.pdf",
+    "seoTitle": "Tixol Térmico Reflexivo: impermeabilizante para tejados",
+    "seoDesc": "Membrana impermeabilizante acrílica de alta reflexión solar para cubiertas y terrazas: impermeabiliza y reduce el calor que entra. Sin disolventes."
   },
   {
     "id": 6431,
@@ -3700,7 +3830,9 @@
     ],
     "image": "/products/tixol-imprimacion-epoxi-al-agua-2-c.webp",
     "imageAlt": "producto cera desmoldante tixol mtm",
-    "datasheet": "/fichas/tixol-imprimacion-epoxi-al-agua-2-c.pdf"
+    "datasheet": "/fichas/tixol-imprimacion-epoxi-al-agua-2-c.pdf",
+    "seoTitle": "Tixol Imprimación Epoxi Agua 2C: anclaje sobre azulejo",
+    "seoDesc": "Imprimación epoxi bicomponente al agua para anclar sobre azulejos y cerámica de difícil adherencia. Consolida y sella antes de pintar o revestir."
   },
   {
     "id": 7646,
@@ -3727,7 +3859,9 @@
     ],
     "image": "/products/tixol-membrana-aislante-electrica.webp",
     "imageAlt": "Tixol membrana aislante eléctrica",
-    "datasheet": "/fichas/tixol-membrana-aislante-electrica.pdf"
+    "datasheet": "/fichas/tixol-membrana-aislante-electrica.pdf",
+    "seoTitle": "Tixol Membrana Aislante Eléctrica para metal",
+    "seoDesc": "Recubrimiento texturado al agua de resinas acrílicas y caucho reciclado para encapsular y proteger superficies metálicas. Apto en exterior, resiste los UV."
   },
   {
     "id": 8355,
@@ -3874,7 +4008,9 @@
     ],
     "image": "/products/mortero-de-cal-extrafino.webp",
     "imageAlt": "Tixol Mortero de Cal Extrafino",
-    "datasheet": "/fichas/mortero-de-cal-extrafino.pdf"
+    "datasheet": "/fichas/mortero-de-cal-extrafino.pdf",
+    "seoTitle": "Tixol Mortero de Cal Extrafino: enlucido de acabado",
+    "seoDesc": "Mortero de cal aérea CL 90 de acabado, con cal en pasta envejecida, para enlucidos finos de hasta 1 mm por capa. Natural y transpirable."
   },
   {
     "id": 5447,
@@ -4060,7 +4196,9 @@
     ],
     "image": "/products/tixol-nature-floor-grueso.webp",
     "imageAlt": "Tixol nature floor sistema",
-    "datasheet": "/fichas/tixol-nature-floor-grueso.pdf"
+    "datasheet": "/fichas/tixol-nature-floor-grueso.pdf",
+    "seoTitle": "Tixol Nature Floor Grueso: pavimento continuo de cal",
+    "seoDesc": "Mortero de cal hidráulica natural NHL 5 para pavimentos continuos de interior y exterior. Acabado muy natural y resistente al impacto y la abrasión."
   },
   {
     "id": 7520,
@@ -4175,7 +4313,9 @@
     ],
     "image": "/products/tixol-nature-protect-arcilla.webp",
     "imageAlt": "Tixol Nature Protect",
-    "datasheet": "/fichas/tixol-nature-protect-arcilla.pdf"
+    "datasheet": "/fichas/tixol-nature-protect-arcilla.pdf",
+    "seoTitle": "Tixol Nature Protect Arcilla: sellador hidrofugante",
+    "seoDesc": "Sellador hidrofugante para proteger los acabados Nature Arcilla y Nature Wall sin cambiar su aspecto. Repele el agua y las manchas, en interior y exterior."
   },
   {
     "id": 7858,
@@ -4453,7 +4593,9 @@
     ],
     "image": "/products/cobre.webp",
     "imageAlt": "Tixol Oxitec Cobre",
-    "datasheet": "/fichas/cobre.pdf"
+    "datasheet": "/fichas/cobre.pdf",
+    "seoTitle": "Tixol Oxitec Cobre: revestimiento efecto óxido de cobre",
+    "seoDesc": "Revestimiento decorativo al agua con cargas metálicas para acabados de óxido de cobre en paredes. En pasta, listo al uso, a llana, rodillo o pistola."
   },
   {
     "id": 6420,
@@ -4516,7 +4658,9 @@
     ],
     "image": "/products/inox-fine.webp",
     "imageAlt": "Tixol Oxitec Inox Fine",
-    "datasheet": "/fichas/inox-fine.pdf"
+    "datasheet": "/fichas/inox-fine.pdf",
+    "seoTitle": "Tixol Oxitec Inox Fine: efecto acero inoxidable",
+    "seoDesc": "Revestimiento decorativo al agua con cargas metálicas para acabados de acero inoxidable en paredes. En pasta, listo al uso, a llana o pistola."
   },
   {
     "id": 1475,
@@ -4572,7 +4716,9 @@
     ],
     "image": "/products/oro.webp",
     "imageAlt": "Tixol Oxitec Oro",
-    "datasheet": "/fichas/oro.pdf"
+    "datasheet": "/fichas/oro.pdf",
+    "seoTitle": "Tixol Oxitec Oro: revestimiento metalizado en oro",
+    "seoDesc": "Revestimiento decorativo al agua con cargas metálicas para acabados metalizados en oro en paredes y superficies. En pasta, listo al uso, a llana o pistola."
   },
   {
     "id": 8366,
@@ -4804,7 +4950,9 @@
     ],
     "image": "/products/primer-universal.webp",
     "imageAlt": "Tixol Primer Universal",
-    "datasheet": "/fichas/primer-universal.pdf"
+    "datasheet": "/fichas/primer-universal.pdf",
+    "seoTitle": "Tixol Primer Universal: imprimación multisuperficie",
+    "seoDesc": "Imprimación y acabado 100 % acrílico al agua para superficies de difícil anclaje. Prepara soportes lisos para pintar después, en interior y exterior."
   },
   {
     "id": 8240,
@@ -4862,7 +5010,9 @@
     ],
     "image": "/products/protec-fer.webp",
     "imageAlt": "tixol protec-fer mtm",
-    "datasheet": "/fichas/protec-fer.pdf"
+    "datasheet": "/fichas/protec-fer.pdf",
+    "seoTitle": "Tixol Protec-Fer: protector de armaduras de forjados",
+    "seoDesc": "Mortero alcalino inhibidor de la corrosión para proteger el acero de las armaduras al reparar forjados de hormigón con el hierro a la vista."
   },
   {
     "id": 7896,
@@ -4890,7 +5040,9 @@
     ],
     "image": "/products/tixol-pu-finish-extreme.webp",
     "imageAlt": "Tixol PU finish extreme",
-    "datasheet": "/fichas/tixol-pu-finish-extreme.pdf"
+    "datasheet": "/fichas/tixol-pu-finish-extreme.pdf",
+    "seoTitle": "Tixol PU Finish Extreme: barniz PU sin disolventes",
+    "seoDesc": "Barniz de poliuretano monocomponente 100 % sólidos, sin disolventes, de gran resistencia al rayado. No amarillea. Mate o satinado, interior y exterior."
   },
   {
     "id": 8368,
@@ -4946,7 +5098,9 @@
     ],
     "image": "/products/tixol-pu-finish-water-extreme-satinado.webp",
     "imageAlt": "Tixol Pu Finish Water Extreme Satinado",
-    "datasheet": "/fichas/tixol-pu-finish-water-extreme-satinado.pdf"
+    "datasheet": "/fichas/tixol-pu-finish-water-extreme-satinado.pdf",
+    "seoTitle": "Tixol PU Finish Water Extreme Satinado: barniz al agua",
+    "seoDesc": "Barniz de poliuretano bicomponente al agua, satinado, para proteger microcemento y pavimentos continuos. Resiste el impacto, la abrasión y los químicos."
   },
   {
     "id": 1390,
@@ -5175,7 +5329,9 @@
     ],
     "image": "/products/tixol-satinee-lion.webp",
     "imageAlt": "producto tixol soluciones satine lion",
-    "datasheet": "/fichas/tixol-satinee-lion.pdf"
+    "datasheet": "/fichas/tixol-satinee-lion.pdf",
+    "seoTitle": "Tixol Satinée Lion: pintura satinada al agua",
+    "seoDesc": "Pintura satinada al agua muy resistente y fácil de aplicar, para paredes de interior y, en blanco, también exterior. Resiste el amarilleo."
   },
   {
     "id": 7516,
@@ -5296,7 +5452,9 @@
     ],
     "image": "/products/tecnoplac.webp",
     "imageAlt": "Tixol Tecnoplac",
-    "datasheet": "/fichas/tecnoplac.pdf"
+    "datasheet": "/fichas/tecnoplac.pdf",
+    "seoTitle": "Tixol Tecnoplac: pintura para renovar falsos techos",
+    "seoDesc": "Restaurador de falsos techos de placas y techos técnicos: renueva el aspecto de las placas sin tener que cambiarlas. Para oficinas, locales y comercios."
   },
   {
     "id": 1439,
@@ -5353,7 +5511,9 @@
     ],
     "image": "/products/corcho-cementoso.webp",
     "imageAlt": "Tixol Thermo Corcho Cementoso",
-    "datasheet": "/fichas/corcho-cementoso.pdf"
+    "datasheet": "/fichas/corcho-cementoso.pdf",
+    "seoTitle": "Tixol Corcho Cementoso: membrana de corcho para fachadas",
+    "seoDesc": "Membrana cementosa con corcho natural para impermeabilizar y aislar fachadas, cubiertas y terrazas. Ayuda a romper el puente térmico."
   },
   {
     "id": 7500,
@@ -5411,7 +5571,9 @@
     ],
     "image": "/products/tixol-thermo-corcho-natural-proyectado-fino.webp",
     "imageAlt": "Tixol Corcho Proyectado",
-    "datasheet": "/fichas/tixol-thermo-corcho-natural-proyectado-fino.pdf"
+    "datasheet": "/fichas/tixol-thermo-corcho-natural-proyectado-fino.pdf",
+    "seoTitle": "Tixol Corcho Natural Proyectado Fino: revestimiento",
+    "seoDesc": "Revestimiento de corcho natural proyectado de grano fino, al agua, para fachadas y cubiertas: mejora el aislamiento térmico y acústico e impermeabiliza."
   },
   {
     "id": 6364,
@@ -5467,7 +5629,9 @@
     ],
     "image": "/products/tixol-thermo-corcho-proyectado-fino.webp",
     "imageAlt": "Tixol Corcho Proyectado",
-    "datasheet": "/fichas/tixol-thermo-corcho-proyectado-fino.pdf"
+    "datasheet": "/fichas/tixol-thermo-corcho-proyectado-fino.pdf",
+    "seoTitle": "Tixol Thermo Corcho Proyectado Fino para fachadas",
+    "seoDesc": "Revestimiento de corcho proyectado de grano fino con resinas acrílicas al agua para fachadas y cubiertas: aislamiento térmico, acústico e impermeable."
   },
   {
     "id": 6403,
@@ -5494,7 +5658,9 @@
     ],
     "image": "/products/thermo-masilla-f.webp",
     "imageAlt": "Tixol Thermo Masilla F",
-    "datasheet": "/fichas/thermo-masilla-f.pdf"
+    "datasheet": "/fichas/thermo-masilla-f.pdf",
+    "seoTitle": "Tixol Thermo Masilla F: masilla aislante térmica",
+    "seoDesc": "Masilla lista al uso con perlita y microesferas huecas de vidrio que aporta aislamiento térmico complementario en paredes de interior y exterior."
   },
   {
     "id": 6367,
@@ -5521,7 +5687,9 @@
     ],
     "image": "/products/thermo-mortero-g.webp",
     "imageAlt": "Tixol Thermomortero G",
-    "datasheet": "/fichas/thermo-mortero-g.pdf"
+    "datasheet": "/fichas/thermo-mortero-g.pdf",
+    "seoTitle": "Tixol Thermo Mortero G: revoco aislante con corcho",
+    "seoDesc": "Mortero de cemento, cal hidráulica natural y corcho triturado para revocos aislantes en paredes y techos: mejor comportamiento térmico y acústico."
   },
   {
     "id": 6406,
@@ -5548,7 +5716,9 @@
     ],
     "image": "/products/thermo-mortero-g-porex.webp",
     "imageAlt": "Tixol Thermomortero G Porex",
-    "datasheet": "/fichas/thermo-mortero-g-porex.pdf"
+    "datasheet": "/fichas/thermo-mortero-g-porex.pdf",
+    "seoTitle": "Tixol Thermo Mortero G.Porex: mortero térmico grueso",
+    "seoDesc": "Mortero térmico de cemento, cal hidráulica y poliestireno reciclado para revocos aislantes de 30 a 100 mm. Transpirable, interior y exterior."
   },
   {
     "id": 6301,
@@ -5666,7 +5836,9 @@
     ],
     "image": "/products/tixol-top-level.webp",
     "imageAlt": "Tixol Top Level",
-    "datasheet": "/fichas/tixol-top-level.pdf"
+    "datasheet": "/fichas/tixol-top-level.pdf",
+    "seoTitle": "Tixol Top Level: autonivelante cementoso de 5 a 15 mm",
+    "seoDesc": "Autonivelante cementoso monocomponente que rellena de 5 a 15 mm antes de pintar con epoxi o poliuretano, de revestir o del microcemento Cement Floor."
   },
   {
     "id": 1399,
@@ -5693,7 +5865,9 @@
     ],
     "image": "/products/top-nivelador.webp",
     "imageAlt": "Tixol Top Nivelador",
-    "datasheet": "/fichas/top-nivelador.pdf"
+    "datasheet": "/fichas/top-nivelador.pdf",
+    "seoTitle": "Tixol Top Nivelador: imprimación para pladur",
+    "seoDesc": "Imprimación al agua que iguala la absorción de placas de cartón yeso y yesos proyectados: al pintar no se notan las juntas ni las reparaciones. Interior."
   },
   {
     "id": 5659,
@@ -5778,7 +5952,9 @@
     ],
     "image": "/products/aceite-protector-antimanchas.webp",
     "imageAlt": "Tixol Wood Aceite Protector Antimanchas",
-    "datasheet": "/fichas/aceite-protector-antimanchas.pdf"
+    "datasheet": "/fichas/aceite-protector-antimanchas.pdf",
+    "seoTitle": "Tixol Wood Aceite Antimanchas: aceite para madera",
+    "seoDesc": "Aceite para nutrir y proteger de las manchas la madera virgen sin tratar, también maderas exóticas y tropicales. Realza el tono natural de la madera."
   },
   {
     "id": 1590,
@@ -5805,6 +5981,8 @@
     ],
     "image": "/products/lasur-satinado.webp",
     "imageAlt": "Tixol Wood Lasur Satinado",
-    "datasheet": "/fichas/lasur-satinado.pdf"
+    "datasheet": "/fichas/lasur-satinado.pdf",
+    "seoTitle": "Tixol Wood Lasur Satinado: lasur al agua para madera",
+    "seoDesc": "Lasur acrílico al agua, incoloro o en tonos naturales, que protege la madera de los rayos UV y la intemperie, e iguala y decora su color. Acabado satinado."
   }
 ]
