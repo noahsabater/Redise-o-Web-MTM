@@ -33,7 +33,8 @@ const gaId = site.gaId;
 // Datos estructurados de la empresa (JSON-LD) — en todas las páginas
 const orgSchema = {
   '@context': 'https://schema.org',
-  '@type': 'Organization',
+  '@type': ['Organization', 'HomeAndConstructionBusiness'],
+  '@id': new URL('/#empresa', site.url).href,
   name: site.legalName,
   alternateName: site.shortName,
   url: site.url,
@@ -49,6 +50,15 @@ const orgSchema = {
     postalCode: '30110',
     addressCountry: 'ES',
   },
+  openingHoursSpecification: [
+    {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: site.hours.days,
+      opens: site.hours.opens,
+      closes: site.hours.closes,
+    },
+  ],
+  areaServed: 'ES',
   sameAs: [site.social.instagram, site.social.facebook, site.social.linkedin, site.social.youtube],
 };
 ---

@@ -21,6 +21,13 @@ export const site = {
     phoneTech: '+34 611 819 441',
     emailTech: 'tecnico@mtm-murcia.com',
   },
+  // Horario de la tienda (el mismo que en Google Maps; dicho por Noah el 09-12-2026)
+  hours: {
+    text: 'Lunes a viernes, de 8:00 a 15:00',
+    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    opens: '08:00',
+    closes: '15:00',
+  },
   social: {
     instagram: 'https://www.instagram.com/mtm.materialesmodernos/',
     facebook: 'https://www.facebook.com/MTMmaterialesmodernos',
