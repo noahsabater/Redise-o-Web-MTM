@@ -158,7 +158,9 @@
     ],
     "image": "/products/scalp-antisalitre.webp",
     "imageAlt": "Sclap-antisalitre",
-    "datasheet": "/fichas/scalp-antisalitre.pdf"
+    "datasheet": "/fichas/scalp-antisalitre.pdf",
+    "seoTitle": "Scalp Antisalitre: tratamiento contra el salitre",
+    "seoDesc": "Tratamiento para sanear paredes con salitre antes de pintar o empapelar: hidrófugo, consolidante y frena las bacterias que lo generan."
   },
   {
     "id": 2240,
@@ -471,7 +473,9 @@
     ],
     "image": "/products/scalp-despega-moquetas.webp",
     "imageAlt": "Scalp Despega Moquetas",
-    "datasheet": "/fichas/scalp-despega-moquetas.pdf"
+    "datasheet": "/fichas/scalp-despega-moquetas.pdf",
+    "seoTitle": "Scalp Despega Moquetas: quitar cola de moqueta",
+    "seoDesc": "Disolvente de adhesivos de moquetas, alfombras y tejidos murales. Rápido, no inflamable, se evapora enseguida y no necesita aclarado."
   },
   {
     "id": 6927,
@@ -780,7 +784,9 @@
     ],
     "image": "/products/scalp-non-slide.webp",
     "imageAlt": "Scalp NonSlide Antideslizante",
-    "datasheet": "/fichas/scalp-non-slide.pdf"
+    "datasheet": "/fichas/scalp-non-slide.pdf",
+    "seoTitle": "Scalp Non-Slide: antideslizante en spray para suelos",
+    "seoDesc": "Tratamiento antideslizante en spray para baldosas, bañeras, piedra natural y hormigón. No inflamable, de larga duración, interior y exterior."
   },
   {
     "id": 8434,
@@ -1057,7 +1063,9 @@
     ],
     "image": "/products/scalp-scalpex-al23.webp",
     "imageAlt": "Scalp Scalpex AL23",
-    "datasheet": "/fichas/scalp-scalpex-al23.pdf"
+    "datasheet": "/fichas/scalp-scalpex-al23.pdf",
+    "seoTitle": "Scalpex AL23: decapante al agua para pintura con plomo",
+    "seoDesc": "Decapante en gel al agua, sin olor ni disolventes, para quitar pinturas al plomo y al silicato sin generar polvo. Varias capas de una pasada."
   },
   {
     "id": 2364,
@@ -1080,7 +1088,9 @@
     ],
     "image": "/products/scalpex-nw.webp",
     "imageAlt": "Scalp Scalpex Nw",
-    "datasheet": "/fichas/scalpex-nw.pdf"
+    "datasheet": "/fichas/scalpex-nw.pdf",
+    "seoTitle": "Scalpex NW: decapante de pintura en gel",
+    "seoDesc": "Decapante universal en gel para quitar pinturas, barnices y lasures de madera, hierro, zinc, piedra y hormigón. Apto para paredes verticales."
   },
   {
     "id": 8304,
@@ -1478,7 +1488,9 @@
     ],
     "image": "/products/scalp-sto-graff.webp",
     "imageAlt": "Scalp Sto-Graff",
-    "datasheet": "/fichas/scalp-sto-graff.pdf"
+    "datasheet": "/fichas/scalp-sto-graff.pdf",
+    "seoTitle": "Scalp Sto-Graff: protector antigraffiti al agua",
+    "seoDesc": "Protección antigraffiti al agua para piedra, ladrillo y hormigón sin pintar. Aguanta 10-12 limpiezas sin alterar la superficie."
   },
   {
     "id": 8387,
@@ -1752,7 +1764,9 @@
       "El papel seco de Supertape es un producto que se utiliza para proteger las paredes durante la construcción o renovación de un espacio. Este papel es resistente al agua y a la humedad, lo que lo hace ideal para su uso en baños y cocinas. Además, el papel seco es fácil de aplicar y se adhiere bien a la superficie"
     ],
     "image": "/products/papel-seco-prot-sin-adhesivo.webp",
-    "imageAlt": "Papel Seco / Prot. Sin Adhesivo"
+    "imageAlt": "Papel Seco / Prot. Sin Adhesivo",
+    "seoTitle": "Papel seco sin adhesivo para proteger suelos y paredes",
+    "seoDesc": "Papel seco Supertape para proteger paredes y suelos durante obras y reformas. Resistente al agua y la humedad, fácil de colocar y retirar."
   },
   {
     "id": 1729,
@@ -1819,7 +1833,9 @@
     ],
     "image": "/products/film-plastico-polyane.webp",
     "imageAlt": "Protección Film / Plástico Polyane",
-    "datasheet": "/fichas/film-plastico-polyane.pdf"
+    "datasheet": "/fichas/film-plastico-polyane.pdf",
+    "seoTitle": "Plástico Polyane para proteger de la pintura",
+    "seoDesc": "Film de protección Supertape mate que retiene las salpicaduras de pintura, no resbala ni se pega a sí mismo. 100 % reciclable, 150 y 300 galgas."
   },
   {
     "id": 1735,
@@ -1842,7 +1858,9 @@
     ],
     "image": "/products/papel-hidrofugo.webp",
     "imageAlt": "Protección Papel Hidrófugo",
-    "datasheet": "/fichas/papel-hidrofugo.pdf"
+    "datasheet": "/fichas/papel-hidrofugo.pdf",
+    "seoTitle": "Papel hidrófugo para proteger suelos en obra",
+    "seoDesc": "Papel hidrófugo antideslizante Supertape que frena el paso de líquidos y protege los suelos durante obras y reformas. Personalizable con tu logo."
   },
   {
     "id": 1701,
@@ -1939,7 +1957,9 @@
     ],
     "image": "/products/pintura-cement-floor-acryl.webp",
     "imageAlt": "Pintura Cement-Floor Acryl",
-    "datasheet": "/fichas/pintura-cement-floor-acryl.pdf"
+    "datasheet": "/fichas/pintura-cement-floor-acryl.pdf",
+    "seoTitle": "Cement-Floor Acryl: sellador del microcemento a rodillo",
+    "seoDesc": "Pintura acrílica selladora de alta dureza que colorea y sella el soporte en el sistema de microcemento a rodillo Tixol. 5 colores y base."
   },
   {
     "id": 1616,
@@ -1986,7 +2006,9 @@
     ],
     "image": "/products/tixol-aceite-de-tung.webp",
     "imageAlt": "Tixol Aceite Tung protector maderas de teca",
-    "datasheet": "/fichas/tixol-aceite-de-tung.pdf"
+    "datasheet": "/fichas/tixol-aceite-de-tung.pdf",
+    "seoTitle": "Aceite de tung Tixol para teca y madera exterior",
+    "seoDesc": "Aceite de tung de alta calidad que nutre y protege la teca y toda clase de maderas frente a la intemperie, realzando la veta sin alterarla."
   },
   {
     "id": 1611,
@@ -2246,7 +2268,9 @@
     ],
     "image": "/products/antiburbujas.webp",
     "imageAlt": "Tixol-Antiburbujas",
-    "datasheet": "/fichas/antiburbujas.pdf"
+    "datasheet": "/fichas/antiburbujas.pdf",
+    "seoTitle": "Tixol Antiburbujas para resina epoxi",
+    "seoDesc": "Alcohol isopropílico especial para eliminar las burbujas superficiales al aplicar sistemas de resina epoxi 100 % sólidos de Tixol."
   },
   {
     "id": 1363,
@@ -2304,7 +2328,9 @@
     ],
     "image": "/products/aquaprim.webp",
     "imageAlt": "Porducto de mtm aquaprim tixol 2F",
-    "datasheet": "/fichas/aquaprim.pdf"
+    "datasheet": "/fichas/aquaprim.pdf",
+    "seoTitle": "Tixol Aquaprim: imprimación al agua para yeso y pladur",
+    "seoDesc": "Imprimación de altísima cubrición para yeso, yeso proyectado y cartón-yeso. Regula la absorción y deja el soporte blanco antes de pintar."
   },
   {
     "id": 1538,
@@ -2549,11 +2575,14 @@
     "uso": "Para paredes",
     "short": "Cal aérea en pasta producida mediante la hidratación de Cal Viva reposada durante más de 4 años.",
     "description": [
-      "Tixol Cal en pasta envejecida-Enlucir es una pintura de cal natural 100% ecológica que se puede usar tanto para interior como para exterior. Tiene un aspecto mineral mate y está compuesta a base de cal en pasta envejecida, carbonatos cálcicos y cola vegetal. Esta composición le permite aumentar la flexibilidad, resistencia y adherencia sobre superficies pintadas."
+      "Tixol Cal en pasta envejecida-Enlucir es cal aérea en pasta obtenida por hidratación de cal viva y reposada durante más de 4 años.",
+      "Se usa para encalados, estucos y esgrafiados en obra nueva o restauración. Lista al uso, se aplica a rodillo, brocha o pulverizada en dos o tres capas sobre soporte duro, limpio y sin restos de pintura."
     ],
     "image": "/products/cal-en-pasta-envejecida-enlucir.webp",
     "imageAlt": "tixol marine montaje cal envejecida enlucir",
-    "datasheet": "/fichas/cal-en-pasta-envejecida-enlucir.pdf"
+    "datasheet": "/fichas/cal-en-pasta-envejecida-enlucir.pdf",
+    "seoTitle": "Cal en pasta envejecida para enlucir y encalar",
+    "seoDesc": "Cal aérea en pasta reposada más de 4 años para encalados, estucos y esgrafiados en obra nueva y restauración. A rodillo, brocha o pistola."
   },
   {
     "id": 5455,
@@ -2632,7 +2661,9 @@
     ],
     "image": "/products/convertidor-de-oxido.webp",
     "imageAlt": "Tixol Convertidor de Óxido",
-    "datasheet": "/fichas/convertidor-de-oxido.pdf"
+    "datasheet": "/fichas/convertidor-de-oxido.pdf",
+    "seoTitle": "Convertidor de óxido Tixol Marine para hierro y acero",
+    "seoDesc": "Transformador de óxido al agua que neutraliza el óxido en hierro y acero, lo deja negro y sellado y frena la oxidación. Apto para ambiente marino."
   },
   {
     "id": 1669,
@@ -2655,7 +2686,9 @@
     ],
     "image": "/products/crema-de-poliuretano-floor.webp",
     "imageAlt": "Tixol Crema de Poliuretano Floor",
-    "datasheet": "/fichas/crema-de-poliuretano-floor.pdf"
+    "datasheet": "/fichas/crema-de-poliuretano-floor.pdf",
+    "seoTitle": "Crema de poliuretano para acabado tipo microcemento",
+    "seoDesc": "Tixol Crema PU Floor: acabado bicomponente al agua tipo microcemento, a llana, para suelos y paredes. Muy resistente al roce y a químicos."
   },
   {
     "id": 7550,
@@ -2737,7 +2770,9 @@
     ],
     "image": "/products/tixol-ecosil-fondo-al-silicato.webp",
     "imageAlt": "Tixol-Fondo-al-silicato",
-    "datasheet": "/fichas/tixol-ecosil-fondo-al-silicato.pdf"
+    "datasheet": "/fichas/tixol-ecosil-fondo-al-silicato.pdf",
+    "seoTitle": "Tixol Ecosil Fondo: imprimación al silicato",
+    "seoDesc": "Fondo mineral al silicato potásico que prepara fachadas y soportes minerales antes de pintar con Ecosil. Transpirable, interior y exterior."
   },
   {
     "id": 6487,
@@ -2783,7 +2818,9 @@
     ],
     "image": "/products/tixol-ecosil-pintura-al-silicato.webp",
     "imageAlt": "Tixol-Pintura-al-silicato",
-    "datasheet": "/fichas/tixol-ecosil-pintura-al-silicato.pdf"
+    "datasheet": "/fichas/tixol-ecosil-pintura-al-silicato.pdf",
+    "seoTitle": "Tixol Ecosil: pintura al silicato para fachadas",
+    "seoDesc": "Pintura mineral al silicato potásico para fachadas y restauración de patrimonio. Máxima transpirabilidad y duración, interior y exterior."
   },
   {
     "id": 1453,
@@ -3141,7 +3178,9 @@
     ],
     "image": "/products/tixol-esmalte-acrilico-multisuperficie.webp",
     "imageAlt": "producto tixol esmalte",
-    "datasheet": "/fichas/tixol-esmalte-acrilico-multisuperficie.pdf"
+    "datasheet": "/fichas/tixol-esmalte-acrilico-multisuperficie.pdf",
+    "seoTitle": "Esmalte multisuperficie al agua para azulejos y cocinas",
+    "seoDesc": "Tixol Esmalte acrílico PU al agua: se adhiere a azulejo, formica, metal, galvanizado y madera. Ideal para renovar cocinas. Mate o satinado."
   },
   {
     "id": 8269,
@@ -3231,7 +3270,9 @@
     ],
     "image": "/products/express-20-minutos.webp",
     "imageAlt": "Tixol Antimanchas Express 20 minutos",
-    "datasheet": "/fichas/express-20-minutos.pdf"
+    "datasheet": "/fichas/express-20-minutos.pdf",
+    "seoTitle": "Pintura antimanchas de secado rápido: 20 minutos",
+    "seoDesc": "Tixol Express 20 minutos sella manchas de una pasada y se repinta a los 20 minutos. También fondo de anclaje sobre cerámica y galvanizado."
   },
   {
     "id": 1633,
@@ -3258,7 +3299,9 @@
     ],
     "image": "/products/f-barrier.webp",
     "imageAlt": "Tixol F Barrier",
-    "datasheet": "/fichas/f-barrier.pdf"
+    "datasheet": "/fichas/f-barrier.pdf",
+    "seoTitle": "Tixol F Barrier: barrera epoxi contra humedad en suelos",
+    "seoDesc": "Barrera de vapor epoxi de 3 componentes para suelos con humedad capilar (hasta 30 %). Resiste presión negativa de hasta 2,5 bar."
   },
   {
     "id": 8359,
@@ -3309,7 +3352,9 @@
     ],
     "image": "/products/flexistop.webp",
     "imageAlt": "Tixol Flexistop",
-    "datasheet": "/fichas/flexistop.pdf"
+    "datasheet": "/fichas/flexistop.pdf",
+    "seoTitle": "Tixol Flexistop: impermeabilizante para piscinas",
+    "seoDesc": "Membrana cementosa flexible para impermeabilizar piscinas, depósitos de agua potable, terrazas y sótanos antes de pintar o alicatar."
   },
   {
     "id": 6454,
@@ -3336,7 +3381,9 @@
     ],
     "image": "/products/tixol-flexistop-eco.webp",
     "imageAlt": "Tixol Flexistop Eco",
-    "datasheet": "/fichas/tixol-flexistop-eco.pdf"
+    "datasheet": "/fichas/tixol-flexistop-eco.pdf",
+    "seoTitle": "Flexistop Eco: mortero impermeabilizante cementoso",
+    "seoDesc": "Mortero de reparación e impermeabilización de cemento blanco para muros enterrados, piscinas, depósitos y baños antes de alicatar."
   },
   {
     "id": 7879,
@@ -3363,7 +3410,9 @@
     ],
     "image": "/products/tixol-hidro-finish-pu-1c.webp",
     "imageAlt": "tixol-hidrofinish-pu-1c",
-    "datasheet": "/fichas/tixol-hidro-finish-pu-1c.pdf"
+    "datasheet": "/fichas/tixol-hidro-finish-pu-1c.pdf",
+    "seoTitle": "Barniz de poliuretano al agua monocomponente",
+    "seoDesc": "Tixol Hidro Finish PU 1C: barniz alifático al agua para suelos y paredes porosos. Protege sin cambiar el aspecto y no amarillea. Mate o satinado."
   },
   {
     "id": 6427,
@@ -3390,7 +3439,9 @@
     ],
     "image": "/products/tixol-hidro-finish-pu-mate-y-satinado.webp",
     "imageAlt": "Tixol-Hidrofinish-PU-2C",
-    "datasheet": "/fichas/tixol-hidro-finish-pu-mate-y-satinado.pdf"
+    "datasheet": "/fichas/tixol-hidro-finish-pu-mate-y-satinado.pdf",
+    "seoTitle": "Barniz poliuretano 2C al agua para acabados Oxitec",
+    "seoDesc": "Tixol Hidro Finish PU 2C: barniz alifático bicomponente al agua de alta resistencia química para proteger acabados Oxitec. Mate o satinado."
   },
   {
     "id": 1552,
@@ -3417,7 +3468,9 @@
     ],
     "image": "/products/hidrofinish.webp",
     "imageAlt": "Tixol Hidrofinish",
-    "datasheet": "/fichas/hidrofinish.pdf"
+    "datasheet": "/fichas/hidrofinish.pdf",
+    "seoTitle": "Tixol Hidrofinish: barniz sellador para efecto óxido",
+    "seoDesc": "Barniz de poliuretano alifático al agua que detiene la oxidación y sella los acabados Oxitec Hierro, Oxitec Cobre y los microcementos."
   },
   {
     "id": 1449,
@@ -3502,7 +3555,9 @@
     ],
     "image": "/products/tixol-hidromat-eco.webp",
     "imageAlt": "Tixol Hidromat eco",
-    "datasheet": "/fichas/tixol-hidromat-eco.pdf"
+    "datasheet": "/fichas/tixol-hidromat-eco.pdf",
+    "seoTitle": "Tixol HidroMat Eco: pintura plástica mate de interior",
+    "seoDesc": "Pintura acrílica mate blanco nieve para paredes y techos de interior. Altísima cubrición, buen tacto, lavable y no amarillea."
   },
   {
     "id": 6502,
@@ -3900,11 +3955,14 @@
     "uso": "Para paredes",
     "short": "Mortero de Cal Natural hidráulica Romano Fino NHL 3,5 con puzolanas y áridos seleccionados de gran pureza, sin aditivos químicos. Obtenido del apagado de la cal que ofrece unas propiedades excelentes en la restauración de patrimonio histórico, enlucido de muros, reparación de humedades con problemas de salitres. Además, es óptimo para enlucidos sobre soportes minerales con necesidad de un acabado estético duradero, muy transpirable y sostenible.",
     "description": [
-      "La pintura de cal natural ecológica Tixol es una pintura de cal 100% ecológica que se puede usar para interior y exterior y tiene un aspecto mineral mate. Está compuesta a base de cal en pasta envejecida, carbonatos cálcicos y cola vegetal, para aumentar flexibilidad, resistencia y adherencia sobre superficies pintadas."
+      "Tixol Mortero de Cal Romano Fino es un mortero de acabado formulado a base de cal hidráulica natural NHL 3,5 con puzolanas y áridos seleccionados de gran pureza, sin aditivos químicos.",
+      "Ofrece excelentes propiedades en la restauración de patrimonio histórico, el enlucido de muros, la reparación de paramentos con humedad y salitre y, en general, en enlucidos sobre soportes minerales que necesitan un acabado estético duradero y muy transpirable."
     ],
     "image": "/products/mortero-de-cal-romano-fino.webp",
     "imageAlt": "Tixol Mortero de Cal Romano Fino",
-    "datasheet": "/fichas/mortero-de-cal-romano-fino.pdf"
+    "datasheet": "/fichas/mortero-de-cal-romano-fino.pdf",
+    "seoTitle": "Mortero de cal romano fino NHL 3,5 con puzolanas",
+    "seoDesc": "Mortero de acabado de cal hidráulica natural NHL 3,5 con puzolanas, sin aditivos. Para restauración, enlucidos y muros con humedad y salitre."
   },
   {
     "id": 5459,
@@ -4059,7 +4117,9 @@
     ],
     "image": "/products/nature-floor-toner.webp",
     "imageAlt": "Colores nature floor",
-    "datasheet": "/fichas/nature-floor-toner.pdf"
+    "datasheet": "/fichas/nature-floor-toner.pdf",
+    "seoTitle": "Tixol Nature Floor Toner: colores para suelos de cal",
+    "seoDesc": "Pigmentos naturales para teñir los suelos y paredes de cal Tixol Nature Floor y Wall, con tonos tierra y acabados con cristal reciclado."
   },
   {
     "id": 7864,
@@ -4086,7 +4146,9 @@
     ],
     "image": "/products/tixol-nature-protect.webp",
     "imageAlt": "Tixol Nature Protect",
-    "datasheet": "/fichas/tixol-nature-protect.pdf"
+    "datasheet": "/fichas/tixol-nature-protect.pdf",
+    "seoTitle": "Tixol Nature Protect: hidrofugante para cal y arcilla",
+    "seoDesc": "Sellador hidrofugante invisible para proteger acabados de cal y arcilla (Nature Wall, Nature Arcilla). No crea película y deja transpirar."
   },
   {
     "id": 8357,
@@ -4171,7 +4233,9 @@
     ],
     "image": "/products/tixol-nature-wall-extrafino.webp",
     "imageAlt": "Tixol Nature Wall",
-    "datasheet": "/fichas/tixol-nature-wall-extrafino.pdf"
+    "datasheet": "/fichas/tixol-nature-wall-extrafino.pdf",
+    "seoTitle": "Nature Wall Extrafino: mortero de cal decorativo",
+    "seoDesc": "Mortero de cal aérea natural de grano extrafino para acabados lisos, fratasados o planchados, hasta 1,5 mm por capa. Consulta la carta de colores."
   },
   {
     "id": 8447,
@@ -4199,7 +4263,9 @@
     ],
     "image": "/products/tixol-nature-wall-fino.webp",
     "imageAlt": "Tixol Nature Wall",
-    "datasheet": "/fichas/tixol-nature-wall-fino.pdf"
+    "datasheet": "/fichas/tixol-nature-wall-fino.pdf",
+    "seoTitle": "Nature Wall Fino: mortero de cal natural decorativo",
+    "seoDesc": "Mortero de cal hidráulica natural y puzolana de grano fino para acabados decorativos de hasta 3 mm por capa, del rústico al planchado."
   },
   {
     "id": 1662,
@@ -4222,11 +4288,14 @@
     "uso": "Para paredes",
     "short": "Pintura natural Tixol Natur Line en base agua para el marcado de lineales sobre hierba en terrenos deportivos.",
     "description": [
-      "Tixol Naturline es una pintura de cal natural ecológica para interior y exterior, de aspecto mineral mate. Esta pintura está compuesta a base de cal en pasta envejecida, carbonatos cálcicos y cola vegetal para aumentar flexibilidad, resistencia y adherencia sobre superficies pintadas."
+      "Tixol Naturline es una pintura natural en base agua para el marcado de líneas sobre césped natural y artificial en terrenos deportivos.",
+      "Lista al uso, se aplica a mano, con máquina de proyección o de marcado de líneas. Blanco luminoso, alto poder de cubrición, libre de COV y sin sustancias tóxicas. Muy transpirable: no crea película."
     ],
     "image": "/products/naturline.webp",
     "imageAlt": "Tixol Naturline",
-    "datasheet": "/fichas/naturline.pdf"
+    "datasheet": "/fichas/naturline.pdf",
+    "seoTitle": "Tixol Naturline: pintura para marcar líneas en césped",
+    "seoDesc": "Pintura natural al agua para marcar líneas sobre césped natural y artificial en campos deportivos. Blanco luminoso, sin COV, listo al uso."
   },
   {
     "id": 994,
@@ -4257,7 +4326,9 @@
     ],
     "image": "/products/optima-3f.webp",
     "imageAlt": "producto tixol pintura aislante de manchas",
-    "datasheet": "/fichas/optima-3f.pdf"
+    "datasheet": "/fichas/optima-3f.pdf",
+    "seoTitle": "Tixol Optima 3F: pintura antimanchas para humedad",
+    "seoDesc": "Pintura antimanchas al disolvente sin olor que aísla manchas difíciles, incluso con restos de humedad. Aislante, de anclaje y de acabado."
   },
   {
     "id": 1499,
@@ -4284,7 +4355,9 @@
     ],
     "image": "/products/activador-gel.webp",
     "imageAlt": "Tixol Oxitec Activador Gel",
-    "datasheet": "/fichas/activador-gel.pdf"
+    "datasheet": "/fichas/activador-gel.pdf",
+    "seoTitle": "Activador de óxido en gel Tixol Oxitec",
+    "seoDesc": "Activador en gel para oxidar hierro y acero y lograr el efecto óxido decorativo sobre Oxitec Hierro y Cobre, sin oxidantes agresivos."
   },
   {
     "id": 1490,
@@ -4414,7 +4487,9 @@
     ],
     "image": "/products/tixol-oxitec-hierro.webp",
     "imageAlt": "Tixol Oxitec Hierro",
-    "datasheet": "/fichas/tixol-oxitec-hierro.pdf"
+    "datasheet": "/fichas/tixol-oxitec-hierro.pdf",
+    "seoTitle": "Tixol Oxitec Hierro: pintura efecto óxido decorativa",
+    "seoDesc": "Revestimiento al agua con cargas metálicas para acabados efecto óxido de hierro. Listo al uso, a llana, rodillo o pistola, interior y exterior."
   },
   {
     "id": 1514,
@@ -4468,7 +4543,9 @@
     ],
     "image": "/products/oil.webp",
     "imageAlt": "Tixol Oxitec Oil",
-    "datasheet": "/fichas/oil.pdf"
+    "datasheet": "/fichas/oil.pdf",
+    "seoTitle": "Tixol Oxitec Oil: aceite inhibidor de óxido",
+    "seoDesc": "Aceite inhibidor de corrosión que sella y protege acabados efecto óxido (Oxitec Hierro y Cobre) y hierro natural oxidado, bronce o zinc."
   },
   {
     "id": 1531,
@@ -4523,7 +4600,9 @@
     ],
     "image": "/products/tixol-pintura-anticondensacion-interior.webp",
     "imageAlt": "Tixol Pintura Térmica y Anticondensación",
-    "datasheet": "/fichas/tixol-pintura-anticondensacion-interior.pdf"
+    "datasheet": "/fichas/tixol-pintura-anticondensacion-interior.pdf",
+    "seoTitle": "Pintura anticondensación interior con microesferas",
+    "seoDesc": "Pintura térmica con microesferas cerámicas que reduce la condensación al cortar el puente térmico entre la pared y el ambiente. Interior."
   },
   {
     "id": 7849,
@@ -4552,7 +4631,9 @@
     ],
     "image": "/products/tixol-pintura-barrier-antihumedad.webp",
     "imageAlt": "Tixol Pintura Barrier Antihumedad",
-    "datasheet": "/fichas/tixol-pintura-barrier-antihumedad.pdf"
+    "datasheet": "/fichas/tixol-pintura-barrier-antihumedad.pdf",
+    "seoTitle": "Pintura antihumedad de cal para humedad capilar",
+    "seoDesc": "Tixol Barrier: pintura bicomponente de cal natural para renovar paredes con humedad por capilaridad. Se aplica sobre soporte húmedo y transpira."
   },
   {
     "id": 5428,
@@ -4752,7 +4833,9 @@
     ],
     "image": "/products/tixol-promotor-adherencia-acryflex-pu.webp",
     "imageAlt": "Tixol Promotor-de-adherencia-Acryflex-PU",
-    "datasheet": "/fichas/tixol-promotor-adherencia-acryflex-pu.pdf"
+    "datasheet": "/fichas/tixol-promotor-adherencia-acryflex-pu.pdf",
+    "seoTitle": "Promotor de adherencia para Acryflex PU",
+    "seoDesc": "Aditivo que mejora la adherencia en húmedo de sistemas de poliuretano como Acryflex PU sobre soportes minerales. Dosis del 0,5 al 2 %."
   },
   {
     "id": 1410,
@@ -4834,7 +4917,9 @@
     ],
     "image": "/products/tixol-pu-finish-water-extreme-mate.webp",
     "imageAlt": "Tixol Pu Finish Water Extreme Mate",
-    "datasheet": "/fichas/tixol-pu-finish-water-extreme-mate.pdf"
+    "datasheet": "/fichas/tixol-pu-finish-water-extreme-mate.pdf",
+    "seoTitle": "Barniz poliuretano al agua mate para microcemento",
+    "seoDesc": "Tixol PU Finish Water Extreme: barniz bicomponente mate para microcemento, hormigón pulido y suelos decorativos. No amarillea, apto exterior."
   },
   {
     "id": 8370,
@@ -4888,7 +4973,9 @@
     ],
     "image": "/products/puente-de-union-taking.webp",
     "imageAlt": "producto puente union taking tixol mtm",
-    "datasheet": "/fichas/puente-de-union-taking.pdf"
+    "datasheet": "/fichas/puente-de-union-taking.pdf",
+    "seoTitle": "Puente de unión Taking: imprimación para azulejo",
+    "seoDesc": "Imprimación de anclaje para soportes lisos y sin poro como azulejo. Versión Taking de alta pegajosidad y versión rugosa para capas sucesivas."
   },
   {
     "id": 1386,
@@ -5294,7 +5381,9 @@
     ],
     "image": "/products/corcho-natural-proyectado.webp",
     "imageAlt": "Tixol Corcho Proyectado",
-    "datasheet": "/fichas/corcho-natural-proyectado.pdf"
+    "datasheet": "/fichas/corcho-natural-proyectado.pdf",
+    "seoTitle": "Corcho proyectado natural para fachadas y cubiertas",
+    "seoDesc": "Tixol Thermo Corcho: revestimiento de corcho natural impermeable, aislante térmico y acústico para cubiertas, fachadas, tejados y terrazas."
   },
   {
     "id": 8246,
@@ -5490,7 +5579,9 @@
     ],
     "image": "/products/tisolver.webp",
     "imageAlt": "tixol mtm tisolver pintura aislante de manchas",
-    "datasheet": "/fichas/tisolver.pdf"
+    "datasheet": "/fichas/tisolver.pdf",
+    "seoTitle": "Tixol Tisolver: pintura antimanchas para humo y hollín",
+    "seoDesc": "Pintura antimanchas al disolvente sin olor: aísla nicotina, hollín y manchas de humedad y sirve de acabado mate. Para paredes y techos."
   },
   {
     "id": 6533,
@@ -5517,7 +5608,9 @@
     ],
     "image": "/products/tixol-toner-nature.webp",
     "imageAlt": "tixol-nature-carta-de-colores-para-cal-natural-500x500",
-    "datasheet": "/fichas/tixol-toner-nature.pdf"
+    "datasheet": "/fichas/tixol-toner-nature.pdf",
+    "seoTitle": "Tixol Toner Nature: pigmentos para pintura de cal",
+    "seoDesc": "Pigmentos naturales para teñir las pinturas y morteros de cal Tixol Nature sin perder sus propiedades. Consulta la carta de colores."
   },
   {
     "id": 6516,
@@ -5548,7 +5641,9 @@
     ],
     "image": "/products/tixol-toners-thermo-corcho.webp",
     "imageAlt": "Tixol Toner Thermo Corcho",
-    "datasheet": "/fichas/tixol-toners-thermo-corcho.pdf"
+    "datasheet": "/fichas/tixol-toners-thermo-corcho.pdf",
+    "seoTitle": "Toners Thermo Corcho: colores para corcho proyectado",
+    "seoDesc": "Pasta pigmentaria al agua para teñir el corcho proyectado y la gama Tixol Thermo Aislantes. Más de 40 colores, alta solidez en exterior."
   },
   {
     "id": 1674,
@@ -5625,7 +5720,9 @@
     ],
     "image": "/products/tixol-w-barrier.webp",
     "imageAlt": "Producto de mtm W barrier tixol",
-    "datasheet": "/fichas/tixol-w-barrier.pdf"
+    "datasheet": "/fichas/tixol-w-barrier.pdf",
+    "seoTitle": "Tixol W-Barrier: mortero contra la humedad capilar",
+    "seoDesc": "Mortero de cal hidráulica NHL-5 para reparar paredes con humedad por capilaridad. Bloquea la humedad y deja respirar, de 2 mm a 2 cm."
   },
   {
     "id": 1595,
@@ -5652,7 +5749,9 @@
     ],
     "image": "/products/aceite-de-teca.webp",
     "imageAlt": "Tixol Wood Aceite de Teca",
-    "datasheet": "/fichas/aceite-de-teca.pdf"
+    "datasheet": "/fichas/aceite-de-teca.pdf",
+    "seoTitle": "Aceite de teca Tixol Wood para muebles de jardín",
+    "seoDesc": "Aceite natural al agua para mantener teca y maderas sin barnizar: nutre, hidrata y protege de las manchas. Ideal para mobiliario de jardín."
   },
   {
     "id": 1599,
