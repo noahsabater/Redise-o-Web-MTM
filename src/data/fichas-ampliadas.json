@@ -4330,5 +4330,2980 @@
         "a": "Sí, existe en mate y satinado, cada una con su ficha."
       }
     ]
+  },
+  "derox-320": {
+    "intro": "Scalp Derox 320 es un limpiador ácido concentrado que prepara las superficies antes de pintar: crea una base de adherencia en aluminio, zinc, galvanizado o baldosa. También sirve para la limpieza de fin de obra (lechadas de cemento y restos de cal), para abrir el poro de soportes minerales cerrados y para desoxidar metales.",
+    "usos": [
+      "Preparar aluminio, zinc y acero galvanizado antes de pintarlos.",
+      "Limpieza de fin de obra: lechadas de cemento y cúmulos de cal.",
+      "Abrir el poro de soportes minerales que no lo tienen.",
+      "Desoxidar metales. No se usa sobre materiales calizos."
+    ],
+    "pasos": [
+      "Diluir según el soporte: puro sobre aluminio y piedra, y para abrir poro, quitar cal o desoxidar; al 50 % sobre zinc y galvanizado.",
+      "Aplicar con brocha, rodillo o pincel y dejar actuar unos 10 minutos (de 5 a 10 o más para abrir poro, según la rugosidad que se busque).",
+      "Frotar con la brocha.",
+      "Aclarar bien con agua, a presión si es posible.",
+      "Trabajar con botas, gafas, guantes y ropa adecuada: es un ácido corrosivo."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "150-300 g/m², ya diluido"
+      ],
+      [
+        "Tiempo de actuación",
+        "5-10 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "pH",
+        "1 (ácido)"
+      ],
+      [
+        "Densidad",
+        "1,2 g/cm³ a 20 °C"
+      ],
+      [
+        "Envases",
+        "1,2 kg, 6 kg y 25 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Para qué sirve antes de pintar?",
+        "a": "Limpia y deja una base de adherencia en superficies difíciles como aluminio, zinc, galvanizado o baldosa, para que la pintura agarre mejor."
+      },
+      {
+        "q": "¿Quita restos de cemento al acabar la obra?",
+        "a": "Sí. Elimina lechadas de cemento y cúmulos de cal. Se deja actuar unos 10 minutos, se frota y se aclara con agua."
+      },
+      {
+        "q": "¿Se puede usar sobre mármol o piedra caliza?",
+        "a": "No. Es un ácido y no se debe aplicar sobre materiales calizos."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Es una mezcla de ácidos minerales corrosiva: botas, gafas, guantes y ropa adecuada. Si salpica, lavar con agua enseguida. Consulta la ficha de datos de seguridad."
+      }
+    ]
+  },
+  "renovexpress": {
+    "intro": "Scalp Renov'Express es un limpiador desincrustante para fachadas de efecto rápido: elimina las manchas negras y la contaminación atmosférica en piedra, ladrillo, cemento, hormigón, pizarra o teja. Viene listo al uso, actúa entre 15 minutos y 2 horas y no hace falta aclarar, salvo que después se vaya a pintar o hidrofugar.",
+    "usos": [
+      "Fachadas ennegrecidas por la contaminación.",
+      "Piedra, ladrillo, cemento, fibrocemento, hormigón, pizarra y teja.",
+      "Revestimientos hidráulicos; en encalados, consultar antes."
+    ],
+    "pasos": [
+      "Proteger zinc, aluminio, galvanizado, cobre, PVC, superficies pintadas o metálicas, tejidos y plantas cercanas.",
+      "Mezclar bien el producto; no se diluye.",
+      "Aplicar de abajo arriba con rodillo, brocha o pulverizador sin piezas metálicas.",
+      "Dejar actuar. Repetir si hace falta.",
+      "No se aclara, salvo si después se va a pintar, hidrofugar o aplicar un efecto mojado."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 150-250 ml/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "De 15 minutos a 2 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Presentación",
+        "Listo al uso"
+      ],
+      [
+        "Envases",
+        "5 L, 20 L y barril de 200 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Hay que aclarar la fachada después?",
+        "a": "No hace falta, salvo que después se vaya a pintar, aplicar un hidrófugo o un efecto mojado. En ese caso se aclara."
+      },
+      {
+        "q": "¿Cuánto tarda en hacer efecto?",
+        "a": "Entre 15 minutos y 2 horas, según la suciedad. Si no queda limpio, se repite la aplicación."
+      },
+      {
+        "q": "¿Qué hay que proteger antes?",
+        "a": "Zinc, aluminio, galvanizado, cobre, PVC, superficies pintadas o metálicas, tejidos y vegetación. Es un producto corrosivo: usar guantes de PVC, gafas o visera y mono hermético."
+      },
+      {
+        "q": "¿Sirve para cualquier fachada?",
+        "a": "Para piedra, ladrillo, cemento, hormigón, pizarra, teja y revestimientos hidráulicos. Sobre encalados, consulta antes con nosotros."
+      }
+    ]
+  },
+  "primafix": {
+    "intro": "Scalp Primafix es un consolidante y endurecedor al agua pensado sobre todo para yeso. Penetra en los soportes que se han vuelto blandos, frágiles o polvorientos y los consolida por mineralización, para que la pintura, el papel pintado o el enlucido agarren bien. Sirve en interior y exterior y no cambia el aspecto del soporte.",
+    "usos": [
+      "Yeso blando o que suelta polvo antes de pintar o empapelar.",
+      "Piedra caliza y silícea, ladrillo, hormigón y enlucidos minerales degradados.",
+      "Paredes y fachadas que han perdido cohesión por la humedad.",
+      "Interior y exterior."
+    ],
+    "pasos": [
+      "Comprobar que el soporte está limpio, seco y absorbente.",
+      "Remover bien el producto; se usa sin diluir.",
+      "Aplicar con rodillo o pulverizador de baja presión en dos pasadas, con una hora entre ellas.",
+      "Dejar consolidar 24 horas antes de enlucir, pintar o revestir.",
+      "En soportes muy deteriorados, repetir la consolidación."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "140-160 g/m² por capa, según la porosidad"
+      ],
+      [
+        "Tiempo entre pasadas",
+        "1 hora"
+      ],
+      [
+        "Espera antes de pintar",
+        "24 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Aspecto",
+        "Líquido blanco lechoso, en base agua"
+      ],
+      [
+        "Envases",
+        "1 L, 5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para un yeso que suelta polvo?",
+        "a": "Sí, es su uso principal: endurece y consolida el yeso blando o polvoriento para poder pintar o empapelar encima."
+      },
+      {
+        "q": "¿Cuánto hay que esperar para pintar?",
+        "a": "24 horas después de la segunda pasada."
+      },
+      {
+        "q": "¿Se diluye?",
+        "a": "No, viene listo al uso. Solo hay que removerlo bien antes de aplicarlo."
+      },
+      {
+        "q": "¿Cambia el aspecto de la pared?",
+        "a": "No desnaturaliza el soporte: lo consolida por dentro. Aun así, conviene hacer una prueba previa."
+      }
+    ]
+  },
+  "scalp-non-slide": {
+    "intro": "Scalp Non-Slide es un tratamiento antideslizante en spray para superficies minerales que resbalan: bañeras, suelos de baldosa o zonas de paso. Actúa sobre piedra natural, hormigón y caliza, en interior y exterior, y su efecto dura en el tiempo. Cuando una zona vuelve a resbalar, se renueva el tratamiento.",
+    "usos": [
+      "Bañeras y platos de ducha minerales.",
+      "Suelos de baldosa y zonas peatonales.",
+      "Piedra natural, hormigón y caliza, en interior y exterior."
+    ],
+    "pasos": [
+      "Limpiar la superficie: sin polvo, seca y sin grasa.",
+      "Hacer una prueba en una zona poco visible, porque puede matizar el aspecto del soporte.",
+      "Pulverizar o verter el producto y extenderlo con una esponja de forma uniforme.",
+      "Dejar actuar de 30 minutos a varias horas, según el soporte.",
+      "Aclarar con agua. Si el resultado no basta, repetir."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 100 g/m², según el material y su porosidad"
+      ],
+      [
+        "Tiempo de actuación",
+        "De 30 minutos a varias horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Conservación",
+        "24 meses en envase cerrado, entre 5 °C y 30 °C"
+      ],
+      [
+        "Envase",
+        "Spray de 500 ml"
+      ],
+      [
+        "Inflamable",
+        "No"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para una bañera que resbala?",
+        "a": "Sí, si es de material mineral. También para suelos de baldosa y zonas de paso, en interior y exterior."
+      },
+      {
+        "q": "¿Cambia el aspecto del suelo?",
+        "a": "Puede matizarlo un poco. Por eso se recomienda hacer antes una prueba en una zona poco visible."
+      },
+      {
+        "q": "¿Cuánto dura el efecto?",
+        "a": "Es de larga duración. Cuando se nota que una zona vuelve a resbalar, se repite el tratamiento."
+      },
+      {
+        "q": "¿Cuánto cunde un spray?",
+        "a": "Unos 100 g por metro cuadrado, según la porosidad del material."
+      }
+    ]
+  },
+  "aqua-03": {
+    "intro": "Scalp Aqua 03 es un detergente desengrasante concentrado para superficies sintéticas y minerales en obra, industria y comunidades, con una fórmula pensada también para limpiar paneles solares. Quita grasa, nicotina u hollín de PVC, superficies pintadas, aluminio, zinc o baldosa, no ataca los materiales de construcción y se puede aplicar con dron.",
+    "usos": [
+      "PVC, superficies pintadas, perfiles de aluminio, zinc, latón, galvanizado y lonas.",
+      "Paneles solares.",
+      "Limpieza diaria de baldosa y gres.",
+      "Piezas mecánicas y motores en limpieza industrial.",
+      "Fachadas y muros de difícil acceso, aplicado con dron."
+    ],
+    "pasos": [
+      "Diluir según la suciedad: puro o al 50 %. Con máquina de alta presión, del 1 al 5 % a la salida de la lanza.",
+      "Aplicar con esponja, trapo, pulverizador, alta presión, fregadora o dron.",
+      "Secar con un trapo. No hace falta aclarar.",
+      "Para piezas en remojo: sumergirlas en el producto, mejor caliente (50 °C), 20 minutos; cepillar y aclarar."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "Puro o al 50 %; 1-5 % con alta presión"
+      ],
+      [
+        "Tiempo de actuación",
+        "Inmediato"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Aclarado",
+        "No necesario"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "1 L, spray de 1 L, 5 L, 20 L y 200 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para limpiar placas solares?",
+        "a": "Sí, su fórmula está adaptada para desengrasar y limpiar paneles solares, y se puede aplicar con dron."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "No. Se aplica, se seca con un trapo y listo."
+      },
+      {
+        "q": "¿Ataca el aluminio o la pintura?",
+        "a": "No ataca los materiales de construcción y sirve para limpiar superficies pintadas y aluminio. Como siempre, conviene probar antes en una zona pequeña."
+      },
+      {
+        "q": "¿Se puede usar con hidrolimpiadora?",
+        "a": "Sí, con una concentración del 1 al 5 % a la salida de la lanza, según lo sucia que esté la superficie."
+      }
+    ]
+  },
+  "scalp-sto-graff": {
+    "intro": "Scalp Sto-Graff es una protección antigrafiti incolora al agua para soportes minerales sin pintar. Penetra en el poro sin formar película, de modo que no cambia el aspecto ni la porosidad de la piedra o el ladrillo, y evita que la pintura de la pintada entre en el soporte. Según la cantidad aplicada, aguanta hasta 10-12 limpiezas de grafitis antes de tener que renovarla.",
+    "usos": [
+      "Fachadas de piedra, ladrillo, hormigón y otros soportes minerales sin pintar.",
+      "Muros y zonas expuestas a pintadas.",
+      "Superficies donde no se quiere cambiar el aspecto ni que blanquee."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y seca. En soportes nuevos, esperar 72 horas.",
+      "Proteger el vidrio, el PVC y lo que no se vaya a tratar.",
+      "Mezclar bien; se usa sin diluir.",
+      "Aplicar con rodillo o pulverizador manual, de abajo arriba, hasta saturar. Una o dos manos con 10 minutos entre ellas, sin sobrecargar para que no chorree.",
+      "La protección funciona cuando está seca del todo (de una a varias horas). Las pintadas se quitan con Scalp Antigraffiti 49 y agua a presión."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Protección antigrafiti incolora, no filmógena, al agua"
+      ],
+      [
+        "Limpiezas",
+        "Hasta 10-12 antes de renovar, según la cantidad aplicada"
+      ],
+      [
+        "Rendimiento",
+        "Según el material y su porosidad"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Envases",
+        "1 L, 5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua caliente, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cambia el aspecto de la piedra?",
+        "a": "No. No forma película, no blanquea y no cambia ni el aspecto ni la porosidad del soporte."
+      },
+      {
+        "q": "¿Cuántas veces se pueden limpiar las pintadas?",
+        "a": "Hasta 10-12 limpiezas, según la cantidad de producto aplicada por metro cuadrado. Después se renueva la protección."
+      },
+      {
+        "q": "¿Con qué se quitan los grafitis?",
+        "a": "Con Scalp Antigraffiti 49 y agua a presión."
+      },
+      {
+        "q": "¿Sirve sobre superficies pintadas?",
+        "a": "No, está pensado para soportes minerales sin pintar. Para superficies pintadas mira Scalp EP Protect o las protecciones de poliuretano."
+      }
+    ]
+  },
+  "scalp-consolidante-hidrofugante": {
+    "intro": "Scalp Consolidante Hidrofugante hace dos trabajos en una sola aplicación: consolida por mineralización los soportes que se disgregan y los protege del agua. Está pensado para piedra caliza y silícea, ladrillo, hormigón y enlucidos minerales dañados por la contaminación y la humedad. No cambia el aspecto ni la transpirabilidad del soporte.",
+    "usos": [
+      "Fachadas de piedra caliza o silícea que se disgregan.",
+      "Ladrillo visto, hormigón y enlucidos minerales.",
+      "Soportes que hay que consolidar e hidrofugar a la vez, para ahorrar tiempo en obra."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y seca. Si se ha lavado con agua, esperar al menos 10 días.",
+      "Proteger lo que no se vaya a tratar.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar con rodillo o pulverizador de baja presión, de abajo arriba, hasta que el soporte no absorba más.",
+      "Dar dos manos con al menos 15 minutos entre ellas."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Consolidante mineralizante e hidrófugo, en base disolvente"
+      ],
+      [
+        "Rendimiento",
+        "Según la porosidad del soporte"
+      ],
+      [
+        "Tiempo entre manos",
+        "Mínimo 15 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Punto de inflamación",
+        "34 °C"
+      ],
+      [
+        "Envases",
+        "5 L, 30 L y 200 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Qué diferencia hay con un hidrófugo normal?",
+        "a": "Además de repeler el agua, consolida el soporte por mineralización. Sirve para piedra o enlucidos que ya se están disgregando."
+      },
+      {
+        "q": "¿Deja respirar la fachada?",
+        "a": "Sí, no modifica la permeabilidad al vapor de agua."
+      },
+      {
+        "q": "¿Cuánto hay que esperar después de lavar la fachada?",
+        "a": "Al menos 10 días, para que el soporte esté seco."
+      },
+      {
+        "q": "¿Qué precauciones lleva?",
+        "a": "Es inflamable y en base disolvente: no fumar, no respirar los vapores, y usar guantes de PVC, gafas o pantalla facial y mono impermeable."
+      }
+    ]
+  },
+  "scalpex-nw": {
+    "intro": "Scalpex NW NG es un decapante en gel para quitar pinturas, barnices, lasures, marcas y colas. Su textura espesa no gotea, así que se puede usar en paredes y superficies verticales con poco consumo. Sirve sobre madera, carpintería, hierro, zinc, galvanizado, piedra y hormigón, y no contiene dioxolano.",
+    "usos": [
+      "Decapar pinturas, barnices y lasures de madera y carpintería.",
+      "Hierro, zinc y galvanizado.",
+      "Piedra y hormigón.",
+      "Superficies verticales. No usar sobre PVC, goma, losetas plásticas ni poliestireno."
+    ],
+    "pasos": [
+      "Agitar bien; viene listo al uso.",
+      "Aplicar una capa gruesa con brocha de fibra natural o paletina, sobre superficie seca.",
+      "Dejar actuar a partir de 20 minutos, según el clima y el revestimiento. No dejar que se seque.",
+      "Raspar con rascador o garlopín.",
+      "Usar gafas y guantes, y no respirar los vapores; en sitios cerrados sin ventilación, mascarilla con filtro de vapores."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "300-600 ml/m², según el revestimiento"
+      ],
+      [
+        "Tiempo de actuación",
+        "Desde 20 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Aclarado",
+        "No necesario"
+      ],
+      [
+        "Envases",
+        "750 ml, 5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Gotea en paredes?",
+        "a": "No. Es un gel espeso pensado para superficies verticales."
+      },
+      {
+        "q": "¿Cuánto tiempo hay que dejarlo?",
+        "a": "A partir de 20 minutos, según la temperatura y el tipo de pintura. No hay que dejar que se seque antes de raspar."
+      },
+      {
+        "q": "¿Sirve para quitar barniz de madera?",
+        "a": "Sí: barnices, lasures y pinturas sobre madera y carpintería. Para madera también existe Scalpik Décap'Sec NW, que deja residuos secos."
+      },
+      {
+        "q": "¿Sobre qué no se puede usar?",
+        "a": "PVC, goma, losetas plásticas y poliestireno. Conviene probarlo antes en una zona pequeña."
+      }
+    ]
+  },
+  "scalp-scalpex-al23": {
+    "intro": "Scalpex AL 23 es un decapante alcalino en gel espeso, al agua y sin olor, para revestimientos de silicato, pinturas con plomo y pinturas de mucho espesor. Actúa de forma progresiva, puede quitar varias capas en una sola pasada y se agarra bien en vertical. No está pensado para enlucidos orgánicos ni para pinturas epoxi o de poliuretano.",
+    "usos": [
+      "Pinturas y revestimientos al silicato.",
+      "Pinturas antiguas con plomo, sin generar polvo.",
+      "Pinturas de gran espesor o de varias capas.",
+      "No usar sobre aluminio, galvanizado ni zinc."
+    ],
+    "pasos": [
+      "Aplicar una capa espesa con llana o espátula sobre superficie seca.",
+      "Cubrir con un plástico, por razones técnicas y de seguridad.",
+      "Dejar actuar de 1 a 48 horas.",
+      "Rascar con rasqueta o lima gruesa; en zonas con relieve, terminar con cepillo metálico.",
+      "Aclarar y, si hace falta, neutralizar con Scalp NDS 72."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Decapante alcalino en gel, al agua, sin disolvente"
+      ],
+      [
+        "Rendimiento",
+        "1-2 kg/m², según el revestimiento"
+      ],
+      [
+        "Tiempo de actuación",
+        "De 1 a 48 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "50 g/L"
+      ],
+      [
+        "Envase",
+        "20 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para quitar pintura al silicato?",
+        "a": "Sí, es uno de sus usos principales, junto con las pinturas con plomo y las de gran espesor."
+      },
+      {
+        "q": "¿Quita pintura epoxi?",
+        "a": "No. No está adaptado a pinturas epoxi o de poliuretano ni a enlucidos orgánicos."
+      },
+      {
+        "q": "¿Hay que neutralizar después?",
+        "a": "Se aclara la superficie y, si es necesario, se neutraliza con Scalp NDS 72."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Es muy alcalino: guantes, mascarilla, ropa y calzado de protección herméticos. Puede causar quemaduras graves en la piel y daños en los ojos. Consulta la ficha de datos de seguridad."
+      }
+    ]
+  },
+  "pierre-aqua-89": {
+    "intro": "Scalp Pierre Aqua 89 es un limpiador al agua para quitar la suciedad negra de la contaminación en fachadas de piedra, mármol, revestimientos plásticos, pintura, enlucido de cal hidráulica y, en algunos casos, ladrillo, grava lavada y hormigón desactivado. No hace falta neutralizar el soporte ni proteger baldosas y ventanas, y se puede aplicar con dron.",
+    "usos": [
+      "Fachadas de piedra y mármol ennegrecidas.",
+      "Revestimientos plásticos (RPE, RSE) y fachadas pintadas.",
+      "Enlucidos de cal hidráulica.",
+      "Fachadas altas o de difícil acceso, aplicado con dron."
+    ],
+    "pasos": [
+      "Mezclar bien; se usa sin diluir. No aplicar en fachadas en pleno deshielo.",
+      "Aplicar generosamente con rodillo, brocha o dron.",
+      "Dejar actuar una o varias horas: lo aconsejable es aplicar por la tarde y aclarar al día siguiente. No dejar que se seque sobre aluminio.",
+      "Aclarar de abajo arriba con agua a presión, fría o caliente.",
+      "Repetir si hace falta."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 200-300 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "Una o varias horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "5 kg y 20 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Hay que tapar ventanas y baldosas?",
+        "a": "No hace falta según su ficha técnica. Solo evitar el contacto prolongado con el aluminio."
+      },
+      {
+        "q": "¿Cuánto tiempo hay que dejarlo?",
+        "a": "Una o varias horas. Lo recomendable es aplicarlo por la tarde y aclarar al día siguiente con agua a presión."
+      },
+      {
+        "q": "¿Sirve para mármol?",
+        "a": "Sí, está indicado para piedra y mármol, además de revestimientos plásticos, pintura y cal hidráulica."
+      },
+      {
+        "q": "¿Se puede aplicar con dron?",
+        "a": "Sí, su fórmula es compatible con la pulverización con dron, útil en fachadas altas."
+      }
+    ]
+  },
+  "antigraffiti-49": {
+    "intro": "Scalp Anti-Graffiti 49 es un quitapintadas en gel para eliminar grafitis de superficies protegidas con Vernasolv PU 31 o Vernaeau PU 16, y de superficies delicadas como madera, carrocería o señales (con prueba previa). Su textura en gel permite trabajar en vertical, y actúa en 10-20 minutos.",
+    "usos": [
+      "Fachadas y superficies protegidas con antigrafiti de poliuretano (Vernasolv PU 31, Vernaeau PU 16).",
+      "Grafitis sobre soportes minerales protegidos con Scalp Sto-Graff.",
+      "Superficies delicadas: madera, carrocería, paneles de señalización, siempre con prueba previa."
+    ],
+    "pasos": [
+      "Extender el producto de forma homogénea; viene listo al uso.",
+      "Aplicarlo sobre la pintada con rodillo de fibra natural, brocha o trapo, con pequeños movimientos circulares.",
+      "Dejar actuar de 10 a 20 minutos.",
+      "Retirar con un trapo o aclarar con agua a alta presión. Repetir si hace falta.",
+      "Si quedan sombras de la pintada, usar Scalpnet EDJ 28."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 300 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "10-20 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Punto de inflamación",
+        "Superior a 61 °C"
+      ],
+      [
+        "Envases",
+        "750 g, 5 kg y 20 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para cualquier fachada?",
+        "a": "Está pensado para superficies protegidas con antigrafiti y para soportes delicados. Sobre superficies sin proteger, conviene probar antes en una zona pequeña."
+      },
+      {
+        "q": "¿Y si queda la sombra del grafiti?",
+        "a": "Para los restos persistentes se usa Scalpnet EDJ 28, un decolorante de sombras de grafiti."
+      },
+      {
+        "q": "¿Daña el plástico?",
+        "a": "Hay que evitar dejarlo mucho tiempo sobre plásticos o caucho."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Guantes y gafas. No fumar, comer ni beber mientras se usa."
+      }
+    ]
+  },
+  "scalp-antisalitre": {
+    "intro": "Scalp Antisalitre es un tratamiento preventivo al agua para muros de yeso, hormigón y cemento dañados por el salitre. Endurece el soporte y lo protege de la humedad superficial que hace aparecer el salitre, para recuperar una base sana antes de pintar, empapelar o revestir. No tiene COV y está clasificado A+ en emisiones al aire interior.",
+    "usos": [
+      "Paredes de yeso, hormigón y cemento con salitre.",
+      "Preparar el muro antes de pintar, empapelar o revestir.",
+      "Interiores: clasificación A+ de emisiones."
+    ],
+    "pasos": [
+      "Quitar de la zona dañada la pintura, el papel o el revestimiento.",
+      "Cepillar las eflorescencias de salitre y la suciedad.",
+      "Remover bien el producto; viene listo al uso.",
+      "Aplicar de abajo arriba, hasta saturar, con rodillo, brocha o pulverizador. Dos capas con 15 minutos entre ellas.",
+      "Esperar 48 horas antes de pintar o revestir. Si en ese tiempo vuelve a salir salitre, repetir."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 150-250 ml/m²"
+      ],
+      [
+        "Tiempo entre capas",
+        "15 minutos"
+      ],
+      [
+        "Espera antes de pintar",
+        "48 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Emisiones al aire interior",
+        "A+ · sin COV"
+      ],
+      [
+        "Envases",
+        "1 L, 5 L y 20 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cuándo se puede pintar después?",
+        "a": "A las 48 horas. Si en ese tiempo vuelve a aparecer salitre, se repite la aplicación antes de pintar."
+      },
+      {
+        "q": "¿Hay que quitar la pintura vieja?",
+        "a": "Sí, en la zona dañada hay que quitar pintura, papel o revestimiento y cepillar el salitre antes de aplicarlo."
+      },
+      {
+        "q": "¿Sirve si la humedad sube del suelo?",
+        "a": "Actúa sobre la superficie del muro. Si la humedad sube por capilaridad, hay que tratar primero la causa, por ejemplo con una barrera por inyección como Scalpfuge 32."
+      },
+      {
+        "q": "¿Se puede usar en interior?",
+        "a": "Sí. Es al agua, sin COV y con clasificación A+ de emisiones al aire interior."
+      }
+    ]
+  },
+  "scalp-despega-moquetas": {
+    "intro": "Scalp Despega Moquetas disuelve las colas de moquetas, alfombras, fieltros, fibras vegetales y tejidos murales para poder retirarlos del todo. Se aplica con pulverizador, actúa en 15-60 minutos, se evapora muy rápido y no hace falta aclarar.",
+    "usos": [
+      "Retirar moqueta, fieltro o alfombra pegada al suelo.",
+      "Quitar tejidos murales y revestimientos de fibras vegetales.",
+      "Eliminar los restos de cola después de arrancar el revestimiento."
+    ],
+    "pasos": [
+      "Arrancar el revestimiento a mano y humedecer los restos de cola con el producto.",
+      "Si cuesta arrancarlo, rajarlo cada 50 cm con un cúter y aplicar el producto en los cortes.",
+      "Dejar actuar de 15 a 60 minutos.",
+      "Raspar con un rascador de suelos.",
+      "Trabajar con guantes y con buena ventilación: es inflamable y en base disolvente."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "500-800 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "15-60 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Punto de inflamación",
+        "23 °C"
+      ],
+      [
+        "Envases",
+        "750 ml, 5 L y 30 L"
+      ],
+      [
+        "Aclarado",
+        "No necesario"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para despegar papel pintado?",
+        "a": "No, es para moquetas, alfombras y tejidos murales. Para papel pintado está Scalp Despega Papel."
+      },
+      {
+        "q": "¿Sobre qué no se puede usar?",
+        "a": "PVC, losetas de plástico, poliestireno, caucho y superficies pintadas."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "No. Se evapora muy rápido y no hace falta aclarar."
+      },
+      {
+        "q": "¿Qué precauciones lleva?",
+        "a": "Es inflamable: trabajar con ventilación, con guantes, sin respirar los vapores y lejos de llamas."
+      }
+    ]
+  },
+  "nds-72": {
+    "intro": "Scalp NDS 72 es una solución ácida con dos usos: elimina las eflorescencias y sales blanquecinas de las fachadas y neutraliza las superficies que se han limpiado o decapado con productos alcalinos, como Scalpex AL 23. No mancha y no esmerila el vidrio.",
+    "usos": [
+      "Quitar eflorescencias y manchas blancas de sales en fachadas y paredes.",
+      "Neutralizar superficies tras un decapado o limpieza alcalina.",
+      "Acabado de fachadas limpiadas. No aplicar sobre acero, zinc ni galvanizado."
+    ],
+    "pasos": [
+      "Extender el producto de forma homogénea; viene listo al uso.",
+      "Aplicar con rodillo o pulverizador hasta que el soporte no absorba más.",
+      "Repetir tantas veces como haga falta.",
+      "No aclarar.",
+      "Usar guantes de PVC, gafas o pantalla facial y mono impermeable."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Solución ácida de impregnación"
+      ],
+      [
+        "Rendimiento",
+        "Según la porosidad del soporte"
+      ],
+      [
+        "pH",
+        "1"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "14,6 g/L"
+      ],
+      [
+        "Envases",
+        "1 kg, 5 kg y 20 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para las manchas blancas de salitre en la fachada?",
+        "a": "Sí, elimina las eflorescencias y sales blanquecinas de la superficie."
+      },
+      {
+        "q": "¿Por qué hay que neutralizar después de un decapante?",
+        "a": "Los decapantes alcalinos dejan el soporte con pH alto. NDS 72 lo neutraliza antes de seguir trabajando."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "No, se deja actuar sin aclarar."
+      },
+      {
+        "q": "¿Sobre qué no se puede aplicar?",
+        "a": "Acero, zinc y galvanizado."
+      }
+    ]
+  },
+  "scalpfuge-35": {
+    "intro": "Scalpfuge 35 es un hidrófugo de impregnación de polisiloxano y silano, transparente y sin disolventes, con un efecto perlante muy marcado. Protege del agua fachadas, paredes y tejados sin cambiar su aspecto ni su porosidad, ayuda a limitar los daños por heladas y el ensuciamiento, y se puede aplicar con dron. Su rendimiento está ensayado por el BBRI (clase A de eficiencia).",
+    "usos": [
+      "Revestimientos plásticos, revestimientos hidráulicos y enlucidos de cal.",
+      "Piedra, piedra azul, mármol, ladrillo y hormigón.",
+      "Teja, pizarra y fibrocemento.",
+      "Fachadas y tejados altos, aplicado con dron."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y, mejor, seca.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar de abajo arriba con rodillo, pulverizador manual, airless o dron, hasta saturar.",
+      "Dar una o dos pasadas con 10 minutos entre ellas, sin sobrecargar para que no chorree.",
+      "La protección funciona cuando ha secado del todo, de una a varias horas."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Hidrófugo de polisiloxano y silano, no filmógeno"
+      ],
+      [
+        "Eficiencia",
+        "Clase A, ensayado por el BBRI"
+      ],
+      [
+        "Rendimiento",
+        "Según el material y su porosidad"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "1 mg/L"
+      ],
+      [
+        "Envases",
+        "5 L y 20 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cambia el color de la fachada?",
+        "a": "No. Es transparente, no forma película y no cambia el aspecto ni la porosidad del soporte."
+      },
+      {
+        "q": "¿Sirve para tejados?",
+        "a": "Sí: teja, pizarra y fibrocemento, además de fachadas y paredes."
+      },
+      {
+        "q": "¿Cuántas manos hay que dar?",
+        "a": "Una o dos, con 10 minutos entre ellas, hasta saturar el soporte."
+      },
+      {
+        "q": "¿Qué diferencia hay con Scalpfuge Pro?",
+        "a": "Los dos son hidrófugos al agua de polisiloxano y silano. Scalpfuge 35 tiene el ensayo del BBRI con clase A de eficiencia. Si dudas cuál te conviene, pregúntanos."
+      }
+    ]
+  },
+  "scalp-ep-protect": {
+    "intro": "Scalp EP Protect es un barniz antigrafiti y antisuciedad permanente, de un solo componente, para superficies cerradas y lisas: resinas, hierro, galvanizado, plásticos o superficies pintadas. La pintura de los aerosoles no se agarra, así que la protección no hay que volver a aplicarla después de cada limpieza. No da brillo y deja el soporte con su aspecto natural.",
+    "usos": [
+      "Superficies lisas y pintadas: puertas, persianas, fachadas pintadas.",
+      "Mobiliario urbano, trenes, tranvías y metro.",
+      "Hierro, galvanizado, resinas y plásticos.",
+      "Elementos de interior o exterior con mucho tránsito."
+    ],
+    "pasos": [
+      "Aplicar sobre soporte limpio y seco. Proteger el vidrio, el PVC y lo que no se vaya a tratar.",
+      "Mezclar bien; se usa sin diluir.",
+      "Aplicar una única capa fina con brocha de lacar, rodillo o trapo, sin sobrecargar para que no queden gotas.",
+      "Para quitar una pintada, antes de 15 días aplicar Scalp Anti-Graffiti 49 y limpiar con un paño seco o con agua a presión."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Barniz antigrafiti permanente, monocomponente"
+      ],
+      [
+        "Rendimiento",
+        "Unos 50 ml/m²"
+      ],
+      [
+        "Capas",
+        "Una sola capa fina"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Envases",
+        "1 L, 5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con alcohol de quemar, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Hay que volver a aplicarlo después de limpiar un grafiti?",
+        "a": "No, es una protección permanente: la pintura no se agarra y la protección sigue funcionando después de limpiar."
+      },
+      {
+        "q": "¿Sirve para piedra o ladrillo?",
+        "a": "Es para superficies cerradas y lisas. Para soportes minerales porosos sin pintar mira Scalp Sto-Graff o Vernacryl 30."
+      },
+      {
+        "q": "¿Deja brillo?",
+        "a": "No, deja el soporte con su aspecto natural."
+      },
+      {
+        "q": "¿Cómo se quita una pintada?",
+        "a": "Con Scalp Anti-Graffiti 49, mejor dentro de los 15 primeros días, y luego un paño seco o agua a presión."
+      }
+    ]
+  },
+  "scalp-sensitive-limpiador-antigrafiti": {
+    "intro": "Scalp Sensitive Surface Cleaner es un quitapintadas líquido para eliminar grafitis de superficies protegidas con Vernaeau PU 16 y de superficies delicadas como madera, carrocería o señales de tráfico, siempre con prueba previa. Se adapta a superficies verticales y actúa en 10-20 minutos.",
+    "usos": [
+      "Superficies protegidas con Vernaeau PU 16.",
+      "Madera, carrocerías y señalización (con prueba previa).",
+      "Superficies verticales delicadas donde se busca limpiar sin dañar el fondo."
+    ],
+    "pasos": [
+      "Mezclar bien; viene listo al uso.",
+      "Aplicarlo sobre la pintada con rodillo de fibra natural, brocha o paño, con pequeños movimientos circulares.",
+      "Dejar actuar de 10 a 20 minutos.",
+      "Limpiar con un paño y repetir si hace falta.",
+      "Si quedan sombras, usar Scalpnet EDJ 28."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 300 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "10-20 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Aspecto",
+        "Líquido rosa claro"
+      ],
+      [
+        "Envases",
+        "750 g, 5 kg y 20 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con white spirit, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Qué diferencia hay con Anti-Graffiti 49?",
+        "a": "Anti-Graffiti 49 es un gel; Sensitive es líquido y está pensado para superficies especialmente delicadas. Los dos sirven sobre superficies protegidas."
+      },
+      {
+        "q": "¿Daña la pintura del coche?",
+        "a": "Está indicado para carrocerías, pero siempre hay que hacer una prueba previa en una zona poco visible."
+      },
+      {
+        "q": "¿Y si queda la sombra del grafiti?",
+        "a": "Se usa Scalpnet EDJ 28, el decolorante de sombras de grafiti."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Guantes de PVC y gafas, y no fumar. Es un producto profesional: consulta la ficha de datos de seguridad."
+      }
+    ]
+  },
+  "aquafuge-18": {
+    "intro": "Scalp Aquafuge 18 es un hidrófugo de silicona al agua, incoloro y sin olor, que protege paredes y fachadas del agua con un efecto perlante muy marcado. Es especialmente bueno para la piedra azul y también sirve en piedra caliza, hormigón, cemento, fibrocemento y cal. No cambia el aspecto ni la porosidad del soporte y se puede aplicar sobre superficies ligeramente húmedas.",
+    "usos": [
+      "Piedra azul y piedra caliza.",
+      "Hormigón, cemento y fibrocemento.",
+      "Revestimientos de cal.",
+      "No se recomienda sobre ladrillo ni baldosa."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y, mejor, seca. Proteger vidrio, aluminio, zinc y galvanizado.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar de abajo arriba con rodillo, pulverizador manual o airless, hasta saturar.",
+      "Dar una o dos pasadas con 10 minutos entre ellas, sin sobrecargar para que no chorree.",
+      "Funciona cuando ha secado del todo, de una a varias horas."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Hidrófugo de silicona al agua, no filmógeno"
+      ],
+      [
+        "Rendimiento",
+        "Según el material y su porosidad"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "5 L, 20 L y 200 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cambia el aspecto de la piedra?",
+        "a": "No. Es incoloro y no cambia el aspecto ni la porosidad del soporte."
+      },
+      {
+        "q": "¿Sirve para ladrillo visto?",
+        "a": "No se recomienda sobre ladrillo ni baldosa. Para ladrillo mira Scalpfuge 35 o Scalpfuge Pro."
+      },
+      {
+        "q": "¿Se puede aplicar si la pared está algo húmeda?",
+        "a": "Sí, admite superficies ligeramente húmedas, aunque lo ideal es que estén secas."
+      },
+      {
+        "q": "¿Cuánto tarda en proteger?",
+        "a": "Cuando se seca del todo, entre una y varias horas."
+      }
+    ]
+  },
+  "scalp-aqua-08": {
+    "intro": "Scalp Aquanet 08 es un detergente desengrasante muy concentrado y sin olor para superficies sintéticas y minerales en obra, industria y comunidades. Limpia PVC, superficies pintadas, aluminio, zinc, latón o galvanizado, sirve para la limpieza diaria de baldosa y gres, y no hace falta aclarar.",
+    "usos": [
+      "PVC, superficies pintadas y lonas de plástico.",
+      "Perfiles de aluminio, zinc, latón y galvanizado.",
+      "Limpieza diaria de suelos de baldosa y gres.",
+      "Piezas mecánicas y motores en limpieza industrial."
+    ],
+    "pasos": [
+      "Diluir según la grasa: puro o al 50 %. Con máquina de alta presión, del 1 al 5 % a la salida de la lanza.",
+      "Aplicar con esponja, trapo, pulverizador, alta presión o fregadora.",
+      "Secar con un trapo. No hace falta aclarar.",
+      "Para piezas en remojo: sumergirlas en el producto, mejor caliente (50 °C), unos 20 minutos; cepillar y aclarar.",
+      "Usar guantes y gafas: irrita la piel."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "Puro o al 50 %; 1-5 % con alta presión"
+      ],
+      [
+        "Tiempo de actuación",
+        "Inmediato"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "pH",
+        "10,5"
+      ],
+      [
+        "Envases",
+        "20 L y 200 L"
+      ],
+      [
+        "Aclarado",
+        "No necesario"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para fregar suelos de baldosa?",
+        "a": "Sí, es apropiado para la limpieza diaria de baldosa y gres, diluido según lo sucio que esté."
+      },
+      {
+        "q": "¿Ataca el aluminio?",
+        "a": "No ataca los materiales de construcción y está indicado para perfiles de aluminio, zinc o galvanizado."
+      },
+      {
+        "q": "¿Qué diferencia hay con Aqua 03?",
+        "a": "Son desengrasantes parecidos. Aqua 03 está adaptado además a paneles solares y a la aplicación con dron, y tiene formatos pequeños."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "No. Se aplica y se seca con un trapo."
+      }
+    ]
+  },
+  "vernacryl-30": {
+    "intro": "Vernacryl 30 es una protección antigrafiti renovable, incolora y de un solo componente, para superficies brutas y porosas: piedra, ladrillo, hormigón, cemento, madera y enlucidos hidráulicos. Forma una película que no amarillea y que resiste pinturas, rotuladores y tintas. Al limpiar la pintada se va también la protección, y se vuelve a aplicar. Acabado mate o brillante.",
+    "usos": [
+      "Piedra, ladrillo, hormigón y cemento.",
+      "Madera y enlucidos hidráulicos.",
+      "Interior y exterior."
+    ],
+    "pasos": [
+      "Extender el producto de forma homogénea; viene listo al uso. No aplicar por debajo de 5 °C.",
+      "Aplicar con rodillo o airless en dos capas cruzadas, sin sobrecargar, con 4 horas entre ellas.",
+      "La protección es eficaz a las 72 horas, según la temperatura.",
+      "Para quitar una pintada: agua caliente a 90 °C o más a 100 bar de presión, o Scalpex NW.",
+      "Después de limpiar, renovar la protección."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Antigrafiti filmógeno renovable (no permanente)"
+      ],
+      [
+        "Rendimiento",
+        "150-200 g/m² por capa, según la porosidad"
+      ],
+      [
+        "Tiempo entre capas",
+        "4 horas"
+      ],
+      [
+        "Eficaz a las",
+        "72 horas"
+      ],
+      [
+        "Acabado",
+        "Mate o brillante"
+      ],
+      [
+        "Envases",
+        "5 kg y 20 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Es permanente?",
+        "a": "No, es renovable: al quitar la pintada se va también la protección y hay que volver a aplicarla. Si buscas una permanente, mira Vernaeau PU 16."
+      },
+      {
+        "q": "¿Deja respirar la fachada?",
+        "a": "Sí, no cambia la permeabilidad al vapor de agua."
+      },
+      {
+        "q": "¿Cómo se quitan los grafitis?",
+        "a": "Con agua caliente a 90 °C como mínimo y 100 bar de presión, o con Scalpex NW."
+      },
+      {
+        "q": "¿Amarillea?",
+        "a": "No. Es incoloro y tiene muy buena resistencia a los UV."
+      }
+    ]
+  },
+  "verneau-pu16": {
+    "intro": "Scalp Vernaeau PU 16 es una protección antigrafiti permanente de poliuretano al agua, incolora, en mate o brillante. Permite unas 50 limpiezas de pintadas, no cambia el aspecto de la superficie, deja respirar el soporte y resiste los UV sin amarillear. Es de dos componentes, sin disolventes, sin olor y no inflamable.",
+    "usos": [
+      "Hormigón, cemento, ladrillo y piedra.",
+      "Superficies pintadas y revestimientos plásticos (RPE, RSE).",
+      "Madera y enlucidos hidráulicos o de cal.",
+      "No aplicar sobre mármol ni superficies pulidas."
+    ],
+    "pasos": [
+      "Verter todo el endurecedor en la resina y mezclar con agitador al menos 5 minutos. La mezcla dura 3 horas.",
+      "En pinturas de tonos fuertes o pastel, revocos de cal y soportes porosos sin pintar, dar antes una capa de Scalp Primer 36.",
+      "Aplicar con rodillo o airless sobre superficie limpia y seca, en pasadas cruzadas y sin sobrecargar.",
+      "Dar la segunda mano con la primera aún fresca (en torno a una hora).",
+      "Para quitar pintadas, Scalp Anti-Graffiti 49 y aclarado con agua; si quedan sombras, Scalpnet EDJ 28."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Antigrafiti permanente de poliuretano al agua, 2 componentes"
+      ],
+      [
+        "Limpiezas",
+        "Unas 50"
+      ],
+      [
+        "Vida de la mezcla",
+        "3 horas"
+      ],
+      [
+        "Acabado",
+        "Mate o brillante"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envase",
+        "Kit de 5 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cuántas veces se puede limpiar?",
+        "a": "Alrededor de 50 limpiezas de grafiti sin tener que volver a aplicarlo."
+      },
+      {
+        "q": "¿Cambia el aspecto de la fachada?",
+        "a": "No cambia el aspecto inicial. En soportes porosos sin pintar, una capa previa de Scalp Primer 36 evita el efecto mojado."
+      },
+      {
+        "q": "¿Se puede usar sobre mármol?",
+        "a": "No, ni sobre mármol ni sobre superficies pulidas."
+      },
+      {
+        "q": "¿Huele o es inflamable?",
+        "a": "No. Es al agua, sin disolventes, sin olor y no inflamable, así que sirve también en interior."
+      }
+    ]
+  },
+  "scalpinox-d": {
+    "intro": "Scalpinox D es un limpiador ácido para aluminio que devuelve el brillo al aluminio anodizado deslucido por la contaminación. También es un buen desengrasante y un desoxidante fosfatante para metales. No ataca el aluminio anodizado, el vidrio ni el caucho, no huele y no tiene COV.",
+    "usos": [
+      "Renovar carpintería y perfiles de aluminio anodizado.",
+      "Desengrasar metales.",
+      "Desoxidar y fosfatar metales, en baño.",
+      "No aplicar sobre materiales calizos."
+    ],
+    "pasos": [
+      "Usarlo puro para limpiar aluminio, o al 50 % en baño para fosfatar.",
+      "Aplicar con brocha, cepillo o rodillo de nailon, con pulverizador manual o airless, o con un trapo empapado.",
+      "Dejar actuar de 5 a 20 minutos, según la grasa.",
+      "Aclarar bien con agua fría a presión. Repetir si hace falta.",
+      "Trabajar con botas, gafas, guantes y ropa adecuada: contiene ácido fosfórico y es corrosivo."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "150-200 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "5-20 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "pH",
+        "1"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "1 kg, 6 kg y 25 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para limpiar ventanas de aluminio?",
+        "a": "Sí. Renueva el aluminio anodizado que ha perdido el brillo por la contaminación, sin atacarlo, y tampoco ataca el vidrio ni las gomas."
+      },
+      {
+        "q": "¿Quita el óxido?",
+        "a": "Sí, es desoxidante y fosfatante para metales. Para eso se usa diluido al 50 % en baño."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "Sí, con agua fría a presión después de dejarlo actuar."
+      },
+      {
+        "q": "¿Qué precauciones lleva?",
+        "a": "Contiene ácido fosfórico y es corrosivo: botas, gafas, guantes y ropa adecuada. No usar sobre piedra caliza o mármol."
+      }
+    ]
+  },
+  "scalp-scalpfuge-pro": {
+    "intro": "Scalpfuge Pro es un hidrófugo al agua de polisiloxano y silano, no filmógeno, con un efecto perlante muy marcado. Protege del agua fachadas y tejados sin cambiar su aspecto ni su porosidad, ayuda a limitar los daños por heladas y que se ensucien los tejados. Es inodoro, sin disolventes y sin silicona.",
+    "usos": [
+      "Revestimientos plásticos (RPE), revestimientos hidráulicos y enlucidos de cal.",
+      "Piedra, piedra azul, mármol, ladrillo y hormigón.",
+      "Teja, pizarra y fibrocemento."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y, mejor, seca. Proteger el vidrio y el PVC.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar de abajo arriba con rodillo, pulverizador manual o airless, hasta saturar.",
+      "Dar una o dos pasadas con 10 minutos entre ellas, sin sobrecargar para que no chorree.",
+      "Funciona cuando ha secado del todo, de una a varias horas."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Hidrófugo al agua de polisiloxano y silano, no filmógeno"
+      ],
+      [
+        "Rendimiento",
+        "Según el material y su porosidad"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Olor",
+        "Inodoro, sin disolventes ni silicona"
+      ],
+      [
+        "Envases",
+        "5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para ladrillo visto?",
+        "a": "Sí, además de piedra, hormigón, revestimientos plásticos, teja y pizarra."
+      },
+      {
+        "q": "¿Cambia el aspecto?",
+        "a": "No. No forma película y no cambia el aspecto ni la porosidad del soporte."
+      },
+      {
+        "q": "¿Cuántas manos hay que dar?",
+        "a": "Una o dos, con 10 minutos entre ellas, hasta saturar."
+      },
+      {
+        "q": "¿Cuándo empieza a proteger?",
+        "a": "Cuando se ha secado del todo, de una a varias horas."
+      }
+    ]
+  },
+  "scalp-aquafuge-pro": {
+    "intro": "Scalp Aquafuge Pro es un hidrófugo al agua, incoloro y sin disolventes, con un efecto perlante muy marcado. Protege paredes, fachadas y tejados de las filtraciones, de la suciedad y de los daños por heladas, sin cambiar el aspecto ni la porosidad del soporte. Se puede aplicar incluso sobre superficies ligeramente húmedas.",
+    "usos": [
+      "Paredes, fachadas y tejados.",
+      "Piedra caliza, hormigón, cemento y fibrocemento.",
+      "Encalados y otros materiales porosos."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y, mejor, seca.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar de abajo arriba con rodillo, pulverizador manual o airless, hasta saturar.",
+      "Dar una o dos pasadas con 10 minutos entre ellas, sin sobrecargar para que no chorree.",
+      "Funciona cuando ha secado del todo, de una a varias horas."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Hidrófugo al agua, no filmógeno, incoloro"
+      ],
+      [
+        "Rendimiento",
+        "Según el material y su porosidad"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Soporte",
+        "Admite superficies ligeramente húmedas"
+      ],
+      [
+        "Envases",
+        "5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Se nota en la fachada?",
+        "a": "No. Es incoloro, no forma película y no cambia el aspecto ni la porosidad del soporte."
+      },
+      {
+        "q": "¿Se puede aplicar con la pared algo húmeda?",
+        "a": "Sí, admite soportes ligeramente húmedos, aunque lo ideal es que estén secos."
+      },
+      {
+        "q": "¿Sirve para tejados?",
+        "a": "Sí, para paredes, fachadas, tejados y en general materiales porosos."
+      },
+      {
+        "q": "¿Cuántas manos lleva?",
+        "a": "Una o dos, con 10 minutos entre ellas, hasta saturar el soporte."
+      }
+    ]
+  },
+  "scalpfuge-color": {
+    "intro": "Scalpfuge Color es un renovador hidrófugo teñido para tejados, fachadas, paredes y suelos de hormigón. En un solo producto protege del agua y de las manchas, mineraliza y renueva el color, sin formar película y respetando el aspecto mineral del soporte. Está disponible en 11 colores, incluido un incoloro de efecto mojado.",
+    "usos": [
+      "Tejas y pizarra que han perdido el color.",
+      "Suelos y adoquines de hormigón.",
+      "Fachadas y paredes de hormigón.",
+      "Interior y exterior."
+    ],
+    "pasos": [
+      "Si el soporte se ha lavado, esperar al menos 10 días. Debe estar limpio y seco.",
+      "Remover por separado la base (A) y el colorante (B), verter el colorante en la base y mezclar muy bien.",
+      "Aplicar con rodillo o airless, de abajo arriba, sin sobrecargar.",
+      "Dar dos manos con al menos 1 hora entre ellas.",
+      "Paso de personas a las 5-6 horas y de vehículos al día siguiente."
+    ],
+    "datos": [
+      [
+        "Colores",
+        "Blanco, gris perla, antracita, crudo, tierra de Siena, rojo oriental, rojo ladrillo, rojo fuego, pizarra e incoloro efecto mojado"
+      ],
+      [
+        "Seco al tacto",
+        "25 minutos"
+      ],
+      [
+        "Paso de peatones",
+        "5-6 horas"
+      ],
+      [
+        "Paso de vehículos",
+        "1 día"
+      ],
+      [
+        "Tiempo entre manos",
+        "Mínimo 1 hora"
+      ],
+      [
+        "Envase",
+        "Bi-pack de 5 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para renovar el color de un tejado?",
+        "a": "Sí. Tiñe la teja o la pizarra y a la vez la protege del agua, sin formar película."
+      },
+      {
+        "q": "¿Se puede usar en un suelo de hormigón?",
+        "a": "Sí, en suelos y adoquines de hormigón. Admite paso de personas a las 5-6 horas y de coches al día siguiente."
+      },
+      {
+        "q": "¿Qué colores hay?",
+        "a": "Once: blanco, gris perla, antracita, crudo, tierra de Siena, rojo oriental, rojo ladrillo, rojo fuego, pizarra e incoloro con efecto mojado."
+      },
+      {
+        "q": "¿Cuántas manos hay que dar?",
+        "a": "Dos, con al menos una hora entre ellas."
+      }
+    ]
+  },
+  "scalpfuge-32": {
+    "intro": "Scalpfuge 32 es un producto de inyección contra la humedad que sube por capilaridad en los muros. Se inyecta a baja presión en taladros en la base de la pared y forma una barrera que corta la subida del agua. Es incoloro, sin olor, no cambia el aspecto del muro y se puede aplicar en viviendas habitadas.",
+    "usos": [
+      "Muros con humedad que sube desde el suelo (capilaridad).",
+      "Tratamiento correctivo o preventivo de muros de materiales porosos.",
+      "Viviendas habitadas: no huele."
+    ],
+    "pasos": [
+      "Taladrar la parte baja del muro con brocas de unos 14 mm, en oblicuo y si es posible en las juntas, a 15 cm del suelo.",
+      "Separar los taladros unos 15 cm y darles una profundidad de 3/4 del grosor del muro.",
+      "Inyectar el producto sin diluir con un equipo de inyección a baja presión.",
+      "Comprobar el efecto a las 48 horas aproximadamente.",
+      "Proteger vidrio, aluminio, zinc y galvanizado."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Barrera por inyección contra la humedad capilar"
+      ],
+      [
+        "Consumo",
+        "1-2 L por metro lineal por cada 10 cm de grosor de muro"
+      ],
+      [
+        "Taladros",
+        "Ø 14 mm, cada 15 cm, a 15 cm del suelo"
+      ],
+      [
+        "Efecto",
+        "Comprobable a las 48 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Envases",
+        "20 L y 200 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para la humedad que sube del suelo?",
+        "a": "Sí, para eso está pensado: se inyecta en la base del muro y forma una barrera contra la humedad por capilaridad."
+      },
+      {
+        "q": "¿Cuánto producto hace falta?",
+        "a": "Entre 1 y 2 litros por metro lineal de muro por cada 10 cm de grosor. Por ejemplo, un muro de 30 cm necesita de 3 a 6 litros por metro."
+      },
+      {
+        "q": "¿Se puede aplicar con gente viviendo en la casa?",
+        "a": "Sí, no tiene olor y se puede aplicar en lugares habitados."
+      },
+      {
+        "q": "¿Qué hago con la pared una vez tratada?",
+        "a": "Cuando el muro se seca, se puede sanear el revestimiento dañado. Si hay salitre, Scalp Antisalitre ayuda a recuperar la base antes de pintar."
+      }
+    ]
+  },
+  "solnet": {
+    "intro": "Scalp Sol'Net es un limpiador ácido profesional con doble uso. Quita la suciedad de fin de obra en superficies duras, como velos y lechadas de cemento, restos de yeso, cal u óxido en azulejo, cerámica, ladrillo o bloque. Y desengrasa suelos de hormigón con manchas de hidrocarburos antes de pintarlos o renovarlos.",
+    "usos": [
+      "Limpieza de fin de obra en azulejo, cerámica, ladrillo y bloque de cemento.",
+      "Velos y lechadas de cemento, restos de yeso, cal y óxido.",
+      "Suelos de hormigón con manchas de aceite o gasoil: gasolineras, adoquines, naves.",
+      "No aplicar sobre materiales calizos."
+    ],
+    "pasos": [
+      "Diluir según la suciedad y el soporte: puro o hasta 1 parte de producto por 5 de agua.",
+      "Mojar bien la superficie antes.",
+      "Aplicar con brocha o esponja y dejar actuar de 5 a 10 minutos. Frotar acelera el efecto.",
+      "Aclarar bien con agua a presión antes de que el producto se seque. Repetir si hace falta.",
+      "Trabajar con botas, gafas, guantes y ropa adecuada: es un ácido corrosivo."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "Puro o hasta 1:5 en agua"
+      ],
+      [
+        "Rendimiento",
+        "150-300 g/m², ya diluido"
+      ],
+      [
+        "Tiempo de actuación",
+        "5-10 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "1,2 g/L"
+      ],
+      [
+        "Envases",
+        "1,2 kg, 6 kg y 25 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Quita los restos de cemento de las baldosas?",
+        "a": "Sí, elimina velos y lechadas de cemento, restos de yeso y cal en azulejo, cerámica y ladrillo al terminar la obra."
+      },
+      {
+        "q": "¿Sirve para manchas de aceite en el garaje?",
+        "a": "Sí, desengrasa suelos de hormigón con manchas de hidrocarburos, por ejemplo antes de pintarlos."
+      },
+      {
+        "q": "¿Se puede usar sobre mármol?",
+        "a": "No. Es un ácido y no se aplica sobre materiales calizos como el mármol."
+      },
+      {
+        "q": "¿Hay que mojar el suelo antes?",
+        "a": "Sí, hay que humedecer bien la superficie antes de aplicarlo y aclararlo antes de que se seque."
+      }
+    ]
+  },
+  "primer-36": {
+    "intro": "Scalp Primer 36 es una imprimación aislante al agua, incolora y sin olor, que se da antes de las protecciones antigrafiti de poliuretano Vernasolv PU 31 y Vernaeau PU 16. Evita que la superficie quede con aspecto mojado y también sirve para aislar grafitis antes de pintar encima.",
+    "usos": [
+      "Capa previa a Vernasolv PU 31 y Vernaeau PU 16.",
+      "Pinturas de tonos fuertes o pastel, revocos de cal y soportes porosos sin pintar.",
+      "Aislar una pintada antes de pintar la superficie."
+    ],
+    "pasos": [
+      "Viene listo al uso.",
+      "Aplicar con rodillo o airless una capa fina, sin sobrecargar.",
+      "Dejar secar y dar una segunda capa fina.",
+      "Recubrir a las 24 horas aproximadamente, según la temperatura."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Imprimación aislante acrílica al agua"
+      ],
+      [
+        "Rendimiento",
+        "80-130 g/m², según la superficie"
+      ],
+      [
+        "Repintado",
+        "A las 24 horas aprox."
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "5 kg y 20 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Para qué sirve antes del antigrafiti?",
+        "a": "Sella el soporte para que la protección de poliuretano no deje la superficie con aspecto mojado ni cambie el tono de pinturas fuertes o pastel."
+      },
+      {
+        "q": "¿Cuántas capas lleva?",
+        "a": "Mejor dos capas finas, dejando secar entre una y otra."
+      },
+      {
+        "q": "¿Cuándo se puede aplicar el antigrafiti?",
+        "a": "A las 24 horas aproximadamente, según la temperatura."
+      },
+      {
+        "q": "¿Sirve para tapar un grafiti antes de pintar?",
+        "a": "Sí, puede usarse para aislar la pintada antes de dar la pintura."
+      }
+    ]
+  },
+  "neutral-da-66": {
+    "intro": "Scalp Neutral DA 66 es una solución que aclara la madera ennegrecida por el tiempo y la intemperie y la neutraliza después de un decapado alcalino. Actúa casi al momento, sirve en todo tipo de madera y la superficie se puede volver a pintar enseguida.",
+    "usos": [
+      "Madera exterior ennegrecida o grisácea: tarimas, vallas, contraventanas.",
+      "Neutralizar la madera tras un decapado alcalino.",
+      "No aplicar sobre vidrio ni sobre materiales silíceos o calizos."
+    ],
+    "pasos": [
+      "La madera debe estar limpia de polvo y seca.",
+      "Usarlo puro o diluido al 50 % en agua, según el estado de la madera.",
+      "Aplicar con pincel, rodillo de fibra natural o pulverizador.",
+      "Dejar actuar 10-15 minutos como máximo.",
+      "Aclarar con hidrolimpiadora a 30-40 bar a unos 30 cm, o con brocha de nailon dura y agua, sin dañar la fibra."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "Puro o al 50 % en agua"
+      ],
+      [
+        "Rendimiento",
+        "150-300 g/m², según la madera"
+      ],
+      [
+        "Tiempo de actuación",
+        "10-15 minutos como máximo"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "1 kg, 5 kg y 20 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para recuperar el color de una tarima gris?",
+        "a": "Sí, aclara la madera ennegrecida o agrisada por la intemperie."
+      },
+      {
+        "q": "¿Se puede barnizar después?",
+        "a": "Sí, la madera se puede volver a pintar o tratar enseguida, una vez aclarada y seca."
+      },
+      {
+        "q": "¿A qué presión se aclara?",
+        "a": "Entre 30 y 40 bar, con el chorro a unos 30 cm para no levantar la fibra."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Lleva sales de fluoruro: guantes de PVC, gafas o pantalla facial y mono impermeable. No aplicar sobre vidrio."
+      }
+    ]
+  },
+  "scalpnet-aqua-37": {
+    "intro": "Scalpnet Aqua 37 es un limpiador desengrasante para quitar las manchas negras de la contaminación en fachadas de ladrillo, hormigón, gres cerámico, gresite, gravilla lavada u hormigón desactivado. No lleva sosa, ácido ni disolvente, no ataca el aluminio, el vidrio ni el caucho y no hace falta neutralizar después. Se puede aplicar con dron.",
+    "usos": [
+      "Fachadas de ladrillo y hormigón ennegrecidas.",
+      "Gres cerámico, gresite, gravilla lavada y hormigón desactivado.",
+      "Fachadas altas o de difícil acceso, aplicado con dron."
+    ],
+    "pasos": [
+      "Remover el producto; se usa sin diluir. No aplicar en fachadas en pleno deshielo.",
+      "Aplicar generosamente con rodillo, brocha, pulverizador, airless o dron.",
+      "Dejar actuar una o varias horas: lo aconsejable es aplicar por la tarde y aclarar al día siguiente.",
+      "Aclarar de abajo arriba con agua a presión, fría o caliente.",
+      "Repetir si hace falta."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "100-200 g/m², según la porosidad"
+      ],
+      [
+        "Tiempo de actuación",
+        "Una o varias horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Composición",
+        "Sin sosa, ácido ni disolvente; sin COV"
+      ],
+      [
+        "Envases",
+        "5 kg y 20 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Hay que tapar ventanas y carpinterías?",
+        "a": "No hace falta: no ataca el aluminio, el vidrio, el metacrilato ni el caucho."
+      },
+      {
+        "q": "¿Deja manchas blancas?",
+        "a": "No necesita neutralizar la superficie, así que no deja eflorescencias."
+      },
+      {
+        "q": "¿Qué diferencia hay con Pierre Aqua 89?",
+        "a": "Aqua 37 es para ladrillo, hormigón, gres y superficies con sílice; Pierre Aqua 89 está pensado para piedra, mármol, pintura y revestimientos de cal."
+      },
+      {
+        "q": "¿Cuánto tiempo se deja?",
+        "a": "Una o varias horas. Lo ideal es aplicarlo por la tarde y aclarar al día siguiente."
+      }
+    ]
+  },
+  "scalp-scalpex-sd": {
+    "intro": "Scalpex SD+ es un decapante rápido para fachadas, sin cloruro de metileno ni NMP. Su textura espesa no gotea y trabaja bien en vertical: quita películas finas en unos 15 minutos, impermeabilizantes en 30 y revestimientos plásticos en 1-3 horas. Sirve para pinturas, revestimientos plásticos, colas, tintas, barnices y grafitis.",
+    "usos": [
+      "Pinturas de fachada y revestimientos plásticos (RPE, RSE).",
+      "Impermeabilizantes, colas, tintas, barnices y grafitis.",
+      "Sobre yeso, hormigón, piedra, ladrillo, gresite, madera y enlucidos minerales.",
+      "Proteger caucho, plástico y vegetación."
+    ],
+    "pasos": [
+      "Agitar el producto; viene listo al uso.",
+      "Aplicar una capa espesa con brocha de fibra natural, llana o airless.",
+      "Dejar actuar hasta que el revestimiento se ablande del todo: de 15 minutos a 1 hora según el espesor.",
+      "Retirar lo levantado con espátula o cepillo.",
+      "Se recomienda aclarar. Las herramientas se limpian con agua y Scalp Aqua 03."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 700 ml/m², según el revestimiento"
+      ],
+      [
+        "Tiempo de actuación",
+        "15 min (películas finas) · 30 min (impermeabilizantes) · 1-3 h (RPE)"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 2 °C a 45 °C"
+      ],
+      [
+        "Aplicación a máquina",
+        "Airless tipo Graco Mark V, 120 bar: 80-100 m²/hora"
+      ],
+      [
+        "Composición",
+        "Sin cloruro de metileno ni NMP"
+      ],
+      [
+        "Envase",
+        "20 L (cubo de plástico reciclado)"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Gotea en la fachada?",
+        "a": "No, tiene la viscosidad justa para superficies verticales y bajo consumo."
+      },
+      {
+        "q": "¿Cuánto tarda?",
+        "a": "Unos 15 minutos en películas finas, 30 minutos en impermeabilizantes y de 1 a 3 horas en revestimientos plásticos gruesos."
+      },
+      {
+        "q": "¿Se puede aplicar con máquina?",
+        "a": "Sí, con airless tipo Graco Mark V a 120 bar se avanzan 80-100 m² por hora."
+      },
+      {
+        "q": "¿Qué hay que proteger?",
+        "a": "Caucho, plásticos y vegetación cercana."
+      }
+    ]
+  },
+  "scalp-scalpik-decapsec-nw": {
+    "intro": "Scalpik Décap'Sec NW NG es un decapante líquido sin cloruro de metileno ni dioxolano para quitar pinturas, lasures y barnices, sobre todo de la madera. Deja los residuos secos, no hace falta aclarar, no ennegrece la madera y se puede repintar justo después.",
+    "usos": [
+      "Decapar barniz, lasur y pintura de madera: puertas, muebles, contraventanas.",
+      "También sobre hormigón, hierro y piedra.",
+      "No usar sobre PVC, caucho, losetas plásticas ni poliestireno."
+    ],
+    "pasos": [
+      "Agitar bien; viene listo al uso.",
+      "Aplicar con pulverizador, rodillo o brocha de fibra natural.",
+      "Dejar actuar de 1 a 20 minutos, según el clima y el revestimiento.",
+      "Cuando esté seco, cepillar la madera en el sentido de la veta con cepillo de fibra natural.",
+      "Se puede repintar enseguida. Usar guantes y gafas y no respirar los vapores."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "150-300 ml/m², según el revestimiento"
+      ],
+      [
+        "Tiempo de actuación",
+        "1-20 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Aclarado",
+        "No necesario"
+      ],
+      [
+        "Envases",
+        "750 ml, 5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con un paño, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Ennegrece la madera?",
+        "a": "No. Además deja los residuos secos y no hace falta aclarar con agua, que es lo que suele estropear la madera."
+      },
+      {
+        "q": "¿Cuándo puedo barnizar otra vez?",
+        "a": "Justo después del decapado, una vez cepillados los restos."
+      },
+      {
+        "q": "¿Qué diferencia hay con Scalpex NW?",
+        "a": "Scalpex NW es un gel para todo tipo de soportes y superficies verticales; Décap'Sec es líquido, deja residuos secos y está pensado sobre todo para madera."
+      },
+      {
+        "q": "¿Sobre qué no se puede usar?",
+        "a": "PVC, caucho, losetas plásticas y poliestireno."
+      }
+    ]
+  },
+  "decapantes-scalpex-ae-nw": {
+    "intro": "Scalpex AE NW NG es un decapante en aerosol de espuma compacta que se agarra bien a la superficie. Quita pinturas acrílicas, alquídicas, glicerofálticas o pliolite, colas, tintas, barnices, tintes de madera y grafitis de madera, hierro, piedra, ladrillo o gresite. Es muy cómodo para zonas pequeñas o de difícil acceso.",
+    "usos": [
+      "Barandillas, puertas, rejas y carpintería.",
+      "Pequeñas zonas de suelos y paredes.",
+      "Pintadas y grafitis puntuales.",
+      "Sitios de difícil acceso donde no llega una brocha."
+    ],
+    "pasos": [
+      "Agitar bien el bote. Trabajar con guantes y gafas, en un lugar ventilado y sin corrientes.",
+      "Pulverizar a unos 20 cm de la zona a decapar.",
+      "Dejar actuar de 3 a 15 minutos, según el grosor de la pintura.",
+      "Retirar los restos con una espátula.",
+      "Probar antes sobre plásticos, que pueden dañarse. No tirar los restos al desagüe."
+    ],
+    "datos": [
+      [
+        "Formato",
+        "Aerosol de 500 ml"
+      ],
+      [
+        "Rendimiento",
+        "Unos 120 ml/m², según el revestimiento"
+      ],
+      [
+        "Tiempo de actuación",
+        "3-15 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Interior y exterior",
+        "Sí, con buena ventilación"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Qué pinturas quita?",
+        "a": "Acrílicas, alquídicas, glicerofálticas y pliolite, además de colas, tintas, barnices, tintes de madera y grafitis."
+      },
+      {
+        "q": "¿Cuánto hay que esperar?",
+        "a": "De 3 a 15 minutos, según el grosor de la capa. Luego se retira con espátula."
+      },
+      {
+        "q": "¿Puedo usarlo dentro de casa?",
+        "a": "Sí, en interior y exterior, siempre con buena ventilación, guantes y gafas."
+      },
+      {
+        "q": "¿Para superficies grandes?",
+        "a": "Para fachadas o superficies grandes es mejor un decapante a granel como Scalpex NW o Scalpex SD+."
+      }
+    ]
+  },
+  "scalp-peel-off": {
+    "intro": "Scalp Peel-Off es una protección temporal líquida, al agua y de un solo componente, que se pulveriza sobre paredes, carpinterías, muebles o suelos durante la obra. Al secar forma una película resistente y flexible que protege de arañazos, salpicaduras de mortero, cola o pintura y chispas. Al terminar se despega estirándola, sin dejar restos. Ahorra el tiempo de tapar con plástico.",
+    "usos": [
+      "Proteger paredes, carpinterías, muebles y objetos durante una reforma.",
+      "Superficies porosas y no porosas.",
+      "Suelos con paso de maquinaria ligera, ajustando el espesor aplicado."
+    ],
+    "pasos": [
+      "Mezclar bien; viene listo al uso.",
+      "Aplicar sobre superficie limpia, sana y seca, con airless (tipo Graco GX21, unos 70 bar) o con brocha.",
+      "Ajustar el espesor a las condiciones de la obra y a la resistencia que se necesite.",
+      "Dejar secar 4-6 horas a temperatura ambiente.",
+      "Al acabar la obra, retirar la película estirándola."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Protección pelable al agua, monocomponente"
+      ],
+      [
+        "Secado",
+        "4-6 horas a temperatura ambiente"
+      ],
+      [
+        "Duración en la superficie",
+        "Mínimo 6 meses"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "5 kg y 20 kg"
+      ],
+      [
+        "Limpieza del equipo",
+        "Con Scalp Pronet diluido al 10 % en agua"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cómo se quita?",
+        "a": "Se despega estirando la película. No deja restos ni amarillea la pintura blanca."
+      },
+      {
+        "q": "¿Cuánto tiempo puede estar puesta?",
+        "a": "La película puede quedarse en la superficie un mínimo de 6 meses."
+      },
+      {
+        "q": "¿Aguanta que pase maquinaria?",
+        "a": "Sí, maquinaria ligera, gracias a su resistencia y elasticidad. Hay que aplicar más espesor si va a tener mucho uso."
+      },
+      {
+        "q": "¿Se puede aplicar con brocha?",
+        "a": "Sí, aunque lo más rápido en superficies grandes es con airless."
+      }
+    ]
+  },
+  "scalp-mineralizante-2016": {
+    "intro": "Scalp Mineralizante 2016 es un consolidante con silicato de etilo en base disolvente para piedras y enlucidos minerales que se disgregan. Penetra en el soporte y lo consolida por mineralización sin cambiar su aspecto ni su transpirabilidad. Después se puede hidrofugar con los hidrófugos de Scalp.",
+    "usos": [
+      "Piedra caliza y silícea degradada.",
+      "Ladrillo, hormigón y enlucidos minerales.",
+      "Fachadas que pierden material por la contaminación y la intemperie."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y seca. Proteger lo que no se vaya a tratar.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar con rodillo o pulverizador de baja presión, de abajo arriba, hasta que el soporte no absorba más.",
+      "Dar dos pasadas con al menos 15 minutos entre ellas. En soportes muy degradados, repetir.",
+      "Esperar unos 10 días antes de hidrofugar."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Consolidante con silicato de etilo, en base disolvente"
+      ],
+      [
+        "Rendimiento",
+        "Según la porosidad del soporte"
+      ],
+      [
+        "Tiempo entre pasadas",
+        "Mínimo 15 minutos"
+      ],
+      [
+        "Espera antes de hidrofugar",
+        "Unos 10 días"
+      ],
+      [
+        "Punto de inflamación",
+        "38 °C"
+      ],
+      [
+        "Envases",
+        "5 L, 30 L y 200 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Para qué sirve un mineralizante?",
+        "a": "Para devolver cohesión a la piedra o al enlucido que se deshace: el silicato de etilo refuerza el soporte desde dentro."
+      },
+      {
+        "q": "¿Se puede hidrofugar después?",
+        "a": "Sí, pasados unos 10 días, por ejemplo con Scalpfuge 35."
+      },
+      {
+        "q": "¿Cambia el aspecto de la piedra?",
+        "a": "No desnaturaliza la superficie ni cambia su permeabilidad al vapor."
+      },
+      {
+        "q": "¿Qué precauciones lleva?",
+        "a": "Es inflamable y en base disolvente: no fumar ni respirar los vapores, y usar guantes de PVC, gafas o pantalla facial y mono impermeable."
+      }
+    ]
+  },
+  "scalp-mineralizante-94": {
+    "intro": "Scalp Mineralizante 94 es un consolidante con silicato de etilo en base disolvente para piedras y enlucidos minerales. Se aplica por impregnación y refuerza el soporte que se disgrega por la contaminación, sin cambiar su aspecto ni su transpirabilidad, y es compatible con los hidrófugos de Scalp.",
+    "usos": [
+      "Piedra caliza y silícea.",
+      "Ladrillo, hormigón y enlucidos minerales.",
+      "Consolidar antes de hidrofugar una fachada."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y seca. Proteger lo que no se vaya a tratar.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar con rodillo o pulverizador de baja presión, de abajo arriba, hasta que el soporte no absorba más.",
+      "Dar dos pasadas con al menos 15 minutos entre ellas. En soportes muy degradados, repetir.",
+      "Esperar unos 10 días antes de hidrofugar."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Consolidante con silicato de etilo, en base disolvente"
+      ],
+      [
+        "Rendimiento",
+        "Según la porosidad del soporte"
+      ],
+      [
+        "Tiempo entre pasadas",
+        "Mínimo 15 minutos"
+      ],
+      [
+        "Espera antes de hidrofugar",
+        "Unos 10 días"
+      ],
+      [
+        "pH",
+        "7"
+      ],
+      [
+        "Envases",
+        "5 L, 30 L y 200 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Qué diferencia hay con el Mineralizante 95?",
+        "a": "El 94 va en base disolvente; el 95 es al agua, sin COV y se puede aplicar con dron. Los dos consolidan por mineralización."
+      },
+      {
+        "q": "¿Se puede hidrofugar después?",
+        "a": "Sí, unos 10 días después, con los hidrófugos de Scalp."
+      },
+      {
+        "q": "¿Deja respirar el muro?",
+        "a": "Sí, no cambia la permeabilidad al vapor de agua."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Guantes de látex, gafas y ropa adecuada."
+      }
+    ]
+  },
+  "scalp-mineralizante-95": {
+    "intro": "Scalp Mineralizante 95 es un consolidante mineralizante al agua y sin COV para piedras y enlucidos minerales que se disgregan. Refuerza el soporte desde dentro sin cambiar su aspecto ni su transpirabilidad, es compatible con los hidrófugos de Scalp y se puede aplicar con dron.",
+    "usos": [
+      "Piedra caliza y silícea.",
+      "Ladrillo, hormigón y enlucidos minerales.",
+      "Fachadas altas, aplicado con dron."
+    ],
+    "pasos": [
+      "Aplicar sobre superficie limpia y seca. Si se ha lavado, esperar 10 días.",
+      "Extender el producto de forma homogénea; se usa sin diluir.",
+      "Aplicar con rodillo, pulverizador de baja presión o dron, de abajo arriba, hasta que el soporte no absorba más.",
+      "Dar dos pasadas con al menos 15 minutos entre ellas. En soportes muy degradados, repetir.",
+      "Esperar unos 10 días antes de hidrofugar."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Consolidante mineralizante al agua"
+      ],
+      [
+        "Rendimiento",
+        "Según la porosidad del soporte"
+      ],
+      [
+        "Tiempo entre pasadas",
+        "Mínimo 15 minutos"
+      ],
+      [
+        "Espera antes de hidrofugar",
+        "Unos 10 días"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "5 L, 30 L y 200 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Es al agua?",
+        "a": "Sí, en fase acuosa y sin COV. Si buscas la versión en disolvente, mira el Mineralizante 94 o el 2016."
+      },
+      {
+        "q": "¿Se puede aplicar con dron?",
+        "a": "Sí, su fórmula es pulverizable y apta para aplicación con dron."
+      },
+      {
+        "q": "¿Se hiela?",
+        "a": "Es sensible al hielo: hay que guardarlo protegido de las heladas."
+      },
+      {
+        "q": "¿Cuándo se puede hidrofugar?",
+        "a": "Unos 10 días después de mineralizar."
+      }
+    ]
+  },
+  "scalp-limpiador-fachadas-2": {
+    "intro": "Scalp Limpiador Fachadas 2 es un limpiador muy potente y rápido para materiales con mucha sílice: ladrillo, gres cerámico, gresite, hormigón y gravilla. Actúa en 15 minutos a 1 hora y se aclara con agua a presión. Contiene ácido fluorhídrico, así que es solo para uso profesional y con protección completa.",
+    "usos": [
+      "Fachadas de ladrillo.",
+      "Gres cerámico y gresite.",
+      "Todo tipo de hormigón y gravilla fina.",
+      "No sobre piedra natural, mármol, vidrio ni metales."
+    ],
+    "pasos": [
+      "Proteger vidrio, cristales, piedra, mármol, aluminio, zinc, galvanizado y acero: los ataca.",
+      "Extender el producto de forma homogénea; viene listo al uso.",
+      "Aplicar con rodillo o cepillo y dejar actuar de 15 minutos a 1 hora como máximo.",
+      "Aclarar de abajo arriba con agua a presión. Repetir si hace falta.",
+      "Obligatorio: botas, gafas, guantes y ropa de protección."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "150-250 g/m², según la porosidad"
+      ],
+      [
+        "Tiempo de actuación",
+        "15 minutos a 1 hora como máximo"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "pH",
+        "1"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "25 kg y 200 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para fachadas de ladrillo?",
+        "a": "Sí, está pensado para materiales con mucha sílice como el ladrillo, el gres o el hormigón."
+      },
+      {
+        "q": "¿Se puede usar en piedra o mármol?",
+        "a": "No. Ataca la piedra natural y el mármol, y esmerila el vidrio."
+      },
+      {
+        "q": "¿Qué hay que proteger?",
+        "a": "Vidrio, piedra, mármol, aluminio, zinc, galvanizado y acero."
+      },
+      {
+        "q": "¿Es peligroso?",
+        "a": "Sí: contiene ácido fluorhídrico, muy corrosivo para la piel. Es un producto profesional y exige botas, gafas, guantes y ropa de protección. Ante cualquier contacto, lavar con agua y acudir al médico."
+      }
+    ]
+  },
+  "scalp-facanet-pae": {
+    "intro": "Scalp Facanet PAE es un limpiador desincrustante sin cloro, sin sosa y sin aclarado para fachadas, tejados, paredes, terrazas y suelos exteriores ensuciados por la contaminación: hollín, polvo y partículas finas. Se aplica en seco y la suciedad va desapareciendo con las horas y los días. Se puede aplicar con dron.",
+    "usos": [
+      "Fachadas, tejados y terrazas ennegrecidos por la contaminación.",
+      "Piedra, ladrillo, cemento, fibrocemento y hormigón.",
+      "Revestimientos hidráulicos y orgánicos.",
+      "Superficies con gravilla."
+    ],
+    "pasos": [
+      "Aplicar con tiempo seco, sobre superficie seca.",
+      "Aplicar de abajo arriba con rodillo, pulverizador de baja presión, airless o dron, a unos 250 g/m².",
+      "No aclarar: la suciedad desaparece con las horas y los días.",
+      "Si hace falta, repetir pasadas 48 horas.",
+      "Antes de pintar encima, cepillar para quitar partes sueltas."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "Unos 250-350 g/m²"
+      ],
+      [
+        "Tiempo de acción",
+        "De 48 horas a varios meses"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Composición",
+        "Sin cloro, sin sosa ni potasa; sin COV"
+      ],
+      [
+        "Envases",
+        "5 L y 20 L"
+      ],
+      [
+        "Aclarado",
+        "No necesario"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "No. Se aplica y la suciedad va desapareciendo sola con el paso de los días."
+      },
+      {
+        "q": "¿Lleva lejía?",
+        "a": "No, no lleva cloro, sosa ni potasa."
+      },
+      {
+        "q": "¿Cuándo se puede repetir?",
+        "a": "A partir de las 48 horas, si la fachada lo necesita."
+      },
+      {
+        "q": "¿Se puede aplicar con dron?",
+        "a": "Sí, la fórmula es compatible con la pulverización con dron, útil en tejados y fachadas altas."
+      }
+    ]
+  },
+  "scalp-aqua-05": {
+    "intro": "Scalp Aqua 05 es un limpiador desengrasante extra concentrado para la construcción y la industria. Limpia y desengrasa fachadas, paredes y suelos, la baldosa, el gres o el mármol del día a día, y piezas mecánicas o motores. No hace espuma, así que va muy bien en fregadoras automáticas, y se puede aplicar con dron.",
+    "usos": [
+      "Fachadas, paredes y suelos en obra.",
+      "Limpieza diaria de azulejo, gres porcelánico y mármol.",
+      "Fregadoras automáticas: no hace espuma.",
+      "Piezas mecánicas y motores de grupos electrógenos.",
+      "Fachadas altas, aplicado con dron."
+    ],
+    "pasos": [
+      "Usarlo puro o diluido del 5 al 50 %, según la suciedad y la superficie. Con alta presión, del 1 al 5 % a la salida de la boquilla.",
+      "Aplicar con esponja, bayeta, pulverizador, alta presión o dron.",
+      "Dejarlo actuar unos 5 minutos si es posible.",
+      "Limpiar con un trapo y aclarar con agua."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "Puro o del 5 al 50 %; 1-5 % con alta presión"
+      ],
+      [
+        "Tiempo de actuación",
+        "Unos 5 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Espuma",
+        "No forma espuma"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envase",
+        "5 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Se puede usar en una fregadora?",
+        "a": "Sí, como no hace espuma es ideal para fregadoras automáticas."
+      },
+      {
+        "q": "¿Cuánto se diluye?",
+        "a": "Del 5 al 50 % según lo sucia que esté la superficie, o puro para la suciedad más fuerte. En hidrolimpiadora, del 1 al 5 %."
+      },
+      {
+        "q": "¿Sirve para fachadas?",
+        "a": "Sí, para limpiar y desengrasar fachadas, paredes y suelos, también con dron en zonas altas."
+      },
+      {
+        "q": "¿Qué diferencia hay con Aqua 03?",
+        "a": "Los dos son desengrasantes concentrados. Aqua 05 no hace espuma y va mejor en fregadoras; Aqua 03 está adaptado además a paneles solares."
+      }
+    ]
+  },
+  "scalp-pronet": {
+    "intro": "Scalp Pronet es un limpiador desengrasante y desincrustante concentrado y polivalente para exterior. Limpia revestimientos metálicos, suelos pintados y cualquier superficie mineral u orgánica, pintada o sin pintar. Actúa en 5-10 minutos y tiene un olor ligero.",
+    "usos": [
+      "Revestimientos metálicos.",
+      "Suelos pintados.",
+      "Superficies minerales u orgánicas, pintadas o sin pintar.",
+      "Limpiar el equipo airless tras usar Scalp Peel-Off (diluido al 10 %)."
+    ],
+    "pasos": [
+      "Diluir según la suciedad: 25 % si está muy sucio, 10 % si está sucio y 5 % si está poco sucio. Sobre superficies pintadas u orgánicas, siempre diluido y con prueba previa.",
+      "Proteger pinturas, aluminio, zinc, cuero y plantas cercanas.",
+      "Aplicar con brocha, rodillo, pulverizador o hidrolimpiadora y dejar actuar 5-10 minutos.",
+      "Frotar con una brocha.",
+      "Aclarar bien con agua a presión o con manguera."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "5 %, 10 % o 25 % según la suciedad"
+      ],
+      [
+        "Rendimiento",
+        "Unos 150 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "5-10 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "32 g/L"
+      ],
+      [
+        "Envases",
+        "1 L, 5 L y 20 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para limpiar un suelo pintado?",
+        "a": "Sí, diluido y haciendo antes una prueba en una zona pequeña."
+      },
+      {
+        "q": "¿Cuánto se diluye?",
+        "a": "Al 5 % si está poco sucio, al 10 % si está sucio y al 25 % si está muy sucio."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "Sí, con agua a presión o con manguera, después de frotar."
+      },
+      {
+        "q": "¿Qué hay que proteger?",
+        "a": "Pinturas, aluminio, zinc, cuero y la vegetación cercana."
+      }
+    ]
+  },
+  "scalp-primer-magic": {
+    "intro": "Scalp Primer Magic es una imprimación aislante al agua, incolora e inodora, que se da antes de la protección antigrafiti Scalp Protec Magic. Hace de capa intermedia entre el soporte y el acabado, evita el aspecto mojado y también sirve para aislar grafitis antes de pintar.",
+    "usos": [
+      "Capa previa a Scalp Protec Magic.",
+      "Soportes porosos donde se quiere evitar el aspecto mojado.",
+      "Aislar una pintada antes de pintar encima."
+    ],
+    "pasos": [
+      "Agitar bien; viene listo al uso. No aplicar por debajo de 5 °C.",
+      "Aplicar con rodillo de pelo corto para productos al agua, o con airless.",
+      "Dar 1 o 2 capas cruzadas, sin sobrecargar.",
+      "Dejar secar: se puede recubrir a las 8 horas aproximadamente, según la temperatura."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Imprimación aislante al agua"
+      ],
+      [
+        "Rendimiento",
+        "80-130 g/m²"
+      ],
+      [
+        "Repintado",
+        "A las 8 horas aprox."
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Envase",
+        "5 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Es obligatoria antes de Protec Magic?",
+        "a": "Se recomienda sobre soportes porosos, porque evita que la protección deje la superficie con aspecto mojado."
+      },
+      {
+        "q": "¿Cuándo se puede aplicar el antigrafiti?",
+        "a": "A las 8 horas aproximadamente, según la temperatura."
+      },
+      {
+        "q": "¿Se nota?",
+        "a": "No, es incolora e inodora."
+      },
+      {
+        "q": "¿Y si hace frío?",
+        "a": "No se debe aplicar por debajo de 5 °C. Además no resiste la congelación en el envase."
+      }
+    ]
+  },
+  "scalp-protect-magic": {
+    "intro": "Scalp Protec Magic es una protección antigrafiti permanente de un solo componente que permite quitar más de 100 grafitis del mismo soporte. Las pintadas salen frotando con Scalp Sensitive Surface Cleaner o con toallitas antigrafiti. Resiste los UV y la abrasión, no amarillea y agarra bien en todo tipo de superficies, en interior y exterior.",
+    "usos": [
+      "Fachadas y muros expuestos a pintadas.",
+      "Puertas, persianas y mobiliario urbano.",
+      "Todo tipo de soportes, en interior y exterior."
+    ],
+    "pasos": [
+      "En soportes porosos, dar antes Scalp Primer Magic.",
+      "Mezclar bien; viene listo al uso.",
+      "Aplicar en una sola capa con rodillo de pelo corto, sobre superficie limpia y seca, con tiempo seco y entre 5 °C y 30 °C. Sin sobrecargar.",
+      "Para quitar una pintada: Scalp Sensitive Surface Cleaner con movimientos circulares, dejar actuar y limpiar con un paño."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Antigrafiti permanente monocomponente"
+      ],
+      [
+        "Limpiezas",
+        "Más de 100 en el mismo soporte"
+      ],
+      [
+        "Rendimiento",
+        "150-250 g/m², según el soporte"
+      ],
+      [
+        "Capas",
+        "Una sola"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 30 °C, con tiempo seco"
+      ],
+      [
+        "Envase",
+        "5 L"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cuántas pintadas aguanta?",
+        "a": "Permite quitar más de 100 grafitis del mismo soporte sin volver a aplicarlo."
+      },
+      {
+        "q": "¿Cómo se quitan los grafitis?",
+        "a": "Frotando con Scalp Sensitive Surface Cleaner o con toallitas antigrafiti. No hace falta agua a presión."
+      },
+      {
+        "q": "¿Amarillea?",
+        "a": "No, resiste bien los UV y la abrasión."
+      },
+      {
+        "q": "¿Cómo queda?",
+        "a": "Transparente, con acabado semimate y un tacto ligeramente gomoso."
+      }
+    ]
+  },
+  "scalp-protect-wa67": {
+    "intro": "Scalp Protec WA 67 es una protección antigrafiti renovable, incolora y mate, a base de cera vegetal. Es sacrificial: cuando se quita la pintada con agua caliente a presión, se va también la cera, y se vuelve a aplicar. Es al agua, sin disolventes, sin olor y no inflamable, deja respirar el soporte y no amarillea.",
+    "usos": [
+      "Casi todas las superficies, en interior y exterior.",
+      "Fachadas y muros donde se busca una protección discreta y fácil de renovar.",
+      "No usar sobre metal anticorrosión sin tratar."
+    ],
+    "pasos": [
+      "Extender el producto de forma homogénea; viene listo al uso. No aplicar por debajo de 5 °C.",
+      "Aplicar con rodillo o airless sobre superficie limpia y seca.",
+      "Dar dos capas cruzadas con unas 2 horas entre ellas, sin chorreones.",
+      "Para quitar una pintada: agua caliente a 90 °C y al menos 30 bar.",
+      "Después de limpiar, volver a aplicar la protección."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Antigrafiti renovable de cera vegetal"
+      ],
+      [
+        "Rendimiento",
+        "150-200 g/m² para las 2 capas"
+      ],
+      [
+        "Tiempo entre capas",
+        "Unas 2 horas"
+      ],
+      [
+        "Acabado",
+        "Mate, incoloro"
+      ],
+      [
+        "Envases",
+        "5 L y 20 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua caliente, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Qué quiere decir que es renovable?",
+        "a": "Que al quitar la pintada se va también la cera, así que hay que volver a aplicarla. A cambio, es muy discreta y fácil de poner."
+      },
+      {
+        "q": "¿Cómo se quitan los grafitis?",
+        "a": "Con agua caliente a 90 °C y al menos 30 bar de presión."
+      },
+      {
+        "q": "¿Se nota en la fachada?",
+        "a": "Según la superficie, la película es invisible. Es mate y no amarillea."
+      },
+      {
+        "q": "¿Es tóxica o inflamable?",
+        "a": "No es inflamable y no lleva disolventes ni olor."
+      }
+    ]
+  },
+  "scalp-teja-clean": {
+    "intro": "Scalp Teja Clean es un limpiador desincrustante potente para tejas y materiales de construcción. Quita la suciedad incrustada y la contaminación en unos 10 minutos y deja la superficie con su aspecto original. Sirve en teja, fibrocemento, azulejo y PVC, y no es inflamable.",
+    "usos": [
+      "Tejados de teja.",
+      "Fibrocemento.",
+      "Azulejo y PVC.",
+      "La mayoría de materiales de construcción con suciedad incrustada."
+    ],
+    "pasos": [
+      "Remover el producto. Usarlo puro, o diluido al 50 % para una limpieza ligera.",
+      "Proteger lo que no se vaya a tratar. No aplicar al sol ni sobre superficies calientes.",
+      "Aplicar con brocha, rodillo, pulverizador o airless.",
+      "Dejar actuar unos 10 minutos.",
+      "Aclarar con abundante agua."
+    ],
+    "datos": [
+      [
+        "Rendimiento",
+        "3-5 m²/L en superficies porosas · 5-8 m²/L en no porosas"
+      ],
+      [
+        "Tiempo de actuación",
+        "Unos 10 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 25 °C"
+      ],
+      [
+        "Conservación",
+        "12 meses en envase cerrado"
+      ],
+      [
+        "Envases",
+        "1 kg, 5 kg y 20 kg"
+      ],
+      [
+        "Inflamable",
+        "No"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto tejado limpia un litro?",
+        "a": "De 3 a 5 m² en tejas y superficies porosas, y de 5 a 8 m² en superficies no porosas."
+      },
+      {
+        "q": "¿Hay que aclarar?",
+        "a": "Sí, con abundante agua a los 10 minutos."
+      },
+      {
+        "q": "¿Puedo aplicarlo con sol?",
+        "a": "No. Hay que evitar el sol directo y las superficies calientes; trabaja mejor entre 5 °C y 25 °C."
+      },
+      {
+        "q": "¿Qué protección hace falta?",
+        "a": "Mono de protección química, gafas contra salpicaduras y guantes de PVC."
+      }
+    ]
+  },
+  "scalp-scalpnet-edj28": {
+    "intro": "Scalpnet EDJ 28 es un decolorante en gel para eliminar las sombras o «fantasmas» que deja un grafiti después de limpiarlo. Su textura de gel se queda en las superficies verticales, como fachadas y muros.",
+    "usos": [
+      "Sombras persistentes de grafiti tras la limpieza.",
+      "Restos de rotulador sobre superficies protegidas con antigrafiti.",
+      "Fachadas y superficies verticales."
+    ],
+    "pasos": [
+      "Proteger zinc, aluminio, galvanizado, cobre y plantas.",
+      "Aplicar generosamente con rodillo, cepillo o pincel de nailon, o con pulverizador adecuado. Viene listo al uso.",
+      "Dejar actuar el tiempo necesario: de 15 minutos a varias horas.",
+      "Aclarar bien con agua a presión. Repetir si hace falta.",
+      "Es corrosivo: guantes y gafas, y no mezclar con ácidos."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Gel decolorante alcalino"
+      ],
+      [
+        "Rendimiento",
+        "Unos 300-400 g/m²"
+      ],
+      [
+        "Tiempo de actuación",
+        "De 15 minutos a varias horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 30 °C"
+      ],
+      [
+        "pH",
+        "Superior a 12"
+      ],
+      [
+        "Envase",
+        "5 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Para qué sirve?",
+        "a": "Para quitar la sombra que queda en la pared después de limpiar un grafiti, sobre todo de rotulador."
+      },
+      {
+        "q": "¿Cuánto tiempo hay que dejarlo?",
+        "a": "Desde 15 minutos hasta varias horas, según lo persistente que sea la sombra. Después se aclara con agua a presión."
+      },
+      {
+        "q": "¿Qué hay que proteger?",
+        "a": "Zinc, aluminio, galvanizado, cobre y la vegetación."
+      },
+      {
+        "q": "¿Qué precauciones lleva?",
+        "a": "Es corrosivo: guantes y gafas, no respirar los vapores y no mezclarlo con ácidos."
+      }
+    ]
+  },
+  "scalpox-as-2": {
+    "intro": "Scalpox AS 2 es una barrera epoxi de dos componentes, sin disolventes, contra la humedad y el salitre en paredes y techos. Bloquea el paso de la humedad, las eflorescencias y las sales higroscópicas (nitratos, sulfatos, cloruros), y agarra bien incluso sobre soportes húmedos. También sirve como imprimación de agarre para revestimientos de cemento y epoxi.",
+    "usos": [
+      "Paredes y techos con salitre o eflorescencias.",
+      "Muros con humedad antes de revestir o pintar.",
+      "Imprimación de agarre para revestimientos de cemento y epoxi."
+    ],
+    "pasos": [
+      "Lijar, desengrasar y quitar el polvo al soporte.",
+      "Verter el endurecedor en la resina y mezclar bien con espátula o batidora.",
+      "Preparar solo lo que se vaya a gastar en una hora: después la mezcla endurece.",
+      "Aplicar con brocha una capa uniforme y continua, sin dejar zonas sin cubrir.",
+      "Recubrir con mortero de cemento o pintura a las 24 horas, una vez seco."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Barrera epoxi bicomponente, sin disolventes"
+      ],
+      [
+        "Rendimiento",
+        "200-500 g/m², según el material y su porosidad"
+      ],
+      [
+        "Vida de la mezcla",
+        "1 hora"
+      ],
+      [
+        "Recubrimiento",
+        "A las 24 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "Envase",
+        "Kit de 3,5 kg (2,45 kg de resina + 1,05 kg de endurecedor)"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve sobre una pared húmeda?",
+        "a": "Sí, tiene muy buena adherencia incluso sobre soportes húmedos."
+      },
+      {
+        "q": "¿Qué se puede poner encima?",
+        "a": "Revestimientos de cemento, morteros o pintura, a las 24 horas."
+      },
+      {
+        "q": "¿Cuánto dura la mezcla?",
+        "a": "Una hora. Hay que preparar solo la cantidad que se vaya a aplicar en ese tiempo."
+      },
+      {
+        "q": "¿Qué diferencia hay con Scalp Antisalitre?",
+        "a": "Antisalitre es un tratamiento líquido de impregnación; Scalpox AS 2 es una barrera epoxi que forma una capa continua y bloquea la humedad y las sales."
+      }
+    ]
+  },
+  "scalp-vernasol-pu31": {
+    "intro": "Scalp Vernasolv PU 31 es una protección antigrafiti permanente de poliuretano bicomponente en base disolvente, en acabado satinado o brillante. Resiste la penetración de los grafitis y de los disolventes de limpieza, no amarillea, aguanta la abrasión y permite unas 50 limpiezas. Está homologada por la SNCF, la compañía de ferrocarriles francesa.",
+    "usos": [
+      "Hormigón, cemento y ladrillo.",
+      "Superficies pintadas.",
+      "Zonas con muchas pintadas que necesitan una protección muy resistente."
+    ],
+    "pasos": [
+      "En soportes muy porosos, dar antes Scalp Primer 36.",
+      "Vaciar todo el endurecedor en la resina y mezclar con agitador al menos 5 minutos. Usar la mezcla en 3 horas.",
+      "Aplicar con rodillo o airless en pasadas cruzadas, sin sobrecargar.",
+      "Dar la segunda mano a las 24 horas. Está totalmente curado 72 horas después de la última mano.",
+      "Pintadas de menos de 15 días: Scalp Anti-Graffiti 49 y paño seco o hidrolimpiadora. De 1-2 meses: Scalpex AL 23. Sombras: Scalpnet EDJ 28."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Antigrafiti permanente de poliuretano 2K, en disolvente"
+      ],
+      [
+        "Limpiezas",
+        "Unas 50"
+      ],
+      [
+        "Vida de la mezcla",
+        "3 horas"
+      ],
+      [
+        "Tiempo entre manos",
+        "24 horas"
+      ],
+      [
+        "Curado total",
+        "72 horas"
+      ],
+      [
+        "Acabado",
+        "Satinado o brillante"
+      ],
+      [
+        "Envases",
+        "5 kg y 20 kg"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cuántas limpiezas aguanta?",
+        "a": "Unas 50 limpiezas de grafiti sin volver a aplicarlo."
+      },
+      {
+        "q": "¿Cómo se quita una pintada antigua?",
+        "a": "Si tiene menos de 15 días, con Scalp Anti-Graffiti 49. Si tiene uno o dos meses, con Scalpex AL 23 y aclarado a presión. La protección no se estropea."
+      },
+      {
+        "q": "¿Qué diferencia hay con Vernaeau PU 16?",
+        "a": "Los dos son permanentes y de poliuretano. PU 31 va en disolvente y tiene la homologación de la SNCF; PU 16 es al agua, sin olor y no inflamable."
+      },
+      {
+        "q": "¿Se nota en la superficie?",
+        "a": "Deja un acabado satinado o brillante. En soportes porosos, una capa previa de Primer 36 evita el aspecto mojado."
+      }
+    ]
+  },
+  "scalp-waterproof-barrier": {
+    "intro": "Scalp WaterProof Barrier es una membrana impermeable en pasta con fibras, lista al uso, para reparar grietas y reforzar juntas. Forma una película impermeable y elástica sobre tejados, terrazas y canalones que se adapta a los movimientos de la estructura. Resiste los UV, la lluvia, la nieve y los cambios de temperatura, y se puede recubrir.",
+    "usos": [
+      "Grietas y fisuras en tejados y terrazas.",
+      "Juntas que hay que reforzar.",
+      "Canalones y pequeñas reparaciones de goteras.",
+      "Exterior."
+    ],
+    "pasos": [
+      "Limpiar la superficie de polvo, barro y hojas, y dejarla seca.",
+      "Aplicar la membrana directamente con pincel o brocha; viene lista al uso.",
+      "Dejar secar de 12 a 24 horas, según la humedad y la temperatura.",
+      "Si se quiere, recubrir después."
+    ],
+    "datos": [
+      [
+        "Tipo",
+        "Membrana híbrida impermeable con fibras"
+      ],
+      [
+        "Rendimiento",
+        "1-1,5 kg/m²"
+      ],
+      [
+        "Secado",
+        "12-24 horas"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 40 °C"
+      ],
+      [
+        "Envases",
+        "750 g y 5 kg"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua, justo después de usarlas"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Sirve para una gotera del tejado?",
+        "a": "Sí, para reparar grietas y reforzar juntas en tejados, terrazas y canalones."
+      },
+      {
+        "q": "¿Hay que diluirla?",
+        "a": "No, viene lista al uso y se aplica con pincel."
+      },
+      {
+        "q": "¿Se puede pintar encima?",
+        "a": "Sí, se puede recubrir después de 12-24 horas de secado."
+      },
+      {
+        "q": "¿Aguanta el sol?",
+        "a": "Sí, resiste los rayos UV, la lluvia, la nieve y los cambios de temperatura."
+      }
+    ]
+  },
+  "scalp-despega-papel": {
+    "intro": "Scalp Despega Papel es un concentrado a base de tensioactivos para quitar cualquier tipo de papel pintado. Se diluye en agua, empapa el papel y disuelve las colas habituales, de modo que en 10-30 minutos el papel se retira con espátula o a mano. Tiene olor suave y no tiene COV.",
+    "usos": [
+      "Papel pintado normal.",
+      "Papel vinílico.",
+      "Pósteres y carteles pegados."
+    ],
+    "pasos": [
+      "Diluir: 50 ml en 5 L de agua para papel normal, 100 ml en 5 L para papel vinílico.",
+      "Rascar o rayar el papel grueso o vinílico para que el producto penetre.",
+      "Aplicar generosamente con rodillo, pulverizador, cepillo o esponja.",
+      "Dejar actuar de 10 minutos a media hora.",
+      "Retirar el papel con espátula, cuchillo o a mano."
+    ],
+    "datos": [
+      [
+        "Dilución",
+        "50 ml/5 L (papel normal) · 100 ml/5 L (vinílico)"
+      ],
+      [
+        "Tiempo de actuación",
+        "10-30 minutos"
+      ],
+      [
+        "Temperatura de aplicación",
+        "De 5 °C a 50 °C"
+      ],
+      [
+        "COV",
+        "Sin COV"
+      ],
+      [
+        "Envases",
+        "1 L, 5 L, 20 L y 200 L"
+      ],
+      [
+        "Limpieza de herramientas",
+        "Con agua"
+      ]
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto producto hace falta?",
+        "a": "Muy poco: 50 ml en 5 litros de agua para papel normal y 100 ml en 5 litros para papel vinílico."
+      },
+      {
+        "q": "¿Sirve para papel vinílico?",
+        "a": "Sí, con la dosis doble y rayando antes el papel para que el producto llegue a la cola."
+      },
+      {
+        "q": "¿Cuánto hay que esperar?",
+        "a": "Entre 10 minutos y media hora. Luego el papel sale con espátula o a mano."
+      },
+      {
+        "q": "¿Sirve para moqueta?",
+        "a": "No. Para moquetas y tejidos murales está Scalp Despega Moquetas."
+      }
+    ]
   }
 }
