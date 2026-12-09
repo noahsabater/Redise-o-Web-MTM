@@ -1,14 +1,45 @@
 ---
-title: 'Beneficios de utilizar morteros de cal natural en la construcción'
+title: 'Mortero de cal: tipos, usos y cuál elegir para tu obra'
 date: 2025-06-23
+updated: 2026-12-09
 category: 'Cal natural'
-excerpt: 'En el mundo de la construcción, los materiales naturales están ganando cada vez más terreno, no solo por su sostenibilidad, sino también por sus propiedades técnicas que los hacen…'
+excerpt: 'Grueso, fino, de agarre, antihumedad, aislante o hidráulico: qué mortero de cal usar en cada caso, en interior y en fachadas, y cómo elegir bien.'
 cover: '../../assets/blog/beneficios-de-utilizar-morteros-de-cal-natural-en-la-construccion.jpg'
+faq:
+  - q: '¿Qué diferencia hay entre mortero de cal aérea y de cal hidráulica?'
+    a: 'La cal aérea endurece solo con el CO₂ del aire: es la más transpirable y la habitual en enlucidos y acabados decorativos. La cal hidráulica natural (NHL) también fragua con el agua, por eso endurece antes y aguanta mejor en exteriores, zócalos y zonas húmedas.'
+  - q: '¿Qué mortero de cal se usa para exteriores y fachadas?'
+    a: 'En fachadas se suele usar cal hidráulica natural, como la Cal Hidráulica Blanca o el Mortero de Cal Romano Fino (NHL 3,5). Si además se quiere aislar, el Mortero de Cal Aislante Térmico lleva corcho natural. Nature Wall y el Mortero de Cal de Agarre también son aptos para exterior.'
+  - q: '¿Se puede aplicar mortero de cal sobre azulejo, pintura o pladur?'
+    a: 'No directamente con un mortero de cal normal, porque no agarra sobre superficies sin poro. Para eso está el Mortero de Cal de Agarre, que se adhiere a cerámica, pintura, gotelé y pladur y sirve de puente de unión para las capas siguientes.'
+  - q: '¿El mortero de cal sirve para la humedad por capilaridad?'
+    a: 'Sí, porque deja salir la humedad del muro en lugar de encerrarla, que es lo que hace el cemento. Para zócalos y paredes con humedad capilar está el Mortero de Cal Anti Humedad, y para tratar el problema completo, el sistema antihumedad con W-Barrier.'
 ---
 
-En el mundo de la construcción, los materiales naturales están ganando cada vez más terreno, no solo por su sostenibilidad, sino también por sus propiedades técnicas que los hacen ideales para una amplia variedad de aplicaciones. Uno de estos materiales es el mortero de cal natural, un producto que, aunque ancestral, sigue demostrando ser una excelente opción en la construcción moderna, tanto para la restauración de patrimonio histórico como para obras nuevas.
+El mortero de cal es la forma más antigua de enlucir una pared y sigue siendo de las mejores: deja respirar el muro, acompaña sus movimientos mejor que el cemento y envejece bien. Pero «mortero de cal» no es un solo producto. Hay morteros para rellenar, para el acabado fino, para agarrar sobre azulejo, para paredes con humedad o para aislar fachadas, y elegir el adecuado evita muchos problemas.
 
-En este artículo, exploraremos los beneficios de utilizar morteros de cal natural, destacando sus ventajas tanto desde un punto de vista ecológico como funcional, y por qué este material se ha convertido en una de las mejores opciones para muchos profesionales del sector de la construcción.
+Aquí tienes **qué mortero de cal usar en cada caso** y, más abajo, por qué la cal natural es una buena elección frente al cemento.
+
+## Qué mortero de cal elegir
+
+-   [**Mortero de Cal Grueso**](/producto/mortero-de-cal-grueso/): para reparar y rellenar muros de piedra, ladrillo o mortero, de 3 mm a 1 cm por capa. Es la base sobre la que luego se enluce con el fino.
+-   [**Mortero de Cal Fino**](/producto/mortero-de-cal-fino/): el enlucido final, en capas de 0,5 a 1 mm, para acabados planchados o bruñidos de tacto suave. Admite pigmentos.
+-   [**Mortero de Cal de Agarre**](/producto/mortero-de-cal-de-agarre/): para cuando la cal normal no agarra, sobre azulejo, pintura, gotelé o pladur, sin picar. De 1,5 a 5 mm, interior y exterior.
+-   [**Mortero de Cal Anti Humedad**](/producto/mortero-de-cal-anti-humedad/): para zócalos y paredes con humedad capilar. Muy transpirable, deja salir la humedad del muro en lugar de encerrarla.
+-   [**Mortero de Cal Aislante Térmico**](/producto/mortero-de-cal-aislante-termico/): cal hidráulica con corcho natural para revocos de fachada que aíslan mejor del frío, del calor y del ruido, y ayudan a evitar condensaciones.
+-   [**Mortero de Cal Romano Grueso**](/producto/mortero-de-cal-romano-grueso/) (NHL 5) y [**Romano Fino**](/producto/mortero-de-cal-romano-fino/) (NHL 3,5): cal hidráulica natural con puzolanas y sin aditivos, el grueso para rellenar y rejuntar piedra y el fino para el acabado. Para restauración de patrimonio y muros con humedad y salitre.
+-   [**Cal Hidráulica Blanca**](/producto/cal-hidraulica-blanca/): cal hidráulica natural NHL 3,5 de gran pureza para enlucidos muy transpirables.
+-   [**Nature Wall**](/producto/tixol-nature-wall/): mortero de cal decorativo para paredes de interior y exterior, desde texturas rústicas hasta planchados, que se tiñe con su carta de colores.
+
+### Mortero de cal para exteriores
+
+En fachadas y zonas expuestas a la lluvia se trabaja con **cal hidráulica natural** (NHL), que fragua también con el agua y endurece antes que la cal aérea. La [Cal Hidráulica Blanca](/producto/cal-hidraulica-blanca/) y el [Mortero de Cal Romano Fino](/producto/mortero-de-cal-romano-fino/) son las opciones clásicas; si además quieres aislar, el [Mortero de Cal Aislante Térmico](/producto/mortero-de-cal-aislante-termico/). Para el acabado decorativo exterior, [Nature Wall](/producto/tixol-nature-wall/).
+
+### Mortero de cal para paredes con humedad
+
+Si la pared tiene humedad por capilaridad, el mortero de cal es mejor que el de cemento porque no la encierra. Usa el [Mortero de Cal Anti Humedad](/producto/mortero-de-cal-anti-humedad/) o, para tratar el problema completo, el sistema que explicamos en [humedad por capilaridad: cómo identificarla y eliminarla](/blog/el-mejor-sistema-antihumedad-para-la-humedad-por-capilaridad/).
+
+¿No tienes claro cuál necesitas? [Cuéntanos tu obra](/contacto/) y te decimos qué mortero y cuánto.
 
 ## ¿Por qué elegir morteros de cal natural?
 
