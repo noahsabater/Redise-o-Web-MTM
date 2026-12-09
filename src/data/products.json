@@ -3346,15 +3346,15 @@
     "gamaMain": "Impermeabilizantes",
     "tone": null,
     "uso": "Para suelos y paredes",
-    "short": "Membrana cementosa flexible bi-componente color blanco para la impermeabilización de piscinas antes de cubrir con pintura o azulejos. Impermeabilizante con certificado de potabilidad para depósitos de agua, terrazas que van a ser enlosadas, muros enterrados, sótanos, fuentes, jardineras y cualquier soporte mineral que requiera de una impermeabilización completa.",
+    "short": "Membrana cementosa flexible bi-componente color blanco para la impermeabilización de piscinas antes de cubrir con pintura o azulejos. Impermeabilizante para terrazas que van a ser enlosadas, muros enterrados, sótanos, fuentes, jardineras y cualquier soporte mineral que requiera de una impermeabilización completa.",
     "description": [
-      "Tixol Flexistop es una membrana sanitaria impermeable especial para suelos y muros con problemas importantes de filtraciones o humedades. Es una membrana cementosa flexible e impermeable con certificado de potabilidad. Este producto es un kit que contiene dos componentes formulados en base cemento, de fraguado rápido y emulsión impermeabilizante."
+      "Tixol Flexistop es una membrana sanitaria impermeable especial para suelos y muros con problemas importantes de filtraciones o humedades. Es una membrana cementosa flexible e impermeable. Este producto es un kit que contiene dos componentes formulados en base cemento, de fraguado rápido y emulsión impermeabilizante."
     ],
     "image": "/products/flexistop.webp",
     "imageAlt": "Tixol Flexistop",
     "datasheet": "/fichas/flexistop.pdf",
     "seoTitle": "Tixol Flexistop: impermeabilizante para piscinas",
-    "seoDesc": "Membrana cementosa flexible para impermeabilizar piscinas, depósitos de agua potable, terrazas y sótanos antes de pintar o alicatar."
+    "seoDesc": "Membrana cementosa flexible para impermeabilizar piscinas, baños antes de alicatar, terrazas y sótanos con filtraciones. Recubrible a las 2-3 horas."
   },
   {
     "id": 6454,
@@ -3375,7 +3375,7 @@
     "gamaMain": "Impermeabilizantes",
     "tone": null,
     "uso": "Para suelos y paredes",
-    "short": "Especialmente formulado para la impermeabilización de muros enterrados, terrazas, reparación e impermeabilización de piscinas, depósitos de agua potable y baños antes de embaldosado. Soporta presión negativa.",
+    "short": "Especialmente formulado para la impermeabilización de muros enterrados, terrazas, reparación e impermeabilización de piscinas y baños antes de embaldosado. Soporta presión negativa.",
     "description": [
       "Tixol Flexistop Eco es un mortero hidráulico de reparación y membrana impermeabilizante a base de cemento blanco con resinas especiales, fibras y aditivos."
     ],

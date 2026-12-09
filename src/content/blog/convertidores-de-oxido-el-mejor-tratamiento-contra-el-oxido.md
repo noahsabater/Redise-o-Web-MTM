@@ -1,14 +1,26 @@
 ---
 title: 'Convertidores de óxido: el mejor tratamiento contra el óxido'
 date: 2023-01-16
+updated: 2026-12-09
 category: 'Mantenimiento'
 excerpt: 'El tiempo y los elementos desafían incluso a los materiales más resistentes, por eso es fundamental encontrar soluciones innovadoras que nos ayuden a preservar y revitalizar lo que…'
 cover: '../../assets/blog/convertidores-de-oxido-el-mejor-tratamiento-contra-el-oxido.png'
+faq:
+  - q: '¿Qué es un convertidor de óxido?'
+    a: 'Un producto que reacciona con el óxido del hierro y el acero y lo transforma en una capa estable, normalmente negra, que frena la corrosión y sirve de base para pintar.'
+  - q: '¿Hay que lijar antes de aplicar el convertidor?'
+    a: 'Sí: hay que quitar la grasa, la pintura vieja y el óxido suelto con cepillo o lija. El convertidor actúa sobre el óxido bien adherido, no sobre capas gruesas que se desprenden.'
+  - q: '¿Cuándo se puede pintar encima?'
+    a: 'Con Tixol Convertidor de Óxido, a las 24 horas, con pintura epoxi, de poliuretano o esmalte. El convertidor no sustituye a la pintura.'
+  - q: '¿Sirve en barcos o cerca del mar?'
+    a: 'Tixol Convertidor de Óxido es de la gama Marine, pensado para ambiente marino. Antes de aplicarlo hay que lavar la sal con agua dulce.'
 ---
 
 El tiempo y los elementos desafían incluso a los materiales más resistentes, por eso es fundamental encontrar soluciones innovadoras que nos ayuden a preservar y revitalizar lo que creíamos perdido. En ese sentido, los convertidores de óxido se presentan como auténticos «superhéroes» capaces de transformar la apariencia y la durabilidad de los objetos y estructuras afectados por la corrosión. Los convertidores de óxido son el mejor tratamiento contra el óxido.
 
 Seguro que te has visto afectado por la corrosión en algún momento, tus herramientas, algún mueble de metal o incluso estructuras de hierro que con el tiempo se desgastan y se oxidan. La oxidación, puede robarles no solo su aspecto original, sino también su funcionalidad y vida útil. Pero no te preocupes, aquí es donde los convertidores de óxido entran en escena para ayudarnos.
+
+> **En resumen:** se quita el óxido suelto, se aplican una o dos capas de convertidor y, a las 24 horas, se pinta encima. Nosotros trabajamos con [Tixol Convertidor de Óxido](/producto/convertidor-de-oxido/): al agua, no inflamable, apto para ambiente marino y en envases de 250 ml, 500 ml y 2,5 l.
 
 ### ¿Qué es un convertidor de óxido?
 
@@ -32,4 +44,4 @@ Como explicábamos al principio del post, los metales se corroen con mucha facil
 
 Por lo general, los convertidores de óxido que existen en el mercado no se recomiendan utilizarlos en ambientes húmedos o salinos. Pero Tixol Convertidor de óxido, pertenece a nuestra gama Tixol Marine y está completamente recomendado su uso en el sector náutico. No hay que olvidarse de protegernos antes de usarlo, hay que protegerse la piel, los ojos y las vías respiratorias al manipularlos y siempre, seguir las instrucciones del fabricante.
 
-¿Conocíais este tipo de productos? ¿Tenéis más dudas acerca de los convertidores de óxido? Escríbenos por nuestras redes sociales y te ayudamos a resolver todas tus dudas.
+Tienes todos los datos de aplicación en la ficha de [Tixol Convertidor de Óxido](/producto/convertidor-de-oxido/). ¿Tienes dudas sobre tu caso? [Escríbenos](/contacto/) y te ayudamos.
